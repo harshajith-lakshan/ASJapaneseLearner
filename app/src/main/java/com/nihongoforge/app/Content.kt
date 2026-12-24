@@ -38,7 +38,7 @@ fun parseGrammar(t: String): List<Grammar> {
     return out
 }
 
-/** Course content lives in assets/*.txt so new units can be added without touching code. */
+/** Course content lives in text asset files so new units can be added without touching code. */
 object Content {
     var words: List<Word> = emptyList()
     var verbs: List<Verb> = emptyList()
