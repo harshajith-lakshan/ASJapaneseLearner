@@ -1,0 +1,169 @@
+# same format as grammar.txt: G|id|title|english|sinhala  E|jp|romaji|en|si  Q|prompt|correct|w1|w2|w3|why
+G|1|は (topic)|は marks the topic of the sentence (it is read "wa"). It means "as for ...". Used in X は Y です.|は (කියවන්නේ "wa") වාක්‍යයේ මාතෘකාව දක්වයි. "... ගැන කියනවා නම්" යන අරුත. X は Y です හි භාවිතා වේ.
+E|わたしはニマルです。|Watashi wa Nimaru desu.|I am Nimal.|මම නිමල්.
+E|今日は雨です。|Kyō wa ame desu.|Today it is rainy.|අද වැස්සක්.
+E|この店は安いです。|Kono mise wa yasui desu.|This shop is cheap.|මේ කඩේ මිල අඩුයි.
+Q|わたし___学生です。(As for me, I am a student.)|は|を|に|で|は marks the topic.
+Q|田中さん___先生ですか。(Is Mr. Tanaka a teacher?)|は|を|で|へ|は marks the topic.
+Q|今日___雨です。(Today it is rainy.)|は|を|に|と|は marks the topic.
+G|2|が (subject)|が marks the subject. It is used with 好き, あります / います, わかります, 〜たい, and to give new information (who did it).|が උක්තය දක්වයි. 好き, あります / います, わかります, 〜たい සමඟත්, අලුත් තොරතුරු (කවුද කළේ) සඳහාත් භාවිතා වේ.
+E|猫がいます。|Neko ga imasu.|There is a cat.|බළලෙක් ඉන්නවා.
+E|日本語がわかります。|Nihongo ga wakarimasu.|I understand Japanese.|මට ජපන් භාෂාව තේරෙනවා.
+E|ニマルさんが来ました。|Nimaru-san ga kimashita.|Nimal has come.|නිමල් ආවා.
+Q|寿司___好きです。(I like sushi.)|が|を|に|で|好き takes が.
+Q|机の上に本___あります。(There is a book on the desk.)|が|を|に|で|あります takes が for the thing that exists.
+Q|日本語___わかります。(I understand Japanese.)|が|に|で|と|わかります takes が.
+G|3|を (object)|を marks the direct object of an action: 水を飲みます. It is written を but read "o".|を ක්‍රියාවේ කර්මය දක්වයි: 水を飲みます. ලියන්නේ を නමුත් කියවන්නේ "o".
+E|水を飲みます。|Mizu o nomimasu.|I drink water.|මම වතුර බොනවා.
+E|日本語を勉強します。|Nihongo o benkyō shimasu.|I study Japanese.|මම ජපන් භාෂාව ඉගෙන ගන්නවා.
+E|本を読みます。|Hon o yomimasu.|I read a book.|මම පොතක් කියවනවා.
+Q|ごはん___食べます。(I eat rice.)|を|が|に|で|を marks the object.
+Q|テレビ___見ます。(I watch TV.)|を|が|に|で|を marks the object.
+Q|名前___書いてください。(Please write your name.)|を|が|で|と|を marks the object.
+G|4|に (time, place, person)|に marks a specific time (七時に), a destination or the place where something exists (学校に行きます, 部屋にいます), and the person you meet or give to (友だちに会います).|に නිශ්චිත වේලාවක් (七時に), ගමනාන්තයක් හෝ දෙයක් තිබෙන/සිටින ස්ථානයක් (学校に行きます, 部屋にいます) සහ හමුවන/දෙන පුද්ගලයා (友だちに会います) දක්වයි.
+E|八時に起きます。|Hachiji ni okimasu.|I get up at 8.|මම 8ට නැඟිටිනවා.
+E|友だちに会います。|Tomodachi ni aimasu.|I meet a friend.|මම මිතුරෙකු හමුවෙනවා.
+E|東京に住んでいます。|Tōkyō ni sunde imasu.|I live in Tokyo.|මම ටෝකියෝවල පදිංචි වී සිටිනවා.
+Q|七時___起きます。(I get up at seven.)|に|で|を|が|に marks a specific time.
+Q|友だち___会います。(I meet a friend.)|に|を|で|が|会う takes に for the person you meet.
+Q|部屋___猫がいます。(There is a cat in the room.)|に|で|を|と|に marks where something exists.
+G|5|へ (direction)|へ (read "e") marks the direction or destination of 行きます, 来ます and 帰ります. に can often replace it.|へ (කියවන්නේ "e") 行きます, 来ます, 帰ります හි දිශාව හෝ ගමනාන්තය දක්වයි. බොහෝවිට に වලින් ආදේශ කළ හැක.
+E|会社へ行きます。|Kaisha e ikimasu.|I go to the company.|මම සමාගමට යනවා.
+E|日本へ来ました。|Nihon e kimashita.|I came to Japan.|මම ජපානයට ආවා.
+E|家へ帰ります。|Ie e kaerimasu.|I go home.|මම ගෙදර යනවා.
+Q|学校___行きます。(I go to school.)|へ|を|が|で|へ marks the destination.
+Q|あした、国___帰ります。(Tomorrow I return to my country.)|へ|を|で|と|へ marks the destination.
+Q|駅___来てください。(Please come to the station.)|へ|を|で|が|へ marks the destination.
+G|6|で (place of action, means)|で marks the place where an action happens (学校で勉強します) and the means or tool (バスで行きます, ペンで書きます).|で ක්‍රියාව සිදුවන ස්ථානය (学校で勉強します) සහ මාධ්‍යය හෝ උපකරණය (バスで行きます, ペンで書きます) දක්වයි.
+E|工場で働いています。|Kōjō de hataraite imasu.|I work at a factory.|මම කර්මාන්තශාලාවක රැකියාව කරනවා.
+E|電車で行きます。|Densha de ikimasu.|I go by train.|මම දුම්රියෙන් යනවා.
+E|日本語で話します。|Nihongo de hanashimasu.|I speak in Japanese.|මම ජපන් භාෂාවෙන් කතා කරනවා.
+Q|学校___勉強します。(I study at school.)|で|に|を|が|で marks where an action happens.
+Q|バス___行きます。(I go by bus.)|で|に|を|が|で marks the means.
+Q|ペン___書きます。(I write with a pen.)|で|に|を|が|で marks the tool.
+G|7|と (with, and)|と means "with" (友達と行きます) and "and" between nouns (パンと水).|と = සමඟ (友達と行きます) සහ නාම අතර "සහ" (パンと水).
+E|田中さんと話します。|Tanaka-san to hanashimasu.|I talk with Mr. Tanaka.|මම ටනාකා මහතා සමඟ කතා කරනවා.
+E|りんごとパンを買います。|Ringo to pan o kaimasu.|I buy apples and bread.|මම ඇපල් සහ පාන් මිලදී ගන්නවා.
+E|友達と食べます。|Tomodachi to tabemasu.|I eat with a friend.|මම මිතුරෙකු සමඟ කනවා.
+Q|友だち___映画を見ます。(I watch a movie with a friend.)|と|を|に|で|と means with.
+Q|パン___水をください。(Bread and water, please.)|と|を|が|で|と means and.
+Q|家族___日本へ来ました。(I came to Japan with my family.)|と|を|に|で|と means with.
+G|8|も (also)|も means "also / too" and replaces は, が or を. 何も + negative = nothing at all.|も = "ත්" / "ද". は, が හෝ を වෙනුවට යෙදේ. 何も + නිෂේධ = කිසිවක් නැහැ.
+E|わたしも学生です。|Watashi mo gakusei desu.|I am a student too.|මමත් ශිෂ්‍යයෙක්.
+E|田中さんも行きます。|Tanaka-san mo ikimasu.|Mr. Tanaka will go too.|ටනාකා මහතාත් යනවා.
+E|何も食べません。|Nani mo tabemasen.|I do not eat anything.|මම කිසිවක් කන්නේ නැහැ.
+Q|わたし___学生です。(I am a student too.)|も|は|を|に|も means also.
+Q|パンを食べます。水___飲みます。(I eat bread. I also drink water.)|も|を|が|で|も means also.
+Q|何___食べません。(I do not eat anything.)|も|が|を|で|何も + negative means nothing at all.
+G|9|の (of, 's)|A の B links two nouns: B belongs to A (わたしの本), kind (日本語の先生) or place (会社の人).|A の B නාම දෙකක් සම්බන්ධ කරයි: A ට අයිති B (わたしの本), වර්ගය (日本語の先生) හෝ ස්ථානය (会社の人).
+E|わたしの名前はニマルです。|Watashi no namae wa Nimaru desu.|My name is Nimal.|මගේ නම නිමල්.
+E|これは田中さんの傘です。|Kore wa Tanaka-san no kasa desu.|This is Mr. Tanaka's umbrella.|මේක ටනාකා මහතාගේ කුඩයයි.
+E|日本語の先生です。|Nihongo no sensei desu.|I am a Japanese-language teacher.|මම ජපන් භාෂා ගුරුවරයෙක්.
+Q|わたし___かばん(my bag)|の|を|が|に|の links two nouns.
+Q|日本語___先生(a Japanese-language teacher)|の|を|で|と|の links two nouns.
+Q|これは田中さん___本です。(This is Mr. Tanaka's book.)|の|が|を|と|の shows possession.
+G|10|から・まで (from, until)|から = from (a time or place). まで = until / up to. A から B まで = from A to B.|から = සිට (වේලාවක් හෝ ස්ථානයක්). まで = දක්වා. A から B まで = A සිට B දක්වා.
+E|九時から五時まで働きます。|Kuji kara goji made hatarakimasu.|I work from 9 to 5.|මම 9 සිට 5 දක්වා රැකියාව කරනවා.
+E|駅から会社まで歩いて十分です。|Eki kara kaisha made aruite jippun desu.|It is ten minutes on foot from the station to the company.|දුම්රිය ස්ථානයේ සිට සමාගම දක්වා පයින් විනාඩි 10යි.
+E|月曜日から金曜日まで学校です。|Getsuyōbi kara kinyōbi made gakkō desu.|School is from Monday to Friday.|පාසල සඳුදා සිට සිකුරාදා දක්වා.
+Q|九時___五時までです。(From nine to five.)|から|まで|に|で|から marks the start.
+Q|五時___働きます。(I work until five.)|まで|から|に|で|まで marks the end.
+Q|東京___大阪まで電車で行きます。(I go from Tokyo to Osaka by train.)|から|まで|を|が|から marks the starting point.
+G|11|や・か (and others, or)|A や B = A and B (and other things). A か B = A or B.|A や B = A සහ B (සහ වෙනත් දේවල්). A か B = A හෝ B.
+E|机の上にペンや本があります。|Tsukue no ue ni pen ya hon ga arimasu.|There are pens, books and so on on the desk.|මේසය උඩ පෑන්, පොත් ආදිය තියෙනවා.
+E|コーヒーかお茶をお願いします。|Kōhī ka ocha o onegaishimasu.|Coffee or tea, please.|කෝපි හෝ තේ දෙන්න.
+E|日曜日か月曜日に行きます。|Nichiyōbi ka getsuyōbi ni ikimasu.|I will go on Sunday or Monday.|මම ඉරිදා හෝ සඳුදා යනවා.
+Q|りんご___バナナを買います。(I buy apples, bananas and so on.)|や|か|を|も|や lists examples.
+Q|コーヒー___お茶をください。(Coffee or tea, please.)|か|や|と|も|か means or.
+Q|バス___電車で行きます。(I go by bus or by train.)|か|や|を|が|か means or.
+G|12|ね・よ (sentence endings)|ね asks for agreement or softens a sentence ("isn't it?"). よ gives information the listener may not know ("you know").|ね එකඟතාවය ඉල්ලයි හෝ වාක්‍යය මෘදු කරයි ("නේ"). よ අසන්නා නොදන්නා තොරතුරක් දෙයි ("බන්").
+E|いい天気ですね。|Ii tenki desu ne.|Nice weather, isn't it?|හොඳ කාලගුණයක්නේ.
+E|電車はもう出ましたよ。|Densha wa mō demashita yo.|The train has already left, you know.|දුම්රිය දැනටමත් ගියා.
+E|高いですね。|Takai desu ne.|It is expensive, isn't it?|මිල වැඩියිනේ.
+Q|いい天気です___。(Nice weather, isn't it?)|ね|よ|を|が|ね seeks agreement.
+Q|あした、雨です___。(It will rain tomorrow, you know.)|よ|ね|を|が|よ gives information.
+Q|このラーメン、おいしいです___。(This ramen is delicious, isn't it?)|ね|よ|を|は|ね seeks agreement.
+G|13|だけ・しか (only)|だけ = only (with a positive verb): 水だけ飲みます. しか + negative = nothing but, only (stronger): 千円しかありません.|だけ = පමණක් (ධනාත්මක ක්‍රියාපද සමඟ): 水だけ飲みます. しか + නිෂේධ = පමණයි (තරමක් අඩුපාඩුවක් ගැන): 千円しかありません.
+E|ごはんだけ食べました。|Gohan dake tabemashita.|I ate only rice.|මම බත් පමණක් කෑවා.
+E|千円しかありません。|Sen en shika arimasen.|I have only 1,000 yen.|මා ළඟ යෙන් 1,000ක් පමණයි තියෙන්නේ.
+E|日本語しかわかりません。|Nihongo shika wakarimasen.|I understand only Japanese.|මට ජපන් භාෂාව පමණයි තේරෙන්නේ.
+Q|水___飲みました。(I drank only water.)|だけ|しか|まで|でも|だけ means only.
+Q|お金が千円___ありません。(I have only 1,000 yen.)|しか|だけ|も|は|しか is used with a negative.
+Q|日曜日___休みです。(Only Sunday is a day off.)|だけ|しか|まで|から|だけ is used with a positive sentence.
+G|14|ずつ (each, at a time)|数 + ずつ means each or at a time: 一人二つずつ (two per person), 少しずつ (little by little).|ගණන + ずつ = බැගින් / එක් වරකට: 一人二つずつ (එක් කෙනෙකුට දෙක බැගින්), 少しずつ (ටිකෙන් ටික).
+E|一人に二つずつあげます。|Hitori ni futatsu zutsu agemasu.|I give two to each person.|මම එක් කෙනෙකුට දෙක බැගින් දෙනවා.
+E|毎日、五つずつ単語を覚えます。|Mainichi, itsutsu zutsu tango o oboemasu.|I memorise five words each day.|මම දිනකට වචන පහ බැගින් ඉගෙන ගන්නවා.
+E|ゆっくり少しずつ話してください。|Yukkuri sukoshi zutsu hanashite kudasai.|Please speak slowly, a little at a time.|හෙමින් ටිකෙන් ටික කතා කරන්න.
+Q|りんごを一人二つ___あげます。(Two apples per person.)|ずつ|だけ|しか|まで|ずつ means each.
+Q|毎日、漢字を三つ___覚えます。(Three kanji each day.)|ずつ|だけ|まで|から|ずつ means each.
+Q|少し___食べてください。(Please eat a little at a time.)|ずつ|だけ|しか|でも|少しずつ means little by little.
+G|15|ぐらい・ごろ (about)|ぐらい = about (an amount or a length of time): 十分ぐらい. ごろ = about (a point in time): 七時ごろ.|ぐらい = ආසන්න වශයෙන් (ප්‍රමාණයක් හෝ කාලසීමාවක්): 十分ぐらい. ごろ = ආසන්න වශයෙන් (වේලාවක්): 七時ごろ.
+E|十分ぐらいかかります。|Jippun gurai kakarimasu.|It takes about ten minutes.|විනාඩි 10ක් පමණ ගතවෙනවා.
+E|七時ごろ起きます。|Shichiji goro okimasu.|I get up at about seven.|මම 7 පමණ නැඟිටිනවා.
+E|駅まで歩いて二十分ぐらいです。|Eki made aruite nijuppun gurai desu.|It is about 20 minutes on foot to the station.|දුම්රිය ස්ථානයට පයින් විනාඩි 20ක් පමණ.
+Q|三時___会いましょう。(Let us meet at about three.)|ごろ|ぐらい|まで|だけ|ごろ is for a point in time.
+Q|二時間___かかります。(It takes about two hours.)|ぐらい|ごろ|まで|ずつ|ぐらい is for amounts and durations.
+Q|毎日、六時___起きます。(I get up at about six every day.)|ごろ|ぐらい|ずつ|しか|ごろ is for the time of day.
+G|16|まで・までに (until, by)|まで = until (the action continues): 五時まで働きます. までに = by (a deadline): 五時までに来てください.|まで = දක්වා (ක්‍රියාව දිගටම සිදුවේ): 五時まで働きます. までに = ... වන විට (අවසාන දිනය): 五時までに来てください.
+E|五時まで働きます。|Goji made hatarakimasu.|I work until five.|මම 5 දක්වා රැකියාව කරනවා.
+E|金曜日までに出してください。|Kinyōbi made ni dashite kudasai.|Please hand it in by Friday.|සිකුරාදා වන විට ඉදිරිපත් කරන්න.
+E|九時までに会社へ来てください。|Kuji made ni kaisha e kite kudasai.|Please come to the company by nine.|9 වන විට සමාගමට එන්න.
+Q|毎日、八時___勉強します。(I study until eight every day.)|まで|までに|から|ごろ|まで means until.
+Q|明日の朝九時___来てください。(Please come by nine tomorrow morning.)|までに|まで|から|ずつ|までに is a deadline.
+Q|月曜日___書類を出してください。(Please hand in the documents by Monday.)|までに|まで|から|で|までに is a deadline.
+G|17|とか・など (such as)|A とか B とか = things like A and B (casual). A や B など = A, B and so on (a little more formal).|A とか B とか = A, B වැනි දේවල් (අවිධිමත්). A や B など = A, B ආදිය (තරමක් විධිමත්).
+E|休みの日は掃除とか洗濯とかをします。|Yasumi no hi wa sōji toka sentaku toka o shimasu.|On days off I do things like cleaning and laundry.|නිවාඩු දවසට මම පිරිසිදු කිරීම, රෙදි සෝදීම වැනි දේ කරනවා.
+E|寿司や天ぷらなどが有名です。|Sushi ya tenpura nado ga yūmei desu.|Sushi, tempura and so on are famous.|සුෂි, ටෙම්පුරා ආදිය ප්‍රසිද්ධයි.
+E|りんごやバナナなどを買いました。|Ringo ya banana nado o kaimashita.|I bought apples, bananas and so on.|මම ඇපල්, කෙසෙල් ආදිය මිලදී ගත්තා.
+Q|休みの日は掃除___洗濯とかをします。(On days off I do cleaning, laundry and so on.)|とか|など|だけ|しか|A とか B とか.
+Q|寿司や天ぷら___が有名です。(Sushi, tempura and so on are famous.)|など|だけ|ずつ|しか|A や B など.
+Q|コーヒー___お茶などを飲みます。(I drink coffee, tea and so on.)|や|だけ|まで|しか|A や B lists examples.
+G|18|ので (because)|A ので、B = because A, B (polite, objective). After a noun or な-adjective use なので: 雨なので.|A ので、B = A නිසා B (ආචාරශීලී, වාස්තවික). නාමයක් හෝ な-adjective පසු なので: 雨なので.
+E|雨なので、行きません。|Ame na node, ikimasen.|Because it is raining, I will not go.|වහින නිසා මම යන්නේ නැහැ.
+E|熱があるので、休みます。|Netsu ga aru node, yasumimasu.|Because I have a fever, I will take a day off.|උණක් තියෙන නිසා මම නිවාඩු ගන්නවා.
+E|時間がないので、タクシーで行きます。|Jikan ga nai node, takushī de ikimasu.|Because I have no time, I will go by taxi.|වේලාව නැති නිසා මම ටැක්සියෙන් යනවා.
+Q|雨___ので、家にいます。(Because it is raining, I stay home.)|な|の|に|が|A noun + なので.
+Q|熱がある___、休みます。(Because I have a fever, I will rest.)|ので|のに|けど|でも|ので gives a reason.
+Q|忙しい___、行きません。(Because I am busy, I will not go.)|ので|のに|けど|でも|ので gives a reason.
+G|19|けど・が・のに (but, although)|けど / が = but. のに = although (something unexpected): 勉強したのに、わかりません.|けど / が = නමුත්. のに = ... වුවත් (අනපේක්ෂිත දෙයක්): 勉強したのに、わかりません.
+E|高いですけど、おいしいです。|Takai desu kedo, oishii desu.|It is expensive, but it is delicious.|මිල වැඩියි, ඒත් රසයි.
+E|勉強したのに、わかりません。|Benkyō shita noni, wakarimasen.|Even though I studied, I do not understand.|ඉගෙන ගත්තත්, මට තේරෙන්නේ නැහැ.
+E|日本語は難しいですが、おもしろいです。|Nihongo wa muzukashii desu ga, omoshiroi desu.|Japanese is difficult, but interesting.|ජපන් භාෂාව අමාරුයි, ඒත් රසවත්.
+Q|高いです___、買います。(It is expensive, but I will buy it.)|けど|ので|から|まで|けど means but.
+Q|熱がある___、会社へ行きます。(Even though I have a fever, I go to work.)|のに|ので|から|だけ|のに means although.
+Q|日本語は難しい___、おもしろいです。(Japanese is difficult but interesting.)|が|ので|から|だけ|が means but.
+G|20|と (quoting, thinking)|〜と言います = say that ...; 〜と思います = think that .... と marks the words or thought.|〜と言います = ... කියා කියනවා; 〜と思います = ... කියා හිතනවා. と මගින් කියන දේ හෝ හිතන දේ දක්වයි.
+E|「ありがとう」と言います。|"Arigatō" to iimasu.|I say "thank you".|මම "ස්තූතියි" කියනවා.
+E|明日は雨だと思います。|Ashita wa ame da to omoimasu.|I think it will rain tomorrow.|හෙට වහිනවා කියා මම හිතනවා.
+E|田中さんは来ると言いました。|Tanaka-san wa kuru to iimashita.|Mr. Tanaka said he would come.|ටනාකා මහතා එනවා කියා කීවා.
+Q|「いただきます」___言います。(I say "itadakimasu".)|と|を|に|で|と marks the quoted words.
+Q|明日は雨だ___思います。(I think it will rain tomorrow.)|と|を|に|が|と marks what you think.
+Q|先生は「あした休みです」___言いました。(The teacher said "tomorrow is a holiday".)|と|を|に|で|と marks the quote.
+G|21|に (purpose, frequency)|ます-stem + に行きます = go in order to do: 買い物に行きます. 時間 + に + 回数 = how often: 一週間に二回.|ます-stem + に行きます = ... කරන්න යනවා: 買い物に行きます. කාලය + に + වාර ගණන = කොපමණ වාරයක්ද: 一週間に二回.
+E|買い物に行きます。|Kaimono ni ikimasu.|I go shopping.|මම සාප්පු යනවා.
+E|日本語を勉強しに来ました。|Nihongo o benkyō shi ni kimashita.|I came to study Japanese.|මම ජපන් භාෂාව ඉගෙන ගන්න ආවා.
+E|一週間に二回、掃除します。|Isshūkan ni nikai, sōji shimasu.|I clean twice a week.|මම සතියකට දෙවරක් පිරිසිදු කරනවා.
+Q|映画を見___行きます。(I go to see a movie.)|に|で|を|と|ます-stem + に + 行きます.
+Q|一週間___三回、日本語の学校へ行きます。(I go three times a week.)|に|で|を|が|に marks how often.
+Q|ごはんを食べ___来ました。(I came to eat.)|に|で|を|が|ます-stem + に + 来ます.
+G|22|でも (even, or something)|でも = even: 日曜日でも働きます. でも after a noun in an invitation = ... or something: お茶でも飲みませんか.|でも = ... පවා: 日曜日でも働きます. ආරාධනාවකදී නාමයකට පසු でも = ... හරි වගේ දෙයක්: お茶でも飲みませんか.
+E|コーヒーでも飲みませんか。|Kōhī demo nomimasen ka.|Would you like to have coffee or something?|කෝපි හරි බොමුද?
+E|子どもでもわかります。|Kodomo demo wakarimasu.|Even a child understands.|ළමයෙකුටත් තේරෙනවා.
+E|日曜日でも会社があります。|Nichiyōbi demo kaisha ga arimasu.|There is work even on Sundays.|ඉරිදාවත් රැකියාව තියෙනවා.
+Q|お茶___飲みませんか。(Would you like some tea or something?)|でも|だけ|しか|ずつ|でも softens an invitation.
+Q|日曜日___働きます。(I work even on Sundays.)|でも|だけ|ずつ|しか|でも means even.
+Q|子ども___できます。(Even a child can do it.)|でも|しか|ずつ|まで|でも means even.
+G|23|は and が (topic and subject)|は marks a known topic or a contrast. が marks new information or the answer to a question word (だれ, 何, どこ): だれが来ましたか。田中さんが来ました.|は දන්නා මාතෘකාවක් හෝ වෙනසක් දක්වයි. が අලුත් තොරතුරක් හෝ ප්‍රශ්නාර්ථ වචනයක් (だれ, 何, どこ) සඳහා පිළිතුර දක්වයි: だれが来ましたか。田中さんが来ました.
+E|だれが行きますか。|Dare ga ikimasu ka.|Who will go?|කවුද යන්නේ?
+E|田中さんが来ました。|Tanaka-san ga kimashita.|Mr. Tanaka came (it was him).|ටනාකා මහතා ආවා (ඔහුයි ආවේ).
+E|田中さんは来ました。|Tanaka-san wa kimashita.|As for Mr. Tanaka, he came.|ටනාකා මහතා ගැන කියනවා නම්, ඔහු ආවා.
+Q|だれ___来ましたか。(Who came?)|が|は|を|に|A question word takes が.
+Q|(Answering "who came?") 田中さん___来ました。|が|は|を|で|The answer to a question word uses が.
+Q|わたし___ニマルです。(As for me, I am Nimal.)|は|が|を|に|は marks the known topic.
+G|24|を (route, place you leave)|を also marks the route you move along or the place you leave: 道を歩きます, 橋を渡ります, 家を出ます.|を ගමන් කරන මාර්ගය හෝ පිටවන ස්ථානය ද දක්වයි: 道を歩きます, 橋を渡ります, 家を出ます.
+E|毎朝、公園を歩きます。|Maiasa, kōen o arukimasu.|I walk through the park every morning.|මම සෑම උදෑසනම උද්‍යානයේ ඇවිදිනවා.
+E|橋を渡ります。|Hashi o watarimasu.|I cross the bridge.|මම පාලම හරහා යනවා.
+E|八時に家を出ます。|Hachiji ni ie o demasu.|I leave home at eight.|මම 8ට ගෙදරින් පිටවෙනවා.
+Q|道___歩きます。(I walk along the road.)|を|で|に|が|を marks the route of movement.
+Q|八時に家___出ます。(I leave home at eight.)|を|に|で|が|出る takes を for the place you leave.
+Q|大きい道___渡ります。(I cross the big road.)|を|に|で|と|渡る takes を for what you cross.

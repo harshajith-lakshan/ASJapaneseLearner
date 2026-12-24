@@ -1,0 +1,136 @@
+# japanese|kana|group (1 godan, 2 ichidan, 3 irregular)|english|sinhala
+食べる|たべる|2|to eat|කන්න
+飲む|のむ|1|to drink|බොන්න
+見る|みる|2|to see / watch|බලන්න
+聞く|きく|1|to listen / ask|අහන්න
+読む|よむ|1|to read|කියවන්න
+書く|かく|1|to write|ලියන්න
+話す|はなす|1|to speak|කතා කරන්න
+行く|いく|1|to go|යන්න
+来る|くる|3|to come|එන්න
+する|する|3|to do|කරන්න
+買う|かう|1|to buy|මිලදී ගන්න
+待つ|まつ|1|to wait|බලා සිටින්න
+持つ|もつ|1|to hold / carry|අතේ තබාගන්න
+乗る|のる|1|to ride / board|නගින්න
+降りる|おりる|2|to get off|බහින්න
+着る|きる|2|to wear (clothes)|අඳින්න
+洗う|あらう|1|to wash|සෝදන්න
+使う|つかう|1|to use|පාවිච්චි කරන්න
+作る|つくる|1|to make|හදන්න
+教える|おしえる|2|to teach / tell|උගන්වන්න
+習う|ならう|1|to learn (from someone)|ඉගෙන ගන්න
+覚える|おぼえる|2|to memorize / remember|මතක තබාගන්න
+忘れる|わすれる|2|to forget|අමතක වෙන්න
+分かる|わかる|1|to understand|තේරුම් ගන්න
+思う|おもう|1|to think|සිතන්න
+言う|いう|1|to say|කියන්න
+知る|しる|1|to get to know|දැනගන්න
+住む|すむ|1|to live (reside)|පදිංචි වෙන්න
+働く|はたらく|1|to work|රැකියාව කරන්න
+休む|やすむ|1|to rest / be absent|විවේක ගන්න
+起きる|おきる|2|to wake up / get up|අවදි වෙන්න
+寝る|ねる|2|to sleep / go to bed|නිදාගන්න
+帰る|かえる|1|to return home|ආපසු යන්න
+入る|はいる|1|to enter|ඇතුල් වෙන්න
+出る|でる|2|to go out / leave|පිටවෙන්න
+開ける|あける|2|to open (something)|විවෘත කරන්න
+閉める|しめる|2|to close (something)|වසන්න
+始まる|はじまる|1|to begin|ආරම්භ වෙන්න
+終わる|おわる|1|to end|අවසන් වෙන්න
+歩く|あるく|1|to walk|ඇවිදින්න
+走る|はしる|1|to run|දුවන්න
+泳ぐ|およぐ|1|to swim|පිහිනන්න
+遊ぶ|あそぶ|1|to play / hang out|සෙල්ලම් කරන්න
+歌う|うたう|1|to sing|ගී ගායනා කරන්න
+呼ぶ|よぶ|1|to call / summon|අමතන්න
+貸す|かす|1|to lend|ණයට දෙන්න
+借りる|かりる|2|to borrow|ණයට ගන්න
+あげる|あげる|2|to give (to others)|දෙන්න
+もらう|もらう|1|to receive|ලබා ගන්න
+払う|はらう|1|to pay|ගෙවන්න
+探す|さがす|1|to look for|සොයන්න
+手伝う|てつだう|1|to help|උදව් කරන්න
+座る|すわる|1|to sit|වාඩි වෙන්න
+泊まる|とまる|1|to stay overnight|නවාතැන් ගන්න
+疲れる|つかれる|2|to get tired|මහන්සි වෙන්න
+笑う|わらう|1|to laugh|සිනාසෙන්න
+泣く|なく|1|to cry|අඬන්න
+ある|ある|1|to exist (things)|තිබෙන්න
+いる|いる|2|to exist (people / animals)|සිටින්න
+勉強する|べんきょうする|3|to study|අධ්‍යයනය කරන්න
+予約する|よやくする|3|to reserve|වෙන් කරගන්න
+電話する|でんわする|3|to phone|දුරකථන ඇමතුමක් දෙන්න
+掃除する|そうじする|3|to clean|පිරිසිදු කරන්න
+洗濯する|せんたくする|3|to do laundry|රෙදි සෝදන්න
+結婚する|けっこんする|3|to marry|විවාහ වෙන්න
+練習する|れんしゅうする|3|to practise|පුහුණු වෙන්න
+質問する|しつもんする|3|to ask a question|ප්‍රශ්න අහන්න
+散歩する|さんぽする|3|to take a walk|ඇවිදින්න යන්න
+料理する|りょうりする|3|to cook|උයන්න
+見せる|みせる|2|to show|පෙන්වන්න
+出かける|でかける|2|to go out|පිටතට යන්න
+始める|はじめる|2|to start (something)|ආරම්භ කරන්න
+止める|とめる|2|to stop (something)|නවත්වන්න
+辞める|やめる|2|to quit|අත්හරින්න / ඉවත් වෙන්න
+決める|きめる|2|to decide|තීරණය කරන්න
+集める|あつめる|2|to collect / gather|එකතු කරන්න
+調べる|しらべる|2|to look up / investigate|සොයා බලන්න
+伝える|つたえる|2|to convey / pass on|දැනුම් දෙන්න
+答える|こたえる|2|to answer|පිළිතුරු දෙන්න
+考える|かんがえる|2|to think about|කල්පනා කරන්න
+変える|かえる|2|to change (something)|වෙනස් කරන්න
+慣れる|なれる|2|to get used to|හුරු වෙන්න
+続ける|つづける|2|to continue|දිගටම කරන්න
+つける|つける|2|to turn on / attach|දල්වන්න / සවි කරන්න
+捨てる|すてる|2|to throw away|විසි කරන්න
+届ける|とどける|2|to deliver / report|බාර දෙන්න
+見つける|みつける|2|to find|සොයා ගන්න
+乗り換える|のりかえる|2|to change (trains)|මාරු වෙන්න (දුම්රිය)
+かける|かける|2|to make (a call) / hang|ඇමතුමක් ගන්න / එල්ලන්න
+入れる|いれる|2|to put in|ඇතුල් කරන්න
+落ちる|おちる|2|to fall|වැටෙන්න
+増える|ふえる|2|to increase|වැඩි වෙන්න
+遅れる|おくれる|2|to be late|ප්‍රමාද වෙන්න
+消す|けす|1|to turn off / erase|නිවා දමන්න / මකන්න
+出す|だす|1|to take out / hand in|එළියට ගන්න / ඉදිරිපත් කරන්න
+会う|あう|1|to meet|හමුවෙන්න
+急ぐ|いそぐ|1|to hurry|ඉක්මන් කරන්න
+置く|おく|1|to put / place|තබන්න
+押す|おす|1|to push / press|තල්ලු කරන්න
+引く|ひく|1|to pull|අදින්න
+取る|とる|1|to take|ගන්න
+切る|きる|1|to cut|කපන්න
+送る|おくる|1|to send|යවන්න
+返す|かえす|1|to return (something)|ආපසු දෙන්න
+直す|なおす|1|to fix / correct|නිවැරදි කරන්න
+頼む|たのむ|1|to ask / request|ඉල්ලන්න
+頑張る|がんばる|1|to do one's best|උපරිම උත්සාහ කරන්න
+困る|こまる|1|to be in trouble|අපහසුතාවයට පත් වෙන්න
+動く|うごく|1|to move / run (machine)|චලනය වෙන්න
+減る|へる|1|to decrease|අඩු වෙන්න
+変わる|かわる|1|to change (by itself)|වෙනස් වෙන්න
+無くす|なくす|1|to lose (something)|නැති කරගන්න
+落とす|おとす|1|to drop|බිම හෙළන්න
+着く|つく|1|to arrive|ළඟා වෙන්න
+通る|とおる|1|to pass through|ගමන් කරන්න
+渡る|わたる|1|to cross|එගොඩ වෙන්න
+曲がる|まがる|1|to turn|හැරෙන්න
+止まる|とまる|1|to stop (by itself)|නවතින්න
+開く|あく|1|to open (by itself)|ඇරෙන්න
+閉まる|しまる|1|to close (by itself)|වැසෙන්න
+要る|いる|1|to need|අවශ්‍ය වෙන්න
+治る|なおる|1|to recover / heal|සනීප වෙන්න
+ひく|ひく|1|to catch (a cold)|(සෙම්ප්‍රතිශ්‍යාව) ගන්න
+間に合う|まにあう|1|to be in time|වේලාවට ළඟා වෙන්න
+申し込む|もうしこむ|1|to apply|අයදුම් කරන්න
+確認する|かくにんする|3|to confirm / check|තහවුරු කරන්න
+連絡する|れんらくする|3|to contact|සම්බන්ධ වෙන්න
+相談する|そうだんする|3|to consult|උපදෙස් ගන්න
+説明する|せつめいする|3|to explain|පැහැදිලි කරන්න
+出発する|しゅっぱつする|3|to depart|පිටත් වෙන්න
+到着する|とうちゃくする|3|to arrive (formal)|ළඟා වෙන්න (විධිමත්)
+引っ越しする|ひっこしする|3|to move house|ගෙදර මාරු වෙන්න
+入院する|にゅういんする|3|to be hospitalised|රෝහල්ගත වෙන්න
+運転する|うんてんする|3|to drive|පදවන්න
+買い物する|かいものする|3|to go shopping|සාප්පු යන්න

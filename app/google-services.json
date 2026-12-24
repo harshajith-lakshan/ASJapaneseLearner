@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "311486461770",
+    "project_id": "as-japanese-learner",
+    "storage_bucket": "as-japanese-learner.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:311486461770:android:57c19cd65a78097a6073b3",
+        "android_client_info": {
+          "package_name": "com.asjapaneselearner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7lYINbMKTaF-QqH3q12vkER338h3wvEQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

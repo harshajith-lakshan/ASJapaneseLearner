@@ -1,0 +1,51 @@
+# japanese|kana|type (i or na)|english|sinhala
+大きい|おおきい|i|big|විශාල
+小さい|ちいさい|i|small|කුඩා
+新しい|あたらしい|i|new|අලුත්
+古い|ふるい|i|old (things)|පරණ
+高い|たかい|i|expensive / tall|මිල වැඩි / උස
+安い|やすい|i|cheap|මිල අඩු
+近い|ちかい|i|near|ළඟ
+遠い|とおい|i|far|ඈත
+難しい|むずかしい|i|difficult|අමාරු
+易しい|やさしい|i|easy|පහසු
+楽しい|たのしい|i|fun / enjoyable|විනෝදජනක
+忙しい|いそがしい|i|busy|කාර්යබහුල
+暑い|あつい|i|hot (weather)|උණුසුම්
+寒い|さむい|i|cold (weather)|සීතල
+おいしい|おいしい|i|delicious|රසවත්
+痛い|いたい|i|painful|රිදෙන
+いい|いい|i|good|හොඳ
+長い|ながい|i|long|දිග
+短い|みじかい|i|short|කෙටි
+多い|おおい|i|many / much|බොහෝ
+少ない|すくない|i|few / little|ස්වල්ප
+重い|おもい|i|heavy|බර
+軽い|かるい|i|light (weight)|සැහැල්ලු
+きれい|きれい|na|pretty / clean|ලස්සන / පිරිසිදු
+元気|げんき|na|healthy / energetic|සනීපයෙන් / ශක්තිමත්
+静か|しずか|na|quiet|නිශ්ශබ්ද
+有名|ゆうめい|na|famous|ප්‍රසිද්ධ
+便利|べんり|na|convenient|පහසුකම් සහිත
+大丈夫|だいじょうぶ|na|all right / OK|කමක් නැහැ
+好き|すき|na|liked / fond of|කැමති
+上手|じょうず|na|good at|දක්ෂ
+下手|へた|na|poor at|දුර්වල
+親切|しんせつ|na|kind|කරුණාවන්ත
+大切|たいせつ|na|important|වැදගත්
+簡単|かんたん|na|simple / easy|සරල
+正しい|ただしい|i|correct|නිවැරදි
+眠い|ねむい|i|sleepy|නින්ද යනවා
+うるさい|うるさい|i|noisy / annoying|ඝෝෂාකාරී
+汚い|きたない|i|dirty|අපිරිසිදු
+危ない|あぶない|i|dangerous|අනතුරුදායකයි
+明るい|あかるい|i|bright|දීප්තිමත්
+暗い|くらい|i|dark|අඳුරු
+広い|ひろい|i|wide / spacious|පුළුල්
+狭い|せまい|i|narrow / cramped|පටුයි
+大変|たいへん|na|tough / serious|අමාරු / බරපතල
+必要|ひつよう|na|necessary|අවශ්‍ය
+無理|むり|na|impossible / unreasonable|කළ නොහැකි
+自由|じゆう|na|free / unrestricted|නිදහස්
+安全|あんぜん|na|safe|ආරක්ෂිත
+丁寧|ていねい|na|polite / careful|ආචාරශීලී / සැලකිලිමත්

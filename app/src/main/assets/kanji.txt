@@ -1,0 +1,314 @@
+# kanji|reading (kana)|romaji|english|sinhala|strokes|example: word (reading) meaning
+日|ひ|hi|Sun / day|ඉර / දිනය|4|日本 (にほん) Japan
+月|つき|tsuki|Moon / month|සඳ / මාසය|4|月曜日 (げつようび) Monday
+火|ひ|hi|Fire|ගින්න|4|火曜日 (かようび) Tuesday
+水|みず|mizu|Water|වතුර|4|水曜日 (すいようび) Wednesday
+木|き|ki|Tree|ගස|4|木曜日 (もくようび) Thursday
+金|かね|kane|Gold / money|රන් / මුදල්|8|金曜日 (きんようび) Friday
+土|つち|tsuchi|Earth / soil|පස|3|土曜日 (どようび) Saturday
+人|ひと|hito|Person|පුද්ගලයා|2|日本人 (にほんじん) Japanese person
+大|おおきい|ōkii|Big|විශාල|3|大学 (だいがく) university
+小|ちいさい|chiisai|Small|කුඩා|3|小学校 (しょうがっこう) elementary school
+山|やま|yama|Mountain|කන්ද|3|富士山 (ふじさん) Mt. Fuji
+川|かわ|kawa|River|ගඟ|3|大きい川 (おおきいかわ) a big river
+口|くち|kuchi|Mouth|කට|3|出口 (でぐち) exit
+目|め|me|Eye|ඇස|5|目薬 (めぐすり) eye drops
+手|て|te|Hand|අත|4|上手 (じょうず) skilled
+本|ほん|hon|Book / origin|පොත / මූලය|5|本屋 (ほんや) bookshop
+学|がく|gaku|Study|ඉගෙනීම|8|学生 (がくせい) student
+生|せい|sei|Life / birth|ජීවිතය|5|先生 (せんせい) teacher
+先|せん|sen|Previous / ahead|පෙර|6|先週 (せんしゅう) last week
+車|くるま|kuruma|Car|මෝටර් රථය|7|電車 (でんしゃ) train
+一|いち|ichi|One|එක|1|一人 (ひとり) one person
+二|に|ni|Two|දෙක|2|二人 (ふたり) two people
+三|さん|san|Three|තුන|3|三月 (さんがつ) March
+四|よん|yon|Four|හතර|5|四時 (よじ) four o'clock
+五|ご|go|Five|පහ|4|五月 (ごがつ) May
+六|ろく|roku|Six|හය|4|六時 (ろくじ) six o'clock
+七|なな|nana|Seven|හත|2|七時 (しちじ) seven o'clock
+八|はち|hachi|Eight|අට|2|八時 (はちじ) eight o'clock
+九|きゅう|kyū|Nine|නවය|2|九時 (くじ) nine o'clock
+十|じゅう|jū|Ten|දහය|2|十分 (じゅっぷん) ten minutes
+百|ひゃく|hyaku|Hundred|සියය|6|三百円 (さんびゃくえん) 300 yen
+千|せん|sen|Thousand|දහස|3|千円 (せんえん) 1,000 yen
+万|まん|man|Ten thousand|දස දහස|3|一万円 (いちまんえん) 10,000 yen
+円|えん|en|Yen / circle|යෙන් / රවුම|4|百円 (ひゃくえん) 100 yen
+年|ねん|nen|Year|අවුරුද්ද|6|今年 (ことし) this year
+時|じ|ji|Time / o'clock|වේලාව|10|時計 (とけい) clock
+分|ふん|fun|Minute / part|විනාඩිය|4|五分 (ごふん) five minutes
+半|はん|han|Half|භාගය|5|二時半 (にじはん) half past two
+今|いま|ima|Now|දැන්|4|今日 (きょう) today
+何|なに|nani|What|මොකක්ද|7|何時 (なんじ) what time
+午|ご|go|Noon|දහවල|4|午前 (ごぜん) AM
+前|まえ|mae|Front / before|ඉදිරිය / පෙර|9|駅の前 (えきのまえ) in front of the station
+後|あと|ato|After / behind|පසු / පිටුපස|9|午後 (ごご) PM
+毎|まい|mai|Every|සෑම|6|毎日 (まいにち) every day
+週|しゅう|shū|Week|සතිය|11|来週 (らいしゅう) next week
+上|うえ|ue|Up / above|උඩ|3|机の上 (つくえのうえ) on the desk
+下|した|shita|Down / under|යට|3|机の下 (つくえのした) under the desk
+中|なか|naka|Inside / middle|ඇතුළත / මැද|4|中国 (ちゅうごく) China
+外|そと|soto|Outside|පිටත|5|外国 (がいこく) foreign country
+右|みぎ|migi|Right|දකුණු පස|5|右手 (みぎて) right hand
+左|ひだり|hidari|Left|වම් පස|5|左手 (ひだりて) left hand
+北|きた|kita|North|උතුර|5|北口 (きたぐち) north exit
+南|みなみ|minami|South|දකුණු දිශාව|9|南口 (みなみぐち) south exit
+東|ひがし|higashi|East|නැගෙනහිර|8|東京 (とうきょう) Tokyo
+西|にし|nishi|West|බටහිර|6|西口 (にしぐち) west exit
+父|ちち|chichi|Father|තාත්තා|4|お父さん (おとうさん) someone's father
+母|はは|haha|Mother|අම්මා|5|お母さん (おかあさん) someone's mother
+男|おとこ|otoko|Man / male|පිරිමි|7|男の人 (おとこのひと) a man
+女|おんな|onna|Woman / female|කාන්තා|3|女の人 (おんなのひと) a woman
+子|こ|ko|Child|දරුවා|3|子ども (こども) child
+友|とも|tomo|Friend|මිතුරා|4|友達 (ともだち) friend
+休|やすむ|yasumu|Rest / holiday|විවේක / නිවාඩු|6|休み (やすみ) day off
+見|みる|miru|See / watch|බලන්න|7|見ます (みます) watch
+聞|きく|kiku|Listen / ask|අහන්න|14|聞きます (ききます) listen
+読|よむ|yomu|Read|කියවන්න|14|読みます (よみます) read
+書|かく|kaku|Write|ලියන්න|10|書きます (かきます) write
+食|たべる|taberu|Eat|කන්න|9|食べ物 (たべもの) food
+飲|のむ|nomu|Drink|බොන්න|12|飲み物 (のみもの) drink
+行|いく|iku|Go|යන්න|6|行きます (いきます) go
+来|くる|kuru|Come|එන්න|7|来ます (きます) come
+出|でる|deru|Go out|පිටවෙන්න|5|出ます (でます) go out
+入|はいる|hairu|Enter|ඇතුල් වෙන්න|2|入口 (いりぐち) entrance
+買|かう|kau|Buy|මිලදී ගන්න|12|買い物 (かいもの) shopping
+高|たかい|takai|Expensive / tall|මිල වැඩි / උස|10|高い (たかい) expensive
+安|やすい|yasui|Cheap|මිල අඩු|6|安い (やすい) cheap
+新|あたらしい|atarashii|New|අලුත්|13|新聞 (しんぶん) newspaper
+古|ふるい|furui|Old|පරණ|5|古い (ふるい) old
+国|くに|kuni|Country|රට|8|お国 (おくに) your country
+語|ご|go|Language|භාෂාව|14|日本語 (にほんご) Japanese language
+電|でん|den|Electricity|විදුලිය|13|電話 (でんわ) telephone
+話|はなす|hanasu|Speak / talk|කතා කරන්න|13|話します (はなします) speak
+駅|えき|eki|Station|දුම්රිය ස්ථානය|14|駅前 (えきまえ) in front of the station
+会|あう|au|Meet / company|හමුවීම / සමාගම|6|会社 (かいしゃ) company
+社|しゃ|sha|Company / shrine|සමාගම|7|会社員 (かいしゃいん) company employee
+天|てん|ten|Sky / heaven|අහස|4|天気 (てんき) weather
+気|き|ki|Spirit / mood|හැඟීම / චිත්ත|6|元気 (げんき) healthy
+雨|あめ|ame|Rain|වැස්ස|8|大雨 (おおあめ) heavy rain
+店|みせ|mise|Shop|කඩය|8|店員 (てんいん) shop clerk
+道|みち|michi|Road / way|මාර්ගය|12|道に迷います (みちにまよいます) get lost
+病|びょう|byō|Illness|රෝගය|10|病院 (びょういん) hospital
+院|いん|in|Institution / hall|ආයතනය|10|病院 (びょういん) hospital
+名|な|na|Name|නම|6|名前 (なまえ) name
+長|ながい|nagai|Long / chief|දිග / ප්‍රධාන|8|長い (ながい) long
+同|おなじ|onaji|Same|සමාන|6|同じ (おなじ) same
+事|こと|koto|Thing / matter|කාරණය|8|仕事 (しごと) work
+自|じ|ji|Self|තමා|6|自分 (じぶん) oneself
+間|あいだ|aida|Between / interval|අතර|12|時間 (じかん) time
+校|こう|kō|School|පාසල|10|学校 (がっこう) school
+白|しろい|shiroi|White|සුදු|5|白い (しろい) white
+曜|よう|yō|Day of the week|සතියේ දිනය|18|日曜日 (にちようび) Sunday
+家|いえ|ie|House / family|ගෙදර / පවුල|10|家族 (かぞく) family
+室|しつ|shitsu|Room|කාමරය|9|教室 (きょうしつ) classroom
+屋|や|ya|Shop / roof|කඩය / වහලය|9|部屋 (へや) room
+町|まち|machi|Town|නගරය|7|町 (まち) town
+市|し|shi|City / market|නගරය / වෙළඳපොල|5|市 (し) city
+村|むら|mura|Village|ගම|7|村 (むら) village
+京|きょう|kyō|Capital|අගනුවර|8|東京 (とうきょう) Tokyo
+工|こう|kō|Craft / construction|ශිල්පය|3|工場 (こうじょう) factory
+場|ば|ba|Place|ස්ථානය|12|工場 (こうじょう) factory
+銀|ぎん|gin|Silver|රිදී|14|銀行 (ぎんこう) bank
+空|そら|sora|Sky / empty|අහස / හිස්|8|空港 (くうこう) airport
+港|みなと|minato|Port|වරාය|12|空港 (くうこう) airport
+海|うみ|umi|Sea|මුහුද|9|海 (うみ) sea
+地|ち|chi|Ground / earth|බිම|6|地図 (ちず) map
+図|ず|zu|Diagram / map|රූප සටහන|7|地図 (ちず) map
+館|かん|kan|Building / hall|ශාලාව|16|図書館 (としょかん) library
+公|こう|kō|Public|පොදු|4|公園 (こうえん) park
+園|えん|en|Garden / park|උද්‍යානය|13|公園 (こうえん) park
+春|はる|haru|Spring|වසන්තය|9|春 (はる) spring
+夏|なつ|natsu|Summer|ගිම්හානය|10|夏休み (なつやすみ) summer holiday
+秋|あき|aki|Autumn|සරත් සෘතුව|9|秋 (あき) autumn
+冬|ふゆ|fuyu|Winter|ශීත සෘතුව|5|冬 (ふゆ) winter
+朝|あさ|asa|Morning|උදෑසන|12|毎朝 (まいあさ) every morning
+昼|ひる|hiru|Daytime / noon|දහවල්|9|昼ご飯 (ひるごはん) lunch
+夜|よる|yoru|Night|රාත්‍රිය|8|今夜 (こんや) tonight
+晩|ばん|ban|Evening|සවස|12|晩ご飯 (ばんごはん) dinner
+早|はやい|hayai|Early|කලින්|6|早い (はやい) early
+去|さる|saru|Past / leave|පසුගිය|5|去年 (きょねん) last year
+昨|さく|saku|Yesterday / last|ඊයේ|9|昨日 (きのう) yesterday
+明|あかるい|akarui|Bright / tomorrow|දීප්තිමත් / හෙට|8|明日 (あした) tomorrow
+兄|あに|ani|Older brother|අයියා|5|お兄さん (おにいさん) someone's older brother
+姉|あね|ane|Older sister|අක්කා|8|お姉さん (おねえさん) someone's older sister
+弟|おとうと|otōto|Younger brother|මල්ලි|7|弟 (おとうと) younger brother
+妹|いもうと|imōto|Younger sister|නංගි|8|妹 (いもうと) younger sister
+族|ぞく|zoku|Tribe / family|ගෝත්‍රය / පවුල|11|家族 (かぞく) family
+私|わたし|watashi|I / private|මම / පෞද්ගලික|7|私 (わたし) I
+使|つかう|tsukau|Use|පාවිච්චි කරන්න|8|使います (つかいます) use
+作|つくる|tsukuru|Make|හදන්න|7|作ります (つくります) make
+持|もつ|motsu|Hold / have|අතේ තබාගන්න|9|持ちます (もちます) hold
+待|まつ|matsu|Wait|බලා සිටින්න|9|待ちます (まちます) wait
+思|おもう|omou|Think|සිතන්න|9|思います (おもいます) think
+知|しる|shiru|Know|දැනගන්න|8|知ります (しります) get to know
+教|おしえる|oshieru|Teach|උගන්වන්න|11|教えます (おしえます) teach
+習|ならう|narau|Learn|ඉගෙන ගන්න|11|習います (ならいます) learn
+歩|あるく|aruku|Walk|ඇවිදින්න|8|歩きます (あるきます) walk
+走|はしる|hashiru|Run|දුවන්න|7|走ります (はしります) run
+立|たつ|tatsu|Stand|සිටගන්න|5|立ちます (たちます) stand
+開|あける|akeru|Open|විවෘත කරන්න|12|開けます (あけます) open
+閉|しめる|shimeru|Close|වසන්න|11|閉めます (しめます) close
+始|はじまる|hajimaru|Begin|ආරම්භ වෙන්න|8|始まります (はじまります) begin
+終|おわる|owaru|End|අවසන් වෙන්න|11|終わります (おわります) end
+働|はたらく|hataraku|Work|රැකියාව කරන්න|13|働きます (はたらきます) work
+乗|のる|noru|Ride|නගින්න|9|乗ります (のります) ride
+降|おりる|oriru|Get off / fall|බහින්න|10|降ります (おります) get off
+言|いう|iu|Say|කියන්න|7|言います (いいます) say
+住|すむ|sumu|Live (reside)|පදිංචි වෙන්න|7|住みます (すみます) live
+貸|かす|kasu|Lend|ණයට දෙන්න|12|貸します (かします) lend
+借|かりる|kariru|Borrow|ණයට ගන්න|10|借ります (かります) borrow
+着|きる|kiru|Wear / arrive|අඳින්න / පැමිණෙන්න|12|着ます (きます) wear
+洗|あらう|arau|Wash|සෝදන්න|9|洗います (あらいます) wash
+売|うる|uru|Sell|විකුණන්න|7|売ります (うります) sell
+起|おきる|okiru|Wake up|අවදි වෙන්න|10|起きます (おきます) get up
+寝|ねる|neru|Sleep|නිදාගන්න|13|寝ます (ねます) sleep
+帰|かえる|kaeru|Return|ආපසු යන්න|10|帰ります (かえります) go home
+通|かよう|kayou|Commute / pass through|ගමන් කරන්න|10|通います (かよいます) commute
+遊|あそぶ|asobu|Play|සෙල්ලම් කරන්න|12|遊びます (あそびます) play
+多|おおい|ooi|Many|බොහෝ|6|多い (おおい) many
+少|すくない|sukunai|Few / little|ස්වල්ප|4|少ない (すくない) few
+短|みじかい|mijikai|Short|කෙටි|12|短い (みじかい) short
+重|おもい|omoi|Heavy|බර|9|重い (おもい) heavy
+軽|かるい|karui|Light (weight)|සැහැල්ලු|12|軽い (かるい) light
+遠|とおい|tōi|Far|ඈත|13|遠い (とおい) far
+近|ちかい|chikai|Near|ළඟ|7|近い (ちかい) near
+速|はやい|hayai|Fast|වේගවත්|10|速い (はやい) fast
+遅|おそい|osoi|Slow / late|මන්දගාමී / ප්‍රමාද|12|遅い (おそい) slow
+強|つよい|tsuyoi|Strong|ශක්තිමත්|11|強い (つよい) strong
+弱|よわい|yowai|Weak|දුර්වල|10|弱い (よわい) weak
+暑|あつい|atsui|Hot (weather)|උණුසුම්|12|暑い (あつい) hot
+寒|さむい|samui|Cold (weather)|සීතල|12|寒い (さむい) cold
+熱|ねつ|netsu|Fever / heat|උණ / උණුසුම|15|熱 (ねつ) fever
+冷|つめたい|tsumetai|Cold (to touch)|සීතල (ස්පර්ශයට)|7|冷たい (つめたい) cold
+悪|わるい|warui|Bad|නරක|11|悪い (わるい) bad
+好|すき|suki|Like|කැමති|6|好き (すき) like
+広|ひろい|hiroi|Wide / spacious|පුළුල්|5|広い (ひろい) wide
+楽|たのしい|tanoshii|Fun / easy|විනෝදජනක / පහසු|13|楽しい (たのしい) fun
+難|むずかしい|muzukashii|Difficult|අමාරු|18|難しい (むずかしい) difficult
+元|げん|gen|Origin / healthy|මූලය|4|元気 (げんき) healthy
+肉|にく|niku|Meat|මස්|6|肉 (にく) meat
+魚|さかな|sakana|Fish|මාළු|11|魚 (さかな) fish
+米|こめ|kome|Rice (grain)|සහල්|6|米 (こめ) rice
+茶|ちゃ|cha|Tea|තේ|9|お茶 (おちゃ) tea
+飯|めし|meshi|Meal / cooked rice|ආහාර / බත්|12|ご飯 (ごはん) rice / meal
+野|の|no|Field / wild|කෙත|11|野菜 (やさい) vegetables
+菜|な|na|Vegetable|එළවළු|11|野菜 (やさい) vegetables
+牛|うし|ushi|Cow|ගවයා|4|牛乳 (ぎゅうにゅう) milk
+乳|ちち|chichi|Milk|කිරි|8|牛乳 (ぎゅうにゅう) milk
+料|りょう|ryō|Fee / materials|ගාස්තුව / අමුද්‍රව්‍ය|10|料理 (りょうり) cooking
+理|り|ri|Reason / logic|හේතුව|11|料理 (りょうり) cooking
+頭|あたま|atama|Head|හිස|16|頭 (あたま) head
+顔|かお|kao|Face|මුහුණ|18|顔 (かお) face
+足|あし|ashi|Foot / leg|පාදය|7|足 (あし) foot
+耳|みみ|mimi|Ear|කන|6|耳 (みみ) ear
+体|からだ|karada|Body|ශරීරය|7|体 (からだ) body
+心|こころ|kokoro|Heart / mind|හදවත / මනස|4|心 (こころ) heart
+赤|あか|aka|Red|රතු|7|赤い (あかい) red
+青|あお|ao|Blue / green|නිල්|8|青い (あおい) blue
+黒|くろ|kuro|Black|කළු|11|黒い (くろい) black
+色|いろ|iro|Colour|වර්ණය|6|色 (いろ) colour
+犬|いぬ|inu|Dog|බල්ලා|4|犬 (いぬ) dog
+花|はな|hana|Flower|මල|7|花 (はな) flower
+紙|かみ|kami|Paper|කඩදාසි|10|紙 (かみ) paper
+薬|くすり|kusuri|Medicine|බෙහෙත්|16|薬 (くすり) medicine
+洋|よう|yō|Western / ocean|බටහිර / සාගරය|9|洋服 (ようふく) clothes
+服|ふく|fuku|Clothes|ඇඳුම|8|服 (ふく) clothes
+切|きる|kiru|Cut|කපන්න|4|切手 (きって) postage stamp
+物|もの|mono|Thing|දෙය|8|食べ物 (たべもの) food
+文|ぶん|bun|Sentence / writing|වාක්‍යය|4|文 (ぶん) sentence
+字|じ|ji|Character / letter|අකුර|6|文字 (もじ) letter
+英|えい|ei|English / excellent|ඉංග්‍රීසි|8|英語 (えいご) English
+写|しゃ|sha|Copy / photograph|පිටපත් / ඡායාරූප|5|写真 (しゃしん) photograph
+真|しん|shin|True|සත්‍ය|10|写真 (しゃしん) photograph
+映|えい|ei|Reflect / project|පෙන්වීම|9|映画 (えいが) movie
+画|が|ga|Picture / stroke|රූපය|8|映画 (えいが) movie
+音|おと|oto|Sound|ශබ්දය|9|音楽 (おんがく) music
+運|うん|un|Carry / luck|ගෙන යාම / වාසනාව|12|運転 (うんてん) driving
+転|てん|ten|Turn / roll|භ්‍රමණය|11|運転 (うんてん) driving
+方|かた|kata|Direction / person (polite)|දිශාව / (ගෞරව) පුද්ගලයා|4|方 (かた) person (polite)
+内|うち|uchi|Inside|ඇතුළත|4|国内 (こくない) domestic
+全|ぜん|zen|All / whole|සියල්ල|6|全部 (ぜんぶ) all
+部|ぶ|bu|Part / section|කොටස|11|部屋 (へや) room
+別|べつ|betsu|Different / separate|වෙනස් / වෙන්|7|別 (べつ) different
+特|とく|toku|Special|විශේෂ|10|特急 (とっきゅう) limited express
+急|きゅう|kyū|Hurry / sudden|ඉක්මන් / හදිසි|9|急行 (きゅうこう) express train
+旅|たび|tabi|Trip|සංචාරය|10|旅行 (りょこう) travel
+予|よ|yo|Beforehand|කලින්|4|予約 (よやく) reservation
+約|やく|yaku|Promise / approx.|පොරොන්දුව|9|約束 (やくそく) promise
+束|そく|soku|Bundle / bind|මිටිය|7|約束 (やくそく) promise
+定|てい|tei|Fixed / decide|තීරණය කළ|8|予定 (よてい) plan
+期|き|ki|Period / term|කාලසීමාව|12|定期券 (ていきけん) commuter pass
+券|けん|ken|Ticket|ටිකට් පත|8|定期券 (ていきけん) commuter pass
+受|うける|ukeru|Receive|ලබා ගන්න|8|受付 (うけつけ) reception
+付|つく|tsuku|Attach / attached|ඇමිණීම|5|受付 (うけつけ) reception
+取|とる|toru|Take|ගන්න|8|取ります (とります) take
+届|とどける|todokeru|Deliver / report|බාර දෙන්න|8|届けます (とどけます) deliver
+送|おくる|okuru|Send|යවන්න|9|送ります (おくります) send
+返|かえす|kaesu|Return (something)|ආපසු දෙන්න|7|返します (かえします) return
+払|はらう|harau|Pay|ගෙවන්න|5|払います (はらいます) pay
+注|ちゅう|chū|Pour / note|අවධානය / වත් කිරීම|8|注意 (ちゅうい) caution
+意|い|i|Mind / meaning|අදහස / මනස|13|注意 (ちゅうい) caution
+危|あぶない|abunai|Danger|අනතුර|6|危ない (あぶない) dangerous
+険|けん|ken|Steep / dangerous|බරපතල|11|危険 (きけん) danger
+故|こ|ko|Reason / old|හේතුව|9|事故 (じこ) accident
+消|けす|kesu|Extinguish / erase|නිවා දමන්න|10|消します (けします) turn off
+救|きゅう|kyū|Rescue|ගලවා ගැනීම|11|救急車 (きゅうきゅうしゃ) ambulance
+助|たすける|tasukeru|Help / rescue|උදව් කිරීම|7|助けて (たすけて) help!
+警|けい|kei|Warn|අවවාද කිරීම|19|警察 (けいさつ) police
+察|さつ|satsu|Guess / examine|විමසීම|14|警察 (けいさつ) police
+医|い|i|Medicine / doctor|වෛද්‍ය|7|医者 (いしゃ) doctor
+者|しゃ|sha|Person|පුද්ගලයා|8|医者 (いしゃ) doctor
+科|か|ka|Department / subject|අංශය|9|内科 (ないか) internal medicine
+歯|は|ha|Tooth|දත|12|歯医者 (はいしゃ) dentist
+痛|いたい|itai|Pain / painful|වේදනාව|12|痛い (いたい) painful
+風|かぜ|kaze|Wind / style|සුළඟ|9|風邪 (かぜ) a cold
+邪|じゃ|ja|Evil / wicked|නරක|8|風邪 (かぜ) a cold
+保|ほ|ho|Protect|ආරක්ෂා කිරීම|9|保険 (ほけん) insurance
+税|ぜい|zei|Tax|බදු|12|税金 (ぜいきん) tax
+所|ところ|tokoro|Place|ස්ථානය|8|住所 (じゅうしょ) address
+区|く|ku|Ward / district|කොට්ඨාසය|4|区役所 (くやくしょ) ward office
+役|やく|yaku|Role / service|කාර්යභාරය|7|区役所 (くやくしょ) ward office
+署|しょ|sho|Office / sign|කාර්යාලය|13|署名 (しょめい) signature
+申|もうす|mōsu|Say (humble)|කියන්න (නිහතමානී)|5|申請 (しんせい) application
+請|せい|sei|Request|ඉල්ලීම|15|申請 (しんせい) application
+類|るい|rui|Kind / type|වර්ගය|18|書類 (しょるい) documents
+号|ごう|gō|Number / signal|අංකය|5|番号 (ばんごう) number
+番|ばん|ban|Turn / number|අංකය / වාරය|12|番号 (ばんごう) number
+続|つづく|tsuzuku|Continue|දිගටම|13|続けます (つづけます) continue
+決|きめる|kimeru|Decide|තීරණය කරන්න|7|決めます (きめます) decide
+調|しらべる|shiraberu|Investigate / tune|සොයා බලන්න|15|調べます (しらべます) look up
+考|かんがえる|kangaeru|Think / consider|කල්පනා කරන්න|6|考えます (かんがえます) think
+答|こたえる|kotaeru|Answer|පිළිතුරු දෙන්න|12|答えます (こたえます) answer
+質|しつ|shitsu|Quality / nature|ගුණාත්මකභාවය|15|質問 (しつもん) question
+問|もん|mon|Question|ප්‍රශ්නය|11|質問 (しつもん) question
+題|だい|dai|Topic / title|මාතෘකාව|18|問題 (もんだい) problem
+説|せつ|setsu|Explain / theory|පැහැදිලි කිරීම|14|説明 (せつめい) explanation
+連|れん|ren|Connect / take along|සම්බන්ධ කිරීම|10|連絡 (れんらく) contact
+絡|らく|raku|Entwine|ගැටගැසීම|12|連絡 (れんらく) contact
+相|そう|sō|Mutual / aspect|අන්‍යෝන්‍ය|9|相談 (そうだん) consultation
+談|だん|dan|Talk|කතාබහ|15|相談 (そうだん) consultation
+確|かく|kaku|Certain|නිශ්චිත|15|確認 (かくにん) confirmation
+認|にん|nin|Recognise / approve|හඳුනා ගැනීම|14|確認 (かくにん) confirmation
+報|ほう|hō|Report / news|වාර්තාව|12|報告 (ほうこく) report
+告|こく|koku|Tell / announce|දැනුම් දීම|7|報告 (ほうこく) report
+研|けん|ken|Study / polish|පර්යේෂණය|9|研修 (けんしゅう) training
+修|しゅう|shū|Study / master|හැදෑරීම|10|研修 (けんしゅう) training
+制|せい|sei|System / control|ක්‍රමය|8|制服 (せいふく) uniform
+給|きゅう|kyū|Supply / salary|සැපයීම / වැටුප|12|給料 (きゅうりょう) salary
+残|のこる|nokoru|Remain|ඉතිරි වීම|10|残業 (ざんぎょう) overtime
+業|ぎょう|gyō|Business / work|ව්‍යාපාරය|13|残業 (ざんぎょう) overtime
+議|ぎ|gi|Deliberate|සාකච්ඡාව|20|会議 (かいぎ) meeting
+員|いん|in|Member|සාමාජිකයා|10|会社員 (かいしゃいん) company employee
+仕|し|shi|Serve / do|සේවය|5|仕事 (しごと) work
+輩|はい|hai|Fellow / junior-senior|සගයා|15|先輩 (せんぱい) senior colleague
+刻|こく|koku|Carve / time|වේලාව / කැපීම|8|遅刻 (ちこく) being late
+欠|けつ|ketsu|Lack / absent|හිඟය / නොපැමිණීම|4|欠席 (けっせき) absence
+勤|きん|kin|Work / duty|රාජකාරිය|12|出勤 (しゅっきん) going to work
+退|たい|tai|Retreat / leave|ඉවත් වීම|9|退社 (たいしゃ) leaving work
+面|めん|men|Face / surface|මුහුණ / පෘෂ්ඨය|9|面接 (めんせつ) interview
+接|せつ|setsu|Contact / touch|ස්පර්ශය / සම්බන්ධය|11|面接 (めんせつ) interview
+経|けい|kei|Pass through / economics|ගමන් කිරීම|11|経験 (けいけん) experience
+験|けん|ken|Test / effect|පරීක්ෂාව|18|経験 (けいけん) experience
+試|し|shi|Try / test|උත්සාහ කිරීම|13|試験 (しけん) exam
+歴|れき|reki|History|ඉතිහාසය|14|履歴書 (りれきしょ) CV
+履|り|ri|Footwear / record|වාර්තාව|15|履歴書 (りれきしょ) CV

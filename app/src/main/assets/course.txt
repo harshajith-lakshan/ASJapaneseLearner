@@ -1,0 +1,780 @@
+# L|id|title|title (sinhala)|can-do|can-do (sinhala)
+# V|jp|kana|romaji|en|si      D|speaker|jp|romaji|en|si      N|note en|note si
+# A|mcq|prompt|correct|w1|w2|w3|why   A|fill|(same)   A|listen|spoken|question|correct|w1|w2|w3|why
+# A|order|hint|token/token/...|why   A|match|a=b;c=d;...|why   A|speak|target
+L|c1|Lesson 1: Nice to meet you|පාඩම 1: ඔබව මුණගැසීම සතුටක්|Greet people and introduce yourself.|මිනිසුන්ට ආචාර කර ඔබව හඳුන්වා දෙන්න.
+V|こんにちは|こんにちは|konnichiwa|Hello|ආයුබෝවන්
+V|はじめまして|はじめまして|hajimemashite|Nice to meet you (first time)|ප්‍රථම වරට හමුවන විට
+V|わたし|わたし|watashi|I / me|මම
+V|名前|なまえ|namae|name|නම
+V|〜さん|さん|-san|Mr. / Ms. (polite title)|මහතා / මහත්මිය (ගෞරව නාමය)
+V|はい|はい|hai|Yes|ඔව්
+V|いいえ|いいえ|iie|No|නැහැ
+V|学生|がくせい|gakusei|student|ශිෂ්‍යයා
+V|会社員|かいしゃいん|kaishain|company employee|සමාගම් සේවකයා
+V|よろしくお願いします|よろしくおねがいします|yoroshiku onegaishimasu|Nice to meet you / please treat me well|හඳුනාගැනීමේදී කියන ආචාර වාක්‍යය
+D|Tanaka|はじめまして。田中です。|Hajimemashite. Tanaka desu.|Nice to meet you. I am Tanaka.|ප්‍රථම හමුවට සතුටුයි. මම ටනාකා.
+D|Nimal|はじめまして。ニマルです。スリランカ人です。|Hajimemashite. Nimaru desu. Suriranka-jin desu.|Nice to meet you. I am Nimal. I am Sri Lankan.|ප්‍රථම හමුවට සතුටුයි. මම නිමල්. මම ශ්‍රී ලාංකිකයෙක්.
+D|Tanaka|ニマルさん、よろしくお願いします。|Nimaru-san, yoroshiku onegaishimasu.|Nimal, nice to meet you.|නිමල්, ඔබව මුණගැසීම සතුටක්.
+D|Nimal|こちらこそ、よろしくお願いします。|Kochira koso, yoroshiku onegaishimasu.|Likewise, nice to meet you.|මමත් එසේමයි, ඔබව මුණගැසීම සතුටක්.
+D|Tanaka|ニマルさんは学生ですか。|Nimaru-san wa gakusei desu ka.|Are you a student, Nimal?|නිමල්, ඔබ ශිෂ්‍යයෙක්ද?
+D|Nimal|いいえ、学生じゃありません。会社員です。|Iie, gakusei ja arimasen. Kaishain desu.|No, I am not a student. I am a company employee.|නැහැ, මම ශිෂ්‍යයෙක් නොවෙයි. මම සමාගම් සේවකයෙක්.
+N|Say your name with 名前 + です. Add さん to other people's names, never to your own. Bow slightly when you say はじめまして.|ඔබේ නම කීමට නම + です. අන් අයගේ නම්වලට さん එක් කරන්න, ඔබේම නමට නොවේ. はじめまして කියන විට සුළුවෙන් නැමෙන්න.
+A|mcq|What do you say when you meet someone for the first time?|はじめまして|おやすみなさい|いただきます|さようなら|はじめまして is said at a first meeting.
+A|mcq|What does いいえ mean?|No|Yes|Hello|Thank you|いいえ means no.
+A|fill|わたしの名前は田中___。(My name is Tanaka.)|です|ですか|さん|ません|Say your own name with です, never with さん.
+A|fill|ニマル___は学生ですか。(Is Nimal a student?)|さん|です|ます|か|Add さん to another person's name.
+A|order|I am Sri Lankan.|わたしは/スリランカ人/です|Order: topic は noun です.
+A|order|Nimal is a company employee.|ニマルさんは/会社員/です|Order: name さんは job です.
+A|match|はい=Yes;いいえ=No;名前=name;学生=student|Basic words from the lesson.
+A|listen|はじめまして。田中です。|What is the speaker's name?|Tanaka|Yamada|Suzuki|Sato|The speaker says 田中です.
+A|speak|はじめまして。よろしくお願いします。
+L|c2|Lesson 2: What is this?|පාඩම 2: මේ මොකක්ද?|Ask and say what things are.|දේවල් මොනවාදැයි අහන්න සහ කියන්න.
+V|これ|これ|kore|this|මේක
+V|それ|それ|sore|that (near you)|ඒක
+V|あれ|あれ|are|that (over there)|අර
+V|何|なに|nani|what|මොකක්ද
+V|あなた|あなた|anata|you|ඔබ
+V|本|ほん|hon|book|පොත
+V|かばん|かばん|kaban|bag|බෑගය
+V|傘|かさ|kasa|umbrella|කුඩය
+V|時計|とけい|tokei|clock / watch|ඔරලෝසුව
+V|ペン|ペン|pen|pen|පෑන
+V|携帯|けいたい|keitai|mobile phone|ජංගම දුරකථනය
+D|Nimal|これは何ですか。|Kore wa nan desu ka.|What is this?|මේක මොකක්ද?
+D|Tanaka|それは傘です。|Sore wa kasa desu.|That is an umbrella.|ඒක කුඩයක්.
+D|Nimal|あれは何ですか。|Are wa nan desu ka.|What is that over there?|අර මොකක්ද?
+D|Tanaka|あれは時計です。|Are wa tokei desu.|That is a clock.|අර ඔරලෝසුවක්.
+D|Nimal|これはあなたの本ですか。|Kore wa anata no hon desu ka.|Is this your book?|මේක ඔබේ පොතද?
+D|Tanaka|いいえ、わたしの本じゃありません。ニマルさんの本です。|Iie, watashi no hon ja arimasen. Nimaru-san no hon desu.|No, it is not my book. It is Nimal's book.|නැහැ, මගේ පොත නොවෙයි. නිමල්ගේ පොතයි.
+N|これ, それ, あれ stand alone. Before a noun use この, その, あの. A の B means B of A (わたしの本 = my book).|これ, それ, あれ තනිව භාවිතා වේ. නාමයක් ඉදිරියෙන් この, その, あの භාවිතා කරන්න. A の B = A ගේ B (わたしの本 = මගේ පොත).
+A|mcq|あれ is used for something...|far from both of us|near me|near you|that belongs to me|あれ means that over there.
+A|fill|___は何ですか。(What is this?)|これ|この|ここ|どれ|The stand-alone word for a thing near me is これ.
+A|fill|___本はわたしのです。(This book is mine.)|この|これ|ここ|どれ|Before a noun use この.
+A|order|Is this your book?|これは/あなたの/本/ですか|Order: これは + あなたの + noun + ですか.
+A|order|That is a clock.|あれは/時計/です|Order: あれは noun です.
+A|match|本=book;傘=umbrella;時計=clock / watch;かばん=bag|Things from the lesson.
+A|listen|それは傘です。|What is it?|An umbrella|A book|A bag|A pen|傘 means umbrella.
+A|speak|これは何ですか。
+L|c3|Lesson 3: How much is it?|පාඩම 3: මෙය කීයද?|Ask prices and say what you want to buy.|මිල අහන්න සහ මිලදී ගැනීමට අවශ්‍ය දේ කියන්න.
+V|いくら|いくら|ikura|how much|කීයද
+V|円|えん|en|yen|යෙන්
+V|百|ひゃく|hyaku|hundred|සියය
+V|千|せん|sen|thousand|දහස
+V|ください|ください|kudasai|please give me|කරුණාකර දෙන්න
+V|高い|たかい|takai|expensive|මිල වැඩියි
+V|安い|やすい|yasui|cheap|මිල අඩුයි
+V|りんご|りんご|ringo|apple|ඇපල්
+V|パン|パン|pan|bread|පාන්
+V|ちょっと|ちょっと|chotto|a little|ටිකක්
+V|じゃあ|じゃあ|jaa|then / well|එහෙනම්
+D|Clerk|いらっしゃいませ。|Irasshaimase.|Welcome.|සාදරයෙන් පිළිගන්නවා.
+D|Nimal|このりんごはいくらですか。|Kono ringo wa ikura desu ka.|How much are these apples?|මේ ඇපල් කීයද?
+D|Clerk|三百円です。|Sanbyaku en desu.|It is 300 yen.|යෙන් 300යි.
+D|Nimal|ちょっと高いですね。あのパンはいくらですか。|Chotto takai desu ne. Ano pan wa ikura desu ka.|A bit expensive. How much is that bread?|ටිකක් මිල වැඩියි. අර පාන් කීයද?
+D|Clerk|あれは百五十円です。|Are wa hyaku gojū en desu.|That is 150 yen.|ඒක යෙන් 150යි.
+D|Nimal|じゃあ、パンをください。|Jaa, pan o kudasai.|Then, please give me the bread.|එහෙනම්, පාන් දෙන්න.
+N|百 = 100 and 千 = 1,000. Some sounds change: 三百 sanbyaku (300), 六百 roppyaku (600), 八百 happyaku (800). Say 〜をください to ask for something. ね at the end asks for agreement.|百 = 100, 千 = 1,000. සමහර ශබ්ද වෙනස් වේ: 三百 sanbyaku (300), 六百 roppyaku (600), 八百 happyaku (800). යමක් ඉල්ලීමට 〜をください කියන්න. වාක්‍ය අගට ね එකඟතාවය ඉල්ලයි.
+A|mcq|What does いくらですか ask?|The price|The time|The place|The name|いくら means how much.
+A|fill|パン___ください。(Please give me bread.)|を|が|に|で|を marks the object.
+A|fill|これは三百___です。(This is 300 yen.)|円|人|時|本|円 is the yen.
+A|order|How much is this?|これは/いくら/ですか|Order: これは いくら ですか.
+A|order|Please give me this.|これを/ください|Order: noun を ください.
+A|match|いくら=how much;円=yen;高い=expensive;安い=cheap|Shopping words.
+A|listen|このりんごは三百円です。|How much are the apples?|300 yen|30 yen|3,000 yen|13 yen|三百円 is 300 yen.
+A|speak|このパンはいくらですか。
+L|c4|Lesson 4: At a restaurant|පාඩම 4: ආපන ශාලාවේදී|Order food and drinks politely.|ආහාර සහ පාන ආචාරශීලීව ඇණවුම් කරන්න.
+V|メニュー|メニュー|menyū|menu|මෙනුව
+V|ラーメン|ラーメン|rāmen|ramen noodles|රාමෙන්
+V|お茶|おちゃ|ocha|tea|තේ
+V|水|みず|mizu|water|වතුර
+V|一つ|ひとつ|hitotsu|one (thing)|එකක්
+V|二つ|ふたつ|futatsu|two (things)|දෙකක්
+V|お願いします|おねがいします|onegaishimasu|please (request)|කරුණාකර
+V|すみません|すみません|sumimasen|Excuse me|සමාවෙන්න (අවධානය ලබාගැනීමට)
+V|いただきます|いただきます|itadakimasu|(said before eating)|කෑමට පෙර කියන වාක්‍යය
+V|ごちそうさまでした|ごちそうさまでした|gochisōsama deshita|(said after eating)|කෑමෙන් පසු කියන වාක්‍යය
+D|Nimal|すみません。メニューをお願いします。|Sumimasen. Menyū o onegaishimasu.|Excuse me. The menu, please.|සමාවෙන්න. මෙනුව දෙන්න.
+D|Clerk|はい、どうぞ。|Hai, dōzo.|Yes, here you are.|ඔව්, මෙන්න.
+D|Nimal|ラーメンを一つと、お茶を二つお願いします。|Rāmen o hitotsu to, ocha o futatsu onegaishimasu.|One ramen and two teas, please.|රාමෙන් එකක් සහ තේ දෙකක් දෙන්න.
+D|Clerk|かしこまりました。|Kashikomarimashita.|Certainly.|හොඳයි, තේරුණා.
+D|Nimal|いただきます。|Itadakimasu.|(Before eating)|(කෑමට පෙර)
+D|Nimal|ごちそうさまでした。|Gochisōsama deshita.|(After eating) Thank you for the meal.|(කෑමෙන් පසු) ආහාරයට ස්තූතියි.
+N|To order: item を number お願いします. と joins items (ラーメンと水). Count things with ひとつ, ふたつ. Say いただきます before eating and ごちそうさまでした after.|ඇණවුමට: දේ を ගණන お願いします. と මගින් දේවල් සම්බන්ධ කරයි (ラーメンと水). දේවල් ගණන් කිරීමට ひとつ, ふたつ. කෑමට පෙර いただきます සහ පසු ごちそうさまでした කියන්න.
+A|mcq|What do you say after a meal?|ごちそうさまでした|いただきます|はじめまして|いってきます|ごちそうさまでした is said after eating.
+A|mcq|What does ふたつ mean?|two (things)|one (thing)|three (things)|four (things)|ふたつ is two things.
+A|fill|お茶を___お願いします。(Two teas, please.)|ふたつ|ひとつ|ふたり|みっつ|ふたつ is two things.
+A|fill|ラーメン___水をお願いします。(Ramen and water, please.)|と|を|が|に|と joins nouns.
+A|order|Excuse me. The menu, please.|すみません。/メニューを/お願いします。|Order: すみません + item を + お願いします.
+A|order|One ramen, please.|ラーメンを/ひとつ/お願いします|Order: item を number お願いします.
+A|match|メニュー=menu;水=water;お茶=tea;ラーメン=ramen noodles|Restaurant words.
+A|listen|水を二つお願いします。|What does the speaker order?|Two waters|One water|Two teas|Two ramen|水を二つ means two waters.
+A|speak|メニューをお願いします。
+L|c5|Lesson 5: Where is it?|පාඩම 5: කොහෙද තියෙන්නේ?|Ask and tell where places, things and people are.|ස්ථාන, දේවල් සහ මිනිසුන් කොහෙද ඉන්නේ/තියෙන්නේ යැයි අහන්න සහ කියන්න.
+V|ここ|ここ|koko|here|මෙතන
+V|そこ|そこ|soko|there (near you)|එතන
+V|あそこ|あそこ|asoko|over there|අරතන
+V|どこ|どこ|doko|where|කොහෙද
+V|トイレ|トイレ|toire|toilet|වැසිකිළිය
+V|駅|えき|eki|station|දුම්රිය ස්ථානය
+V|銀行|ぎんこう|ginkō|bank|බැංකුව
+V|上|うえ|ue|on / above|උඩ
+V|中|なか|naka|inside|ඇතුළත
+V|あります|あります|arimasu|there is (things)|තිබෙනවා
+V|います|います|imasu|there is (people / animals)|සිටිනවා
+D|Nimal|すみません、トイレはどこですか。|Sumimasen, toire wa doko desu ka.|Excuse me, where is the toilet?|සමාවෙන්න, වැසිකිළිය කොහෙද?
+D|Clerk|あそこです。|Asoko desu.|It is over there.|අරතන.
+D|Nimal|ありがとうございます。銀行はどこにありますか。|Arigatō gozaimasu. Ginkō wa doko ni arimasu ka.|Thank you. Where is the bank?|ස්තූතියි. බැංකුව කොහෙද තියෙන්නේ?
+D|Clerk|駅の中にあります。|Eki no naka ni arimasu.|It is inside the station.|දුම්රිය ස්ථානය ඇතුළේ තියෙනවා.
+D|Nimal|田中さんはどこにいますか。|Tanaka-san wa doko ni imasu ka.|Where is Mr. Tanaka?|ටනාකා මහතා කොහෙද ඉන්නේ?
+D|Clerk|田中さんはここにいます。|Tanaka-san wa koko ni imasu.|Mr. Tanaka is here.|ටනාකා මහතා මෙතන ඉන්නවා.
+N|Place に + thing が あります (things) or person が います (people and animals). To ask where: X は どこに ありますか / いますか. X の 上 = on top of X, X の 中 = inside X.|ස්ථානය に + දේ が あります (අජීවී) හෝ පුද්ගලයා が います (මිනිසුන් සහ සතුන්). කොහෙදැයි අහන්න: X は どこに ありますか / いますか. X の 上 = X උඩ, X の 中 = X ඇතුළත.
+A|mcq|Which word means "over there"?|あそこ|ここ|そこ|どこ|あそこ means over there.
+A|mcq|Which verb is used for a person?|います|あります|ですか|ません|います is for people and animals.
+A|fill|銀行は駅の___にあります。(The bank is inside the station.)|中|上|今|何|中 means inside.
+A|fill|田中さんは会社___います。(Mr. Tanaka is at the company.)|に|を|で|が|に marks where someone is.
+A|order|Where is the toilet?|トイレは/どこ/ですか|Order: topic は どこ ですか.
+A|order|The bank is over there.|銀行は/あそこ/です|Order: topic は place です.
+A|match|ここ=here;あそこ=over there;どこ=where;駅=station|Place words.
+A|listen|トイレはあそこです。|Where is the toilet?|Over there|Here|Inside the station|On the desk|あそこ means over there.
+A|speak|トイレはどこですか。
+L|c6|Lesson 6: My day|පාඩම 6: මගේ දවස|Say what time you do things every day.|ඔබ සෑම දිනකම කරන දේ කීයටදැයි කියන්න.
+V|〜時|じ|-ji|o'clock|පැය (වේලාව)
+V|何時|なんじ|nanji|what time|කීයටද
+V|毎日|まいにち|mainichi|every day|සෑම දිනකම
+V|会社|かいしゃ|kaisha|company|සමාගම
+V|起きます|おきます|okimasu|get up|නැඟිටිනවා
+V|食べます|たべます|tabemasu|eat|කනවා
+V|行きます|いきます|ikimasu|go|යනවා
+V|帰ります|かえります|kaerimasu|go home|ආපසු යනවා
+V|寝ます|ねます|nemasu|go to bed / sleep|නිදාගන්නවා
+V|働きます|はたらきます|hatarakimasu|work|රැකියාව කරනවා
+V|そして|そして|soshite|and then|ඉන්පසු
+D|Tanaka|ニマルさんは毎日、何時に起きますか。|Nimaru-san wa mainichi, nanji ni okimasu ka.|Nimal, what time do you get up every day?|නිමල්, ඔබ සෑම දිනකම කීයටද නැඟිටින්නේ?
+D|Nimal|毎日、六時に起きます。|Mainichi, rokuji ni okimasu.|I get up at 6 every day.|මම සෑම දිනකම 6ට නැඟිටිනවා.
+D|Tanaka|何時に会社へ行きますか。|Nanji ni kaisha e ikimasu ka.|What time do you go to the company?|කීයටද සමාගමට යන්නේ?
+D|Nimal|八時に行きます。|Hachiji ni ikimasu.|I go at 8.|මම 8ට යනවා.
+D|Tanaka|何時に帰りますか。|Nanji ni kaerimasu ka.|What time do you go home?|කීයටද ආපසු යන්නේ?
+D|Nimal|六時に帰ります。そして、十一時に寝ます。|Rokuji ni kaerimasu. Soshite, jūichiji ni nemasu.|I go home at 6. And then I go to bed at 11.|මම 6ට ආපසු එනවා. ඉන්පසු 11ට නිදාගන්නවා.
+N|Time + に + verb: 六時に起きます. Read the hours: 一時 ichiji, 二時 niji, 三時 sanji, 四時 yoji (not yonji), 七時 shichiji, 九時 kuji. Ask: 何時に〜ますか.|වේලාව + に + ක්‍රියාපදය: 六時に起きます. පැය කියවීම: 一時 ichiji, 二時 niji, 三時 sanji, 四時 yoji (yonji නොවේ), 七時 shichiji, 九時 kuji. අහන්න: 何時に〜ますか.
+A|mcq|How is 四時 (4 o'clock) read?|よじ|よんじ|しじ|よじゅう|四時 is read yoji.
+A|fill|七時___起きます。(I get up at seven.)|に|で|を|が|に marks a point in time.
+A|fill|何時に会社___行きますか。(What time do you go to the company?)|へ|を|が|は|へ marks the destination.
+A|fill|毎日、六時に___。(I go home at six every day.)|帰ります|起きます|食べます|働きます|帰ります means go home.
+A|order|What time do you get up?|何時に/起きますか|Order: 何時に + verb ますか.
+A|order|I go to bed at eleven.|十一時に/寝ます|Order: time に verb.
+A|match|起きます=get up;寝ます=go to bed;食べます=eat;帰ります=go home|Daily verbs.
+A|listen|毎日、八時に会社へ行きます。|What time does the speaker go to the company?|8:00|6:00|9:00|7:00|八時 is 8 o'clock.
+A|speak|何時に起きますか。
+L|c7|Lesson 7: Going places|පාඩම 7: ගමන් යාම|Say where you are going and how you go.|ඔබ යන්නේ කොහෙටද සහ කොහොමද යන්නේ කියා කියන්න.
+V|電車|でんしゃ|densha|train|දුම්රිය
+V|バス|バス|basu|bus|බස් රථය
+V|車|くるま|kuruma|car|මෝටර් රථය
+V|歩いて|あるいて|aruite|on foot|පයින්
+V|空港|くうこう|kūkō|airport|ගුවන් තොටුපළ
+V|病院|びょういん|byōin|hospital|රෝහල
+V|学校|がっこう|gakkō|school|පාසල
+V|来ます|きます|kimasu|come|එනවා
+V|どうやって|どうやって|dō yatte|how (by what means)|කොහොමද
+V|行きます|いきます|ikimasu|go|යනවා
+V|あした|あした|ashita|tomorrow|හෙට
+D|Tanaka|ニマルさんは毎日、どうやって会社へ行きますか。|Nimaru-san wa mainichi, dō yatte kaisha e ikimasu ka.|Nimal, how do you go to the company every day?|නිමල්, ඔබ සෑම දිනකම සමාගමට යන්නේ කොහොමද?
+D|Nimal|電車で行きます。|Densha de ikimasu.|I go by train.|මම දුම්රියෙන් යනවා.
+D|Tanaka|バスで行きますか。|Basu de ikimasu ka.|Do you go by bus?|බස් රථයෙන්ද යන්නේ?
+D|Nimal|いいえ、歩いて行きます。|Iie, aruite ikimasu.|No, I walk.|නැහැ, මම පයින් යනවා.
+D|Tanaka|あした、空港へ行きます。|Ashita, kūkō e ikimasu.|Tomorrow I am going to the airport.|හෙට මම ගුවන් තොටුපළට යනවා.
+D|Nimal|車で行きますか。|Kuruma de ikimasu ka.|Will you go by car?|කාර් එකෙන්ද යන්නේ?
+D|Tanaka|いいえ、電車で行きます。|Iie, densha de ikimasu.|No, I will go by train.|නැහැ, දුම්රියෙන් යනවා.
+N|Destination + へ + 行きます / 来ます / 帰ります. Means of transport + で: 電車で行きます. 歩いて (on foot) is used without で. Ask: どうやって行きますか.|ගමනාන්තය + へ + 行きます / 来ます / 帰ります. ප්‍රවාහන මාධ්‍යය + で: 電車で行きます. 歩いて (පයින්) සමඟ で නොයෙදේ. අහන්න: どうやって行きますか.
+A|mcq|How do you say "I go by train"?|電車で行きます|電車を行きます|電車が行きます|電車に行きます|で marks the means of transport.
+A|mcq|Which word means "on foot"?|歩いて|電車で|バスで|車で|歩いて means on foot, without で.
+A|fill|学校___行きます。(I go to school.)|へ|で|を|が|へ marks the destination.
+A|fill|バス___行きます。(I go by bus.)|で|を|へ|が|で marks the means.
+A|order|How do you go?|どうやって/行きますか|Order: どうやって + verb ますか.
+A|order|I go by train.|電車で/行きます|Order: means で verb.
+A|match|電車=train;バス=bus;車=car;空港=airport|Transport words.
+A|listen|毎日、バスで学校へ行きます。|How does the speaker go to school?|By bus|By train|On foot|By car|バスで means by bus.
+A|speak|どうやって行きますか。
+L|c8|Lesson 8: At the doctor's|පාඩම 8: වෛද්‍යවරයා ළඟ|Tell a doctor where it hurts and understand simple advice.|වේදනාව කොතැනදැයි වෛද්‍යවරයාට කියන්න සහ සරල උපදෙස් තේරුම් ගන්න.
+V|医者|いしゃ|isha|doctor|වෛද්‍යවරයා
+V|頭|あたま|atama|head|හිස
+V|おなか|おなか|onaka|stomach|බඩ
+V|痛い|いたい|itai|painful|රිදෙනවා
+V|熱|ねつ|netsu|fever|උණ
+V|薬|くすり|kusuri|medicine|බෙහෙත්
+V|飲みます|のみます|nomimasu|drink / take (medicine)|බොනවා
+V|休みます|やすみます|yasumimasu|rest / take a day off|විවේක ගන්නවා
+V|きのう|きのう|kinō|yesterday|ඊයේ
+V|今日|きょう|kyō|today|අද
+V|わかりました|わかりました|wakarimashita|I understand|තේරුණා
+D|Doctor|どうしましたか。|Dō shimashita ka.|What is the matter?|මොකද වුණේ?
+D|Nimal|頭が痛いです。熱もあります。|Atama ga itai desu. Netsu mo arimasu.|My head hurts. I also have a fever.|මට හිසරදයක්. උණත් තියෙනවා.
+D|Doctor|いつからですか。|Itsu kara desu ka.|Since when?|කවදා සිටද?
+D|Nimal|きのうからです。|Kinō kara desu.|Since yesterday.|ඊයේ සිට.
+D|Doctor|この薬を飲んでください。|Kono kusuri o nonde kudasai.|Please take this medicine.|මේ බෙහෙත් බොන්න.
+D|Doctor|今日は休んでください。|Kyō wa yasunde kudasai.|Please rest today.|අද විවේක ගන්න.
+D|Nimal|はい、わかりました。|Hai, wakarimashita.|Yes, I understand.|ඔව්, තේරුණා.
+N|Body part が 痛いです = my ___ hurts (頭が痛いです). 熱があります = I have a fever. も means also. て-form + ください = please do (薬を飲んでください).|ශරීර කොටස が 痛いです = මගේ ___ රිදෙනවා (頭が痛いです). 熱があります = මට උණ තියෙනවා. も = ද/ත්. て-form + ください = කරුණාකර ... කරන්න (薬を飲んでください).
+A|mcq|How do you say "I have a headache"?|頭が痛いです|頭を痛いです|頭に痛いです|頭で痛いです|Body part が 痛いです.
+A|mcq|What does 熱があります mean?|I have a fever|I have medicine|I have a doctor|I have a headache|熱 means fever.
+A|fill|おなか___痛いです。(My stomach hurts.)|が|を|に|で|が marks what hurts.
+A|fill|この薬を飲ん___ください。(Please take this medicine.)|で|て|ない|ます|飲む becomes 飲んで.
+A|order|My head hurts.|頭が/痛いです|Order: body part が 痛いです.
+A|order|Please take the medicine.|薬を/飲んでください|Order: item を verb てください.
+A|match|医者=doctor;薬=medicine;熱=fever;頭=head|Health words.
+A|listen|今日は休んでください。|What does the doctor say?|Please rest today|Please take medicine|Please come tomorrow|Please eat now|休んで means rest.
+A|speak|頭が痛いです。
+L|c9|Lesson 9: Plans and invitations|පාඩම 9: සැලසුම් සහ ආරාධනා|Talk about the days of the week and invite someone.|සතියේ දින ගැන කතා කර යමෙකුට ආරාධනා කරන්න.
+V|月曜日|げつようび|getsuyōbi|Monday|සඳුදා
+V|火曜日|かようび|kayōbi|Tuesday|අඟහරුවාදා
+V|水曜日|すいようび|suiyōbi|Wednesday|බදාදා
+V|木曜日|もくようび|mokuyōbi|Thursday|බ්‍රහස්පතින්දා
+V|金曜日|きんようび|kinyōbi|Friday|සිකුරාදා
+V|土曜日|どようび|doyōbi|Saturday|සෙනසුරාදා
+V|日曜日|にちようび|nichiyōbi|Sunday|ඉරිදා
+V|何曜日|なんようび|nanyōbi|what day of the week|කුමන දිනයද
+V|いっしょに|いっしょに|issho ni|together|එකට
+V|映画|えいが|eiga|movie|චිත්‍රපටය
+V|見ます|みます|mimasu|watch / see|බලනවා
+V|します|します|shimasu|do|කරනවා
+D|Tanaka|ニマルさん、日曜日は何をしますか。|Nimaru-san, nichiyōbi wa nani o shimasu ka.|Nimal, what will you do on Sunday?|නිමල්, ඉරිදා ඔබ මොකද කරන්නේ?
+D|Nimal|何もしません。|Nani mo shimasen.|I will not do anything.|මම කිසිවක් කරන්නේ නැහැ.
+D|Tanaka|いっしょに映画を見ませんか。|Issho ni eiga o mimasen ka.|Would you like to watch a movie together?|එකට චිත්‍රපටයක් බලමුද?
+D|Nimal|いいですね。何時からですか。|Ii desu ne. Nanji kara desu ka.|That sounds good. From what time?|හොඳයි. කීයට සිටද?
+D|Tanaka|二時からです。|Niji kara desu.|From 2 o'clock.|2 සිට.
+D|Nimal|はい、見ましょう。|Hai, mimashō.|Yes, let's watch it.|ඔව්, බලමු.
+N|〜ませんか invites someone (Would you like to ...?). 〜ましょう means Let's .... Reply: はい、〜ましょう. Days end in 曜日; ask 何曜日ですか. 何もしません = I will not do anything. 〜から after a time = from.|〜ませんか ආරාධනාවක් (... කරමුද?). 〜ましょう = ... කරමු. පිළිතුර: はい、〜ましょう. දින 曜日 වලින් අවසන් වේ; අහන්න 何曜日ですか. 何もしません = මම කිසිවක් කරන්නේ නැහැ. වේලාවකට පසු 〜から = සිට.
+A|mcq|Which day is 土曜日?|Saturday|Sunday|Friday|Monday|土曜日 is Saturday.
+A|mcq|What does いっしょに〜ませんか do?|Invites someone|Refuses an offer|Asks the price|Says thank you|〜ませんか is a polite invitation.
+A|fill|いっしょに映画を見___か。(Would you like to watch a movie together?)|ません|ました|ます|たい|ませんか invites.
+A|fill|はい、見___。(Yes, let's watch it.)|ましょう|ません|ました|ます|ましょう means let's.
+A|order|What day is it?|何曜日/ですか|Order: 何曜日 ですか.
+A|order|Would you like to eat together?|いっしょに/食べませんか|Order: いっしょに + verb ませんか.
+A|match|月曜日=Monday;金曜日=Friday;日曜日=Sunday;映画=movie|Days and movie.
+A|listen|土曜日にいっしょに映画を見ましょう。|When will they watch a movie?|On Saturday|On Sunday|On Friday|On Monday|土曜日 is Saturday.
+A|speak|いっしょに映画を見ませんか。
+L|c10|Lesson 10: Likes and wants|පාඩම 10: කැමැත්ත සහ අවශ්‍යතා|Say what you like and what you want to do.|ඔබ කැමති දේ සහ කරන්න අවශ්‍ය දේ කියන්න.
+V|好き|すき|suki|like / fond of|කැමති
+V|嫌い|きらい|kirai|dislike|අකමැති
+V|食べ物|たべもの|tabemono|food|ආහාර
+V|寿司|すし|sushi|sushi|සුෂි
+V|魚|さかな|sakana|fish|මාළු
+V|肉|にく|niku|meat|මස්
+V|とても|とても|totemo|very|ඉතා
+V|あまり|あまり|amari|not very (with negative)|එච්චර (නිෂේධ සමඟ)
+V|どんな|どんな|donna|what kind of|කුමන වර්ගයේ
+V|今|いま|ima|now|දැන්
+V|〜たいです|たいです|-tai desu|want to ...|... කරන්න ඕනේ
+D|Tanaka|ニマルさんはどんな食べ物が好きですか。|Nimaru-san wa donna tabemono ga suki desu ka.|Nimal, what kind of food do you like?|නිමල්, ඔබ කැමති කුමන වර්ගයේ ආහාරවලටද?
+D|Nimal|魚が好きです。肉はあまり好きじゃありません。|Sakana ga suki desu. Niku wa amari suki ja arimasen.|I like fish. I do not like meat very much.|මම මාළුවලට කැමතියි. මස් එච්චර කැමති නැහැ.
+D|Tanaka|寿司は好きですか。|Sushi wa suki desu ka.|Do you like sushi?|සුෂි කැමතිද?
+D|Nimal|はい、とても好きです。|Hai, totemo suki desu.|Yes, I like it very much.|ඔව්, ඉතා කැමතියි.
+D|Tanaka|今、何が食べたいですか。|Ima, nani ga tabetai desu ka.|What do you want to eat now?|දැන් ඔබට මොනවා කන්න ඕනේද?
+D|Nimal|寿司が食べたいです。|Sushi ga tabetai desu.|I want to eat sushi.|මට සුෂි කන්න ඕනේ.
+N|Thing が 好きです = I like ___. が marks what you like or want. Negative: 好きじゃありません. あまり + negative = not very much. 〜たいです: ます-stem + たいです (食べたいです = I want to eat).|දේ が 好きです = මම ___ කැමතියි. が මගින් කැමති හෝ අවශ්‍ය දේ දක්වයි. නිෂේධය: 好きじゃありません. あまり + නිෂේධ = එච්චර නැහැ. 〜たいです: ます-stem + たいです (食べたいです = කන්න ඕනේ).
+A|mcq|How do you say "I like fish"?|魚が好きです|魚を好きです|魚に好きです|魚で好きです|Use が with 好き.
+A|mcq|What does あまり好きじゃありません mean?|I do not like it very much|I like it very much|I want it|I ate it|あまり + negative means not very much.
+A|fill|寿司___食べたいです。(I want to eat sushi.)|が|に|で|へ|が marks what you want.
+A|fill|寿司を食べ___です。(I want to eat sushi.)|たい|ます|ました|ません|ます-stem + たい means want to.
+A|order|I like sushi.|寿司が/好きです|Order: thing が 好きです.
+A|order|What do you want to eat?|何が/食べたいですか|Order: 何が + verb たいですか.
+A|match|好き=like;嫌い=dislike;魚=fish;肉=meat|Likes and food.
+A|listen|魚が好きです。肉はあまり好きじゃありません。|What does the speaker like?|Fish|Meat|Sushi|Coffee|The speaker says 魚が好きです.
+A|speak|寿司が好きです。
+L|c11|Lesson 11: Family and friends|පාඩම 11: පවුල සහ මිතුරන්|Talk about your family and friends.|ඔබේ පවුල සහ මිතුරන් ගැන කතා කරන්න.
+V|家族|かぞく|kazoku|family|පවුල
+V|父|ちち|chichi|father (my own)|තාත්තා
+V|母|はは|haha|mother (my own)|අම්මා
+V|兄|あに|ani|older brother (my own)|අයියා
+V|姉|あね|ane|older sister (my own)|අක්කා
+V|弟|おとうと|otōto|younger brother (my own)|මල්ලි
+V|妹|いもうと|imōto|younger sister (my own)|නංගි
+V|友達|ともだち|tomodachi|friend|මිතුරා
+V|何人|なんにん|nannin|how many people|කී දෙනෙක්ද
+V|五人|ごにん|gonin|five people|පස් දෙනෙක්
+V|三人|さんにん|sannin|three people|තුන් දෙනෙක්
+V|お姉さん|おねえさん|oneesan|(someone's) older sister|(අන් කෙනෙකුගේ) අක්කා
+D|Tanaka|ニマルさんの家族は何人ですか。|Nimaru-san no kazoku wa nannin desu ka.|How many people are in your family, Nimal?|නිමල්, ඔබේ පවුලේ කී දෙනෙක්ද?
+D|Nimal|五人です。父と母と姉とわたしと弟です。|Gonin desu. Chichi to haha to ane to watashi to otōto desu.|Five. My father, mother, older sister, me and younger brother.|පස් දෙනෙක්. තාත්තා, අම්මා, අක්කා, මම සහ මල්ලි.
+D|Tanaka|お姉さんはどこにいますか。|Oneesan wa doko ni imasu ka.|Where is your older sister?|ඔබේ අක්කා කොහෙද ඉන්නේ?
+D|Nimal|姉はスリランカにいます。|Ane wa Suriranka ni imasu.|My sister is in Sri Lanka.|මගේ අක්කා ශ්‍රී ලංකාවේ ඉන්නවා.
+D|Tanaka|日本に友達がいますか。|Nihon ni tomodachi ga imasu ka.|Do you have friends in Japan?|ජපානයේ ඔබට මිතුරන් ඉන්නවාද?
+D|Nimal|はい、友達が三人います。|Hai, tomodachi ga sannin imasu.|Yes, I have three friends.|ඔව්, මට මිතුරන් තුන් දෙනෙක් ඉන්නවා.
+N|Use 父, 母, 姉 for your own family and お父さん, お母さん, お姉さん for someone else's. Count people with 〜人: 一人 hitori, 二人 futari, then 三人 sannin, 四人 yonin, 五人 gonin. Ask 何人ですか. Person が います: 友達が三人います.|ඔබේම පවුලට 父, 母, 姉 සහ අන් අයගේ පවුලට お父さん, お母さん, お姉さん භාවිතා කරන්න. පුද්ගලයන් ගණන් කිරීමට 〜人: 一人 hitori, 二人 futari, ඉන්පසු 三人 sannin, 四人 yonin, 五人 gonin. අහන්න 何人ですか. පුද්ගලයා が います: 友達が三人います.
+A|mcq|Which word means "my older sister" (in your own family)?|姉|お姉さん|妹|兄|姉 is used for your own older sister.
+A|mcq|How do you say "three people"?|三人|三つ|三本|三時|人 counts people: 三人 sannin.
+A|fill|日本に友達___います。(I have friends in Japan.)|が|を|で|へ|Person が います.
+A|fill|家族は___ですか。(How many people are in your family?)|何人|何時|何曜日|いくら|何人 asks how many people.
+A|order|How many people are in your family?|家族は/何人/ですか|Order: 家族は 何人 ですか.
+A|order|I have three friends.|友達が/三人/います|Order: 友達が + number + います.
+A|match|父=father (my own);母=mother (my own);弟=younger brother (my own);妹=younger sister (my own)|Family words.
+A|listen|姉はスリランカにいます。|Where is the speaker's sister?|In Sri Lanka|In Japan|At school|At the company|The speaker says スリランカにいます.
+A|speak|家族は何人ですか。
+L|c12|Lesson 12: Weather and seasons|පාඩම 12: කාලගුණය සහ සෘතු|Talk about the weather and the seasons.|කාලගුණය සහ සෘතු ගැන කතා කරන්න.
+V|天気|てんき|tenki|weather|කාලගුණය
+V|雨|あめ|ame|rain|වැස්ස
+V|雪|ゆき|yuki|snow|හිම
+V|晴れ|はれ|hare|sunny / fine weather|පැහැදිලි කාලගුණය
+V|暑い|あつい|atsui|hot (weather)|උණුසුමයි
+V|寒い|さむい|samui|cold (weather)|සීතලයි
+V|春|はる|haru|spring|වසන්තය
+V|冬|ふゆ|fuyu|winter|ශීත සෘතුව
+V|季節|きせつ|kisetsu|season|සෘතුව
+V|でも|でも|demo|but|ඒත්
+V|そうですか|そうですか|sō desu ka|Is that so? / I see|ඒක ඇත්තද?
+D|Tanaka|今日はいい天気ですね。|Kyō wa ii tenki desu ne.|It is nice weather today, isn't it?|අද හොඳ කාලගුණයක්නේ.
+D|Nimal|はい、でも、ちょっと暑いです。|Hai, demo, chotto atsui desu.|Yes, but it is a little hot.|ඔව්, ඒත් ටිකක් උණුසුමයි.
+D|Tanaka|あしたは雨ですよ。|Ashita wa ame desu yo.|It will rain tomorrow, you know.|හෙට වහිනවා.
+D|Nimal|そうですか。かさがあります。|Sō desu ka. Kasa ga arimasu.|Is that so? I have an umbrella.|ඒක ඇත්තද? මා ළඟ කුඩයක් තියෙනවා.
+D|Tanaka|ニマルさんはどの季節が好きですか。|Nimaru-san wa dono kisetsu ga suki desu ka.|Which season do you like, Nimal?|නිමල්, ඔබ කැමති කුමන සෘතුවටද?
+D|Nimal|春が好きです。冬は寒いですから、あまり好きじゃありません。|Haru ga suki desu. Fuyu wa samui desu kara, amari suki ja arimasen.|I like spring. Winter is cold, so I do not like it very much.|මම වසන්තයට කැමතියි. ශීත සෘතුව සීතල නිසා එච්චර කැමති නැහැ.
+N|いい天気ですね = nice weather, isn't it. い-adjectives: 暑いです (hot), 寒いです (cold); negative 暑くないです. A ですから、B = because A, B. でも = but. Seasons: 春 haru, 夏 natsu, 秋 aki, 冬 fuyu.|いい天気ですね = හොඳ කාලගුණයක්නේ. い-adjective: 暑いです (උණුසුමයි), 寒いです (සීතලයි); නිෂේධය 暑くないです. A ですから、B = A නිසා B. でも = ඒත්. සෘතු: 春 haru, 夏 natsu, 秋 aki, 冬 fuyu.
+A|mcq|How do you say "It is cold" (weather)?|寒いです|暑いです|雨です|晴れです|寒い means cold.
+A|mcq|What does でも mean?|but|because|and then|also|でも means but.
+A|fill|冬は寒い___、好きじゃありません。(Winter is cold, so I do not like it.)|ですから|ですが|でも|ですか|A ですから B means because A, B.
+A|fill|今日は暑___です。(It is not hot today.)|くない|じゃない|いくない|ない|い-adjective: drop い and add くない.
+A|order|It is nice weather today.|今日は/いい天気/ですね|Order: 今日は + いい天気 + ですね.
+A|order|I like spring.|春が/好きです|Order: thing が 好きです.
+A|match|春=spring;冬=winter;雨=rain;雪=snow|Weather and seasons.
+A|listen|あしたは雨です。|How is tomorrow's weather?|Rainy|Sunny|Snowy|Hot|雨 means rain.
+A|speak|今日はいい天気ですね。
+L|c13|Lesson 13: My room|පාඩම 13: මගේ කාමරය|Describe your room and say where things are.|ඔබේ කාමරය විස්තර කර දේවල් කොහෙද තියෙන්නේ යැයි කියන්න.
+V|部屋|へや|heya|room|කාමරය
+V|机|つくえ|tsukue|desk|මේසය
+V|いす|いす|isu|chair|පුටුව
+V|ベッド|ベッド|beddo|bed|ඇඳ
+V|窓|まど|mado|window|ජනේලය
+V|冷蔵庫|れいぞうこ|reizōko|refrigerator|ශීතකරණය
+V|大きい|おおきい|ōkii|big|විශාල
+V|小さい|ちいさい|chiisai|small|කුඩා
+V|新しい|あたらしい|atarashii|new|අලුත්
+V|下|した|shita|under|යට
+V|隣|となり|tonari|next to|අසල
+D|Tanaka|ニマルさんの部屋は大きいですか。|Nimaru-san no heya wa ōkii desu ka.|Is your room big, Nimal?|නිමල්, ඔබේ කාමරය විශාලද?
+D|Nimal|いいえ、小さいです。でも、新しいです。|Iie, chiisai desu. Demo, atarashii desu.|No, it is small. But it is new.|නැහැ, කුඩායි. ඒත් අලුත්.
+D|Tanaka|部屋に何がありますか。|Heya ni nani ga arimasu ka.|What is there in the room?|කාමරේ මොනවාද තියෙන්නේ?
+D|Nimal|ベッドと机といすがあります。|Beddo to tsukue to isu ga arimasu.|There is a bed, a desk and a chair.|ඇඳක්, මේසයක් සහ පුටුවක් තියෙනවා.
+D|Tanaka|冷蔵庫はどこにありますか。|Reizōko wa doko ni arimasu ka.|Where is the refrigerator?|ශීතකරණය කොහෙද තියෙන්නේ?
+D|Nimal|机の隣にあります。|Tsukue no tonari ni arimasu.|It is next to the desk.|මේසය අසල තියෙනවා.
+N|A の 隣 / 上 / 下 / 中 + に あります = it is next to / on / under / in A. An い-adjective before a noun keeps い: 大きい部屋 (a big room). Describe a room: 部屋は小さいです.|A の 隣 / 上 / 下 / 中 + に あります = A අසල / උඩ / යට / ඇතුළත තියෙනවා. නාමයට පෙර い-adjective එකේ い රැඳේ: 大きい部屋 (විශාල කාමරයක්). කාමරය විස්තර කිරීම: 部屋は小さいです.
+A|mcq|Which word means "under"?|下|上|中|隣|下 means under.
+A|mcq|How do you say "a big room"?|大きい部屋|大きいな部屋|大きく部屋|大きいの部屋|An い-adjective needs no な before a noun.
+A|fill|冷蔵庫は机の___にあります。(The refrigerator is next to the desk.)|隣|今|何|毎日|隣 means next to.
+A|fill|ベッド___机があります。(There is a bed and a desk.)|と|を|が|で|と joins nouns.
+A|order|Is the room big?|部屋は/大きいですか|Order: 部屋は + 大きいですか.
+A|order|There is a bed.|ベッドが/あります|Order: thing が あります.
+A|match|机=desk;いす=chair;窓=window;冷蔵庫=refrigerator|Room items.
+A|listen|部屋は小さいです。でも、新しいです。|How is the room?|Small but new|Big and old|Small and old|Big and new|小さい means small and 新しい means new.
+A|speak|部屋に何がありますか。
+L|c14|Lesson 14: On the phone|පාඩම 14: දුරකථනයෙන්|Make a simple phone call and ask someone to repeat.|සරල දුරකථන ඇමතුමක් ගෙන නැවත කියන ලෙස ඉල්ලන්න.
+V|電話|でんわ|denwa|telephone / phone call|දුරකථනය
+V|もしもし|もしもし|moshimoshi|Hello (on the phone)|හලෝ (දුරකථනයෙන්)
+V|番号|ばんごう|bangō|number|අංකය
+V|もう一度|もういちど|mō ichido|once more|නැවත වරක්
+V|ゆっくり|ゆっくり|yukkuri|slowly|හෙමින්
+V|話します|はなします|hanashimasu|speak|කතා කරනවා
+V|待ちます|まちます|machimasu|wait|බලා සිටිනවා
+V|ちょっと|ちょっと|chotto|a little / a moment|ටිකක්
+V|あとで|あとで|atode|later|පසුව
+V|かけます|かけます|kakemasu|make (a call)|ඇමතුමක් ගන්නවා
+D|Nimal|もしもし、田中さんはいますか。|Moshimoshi, Tanaka-san wa imasu ka.|Hello, is Mr. Tanaka there?|හලෝ, ටනාකා මහතා ඉන්නවාද?
+D|Staff|すみません、今、いません。|Sumimasen, ima, imasen.|Sorry, he is not here now.|සමාවෙන්න, දැන් නැහැ.
+D|Nimal|そうですか。あとでかけます。|Sō desu ka. Atode kakemasu.|I see. I will call later.|ආ එහෙමද. පසුව ඇමතුමක් ගන්නම්.
+D|Staff|電話番号をお願いします。|Denwa bangō o onegaishimasu.|Your phone number, please.|දුරකථන අංකය දෙන්න.
+D|Nimal|すみません、もう一度お願いします。ゆっくり話してください。|Sumimasen, mō ichido onegaishimasu. Yukkuri hanashite kudasai.|Sorry, once more please. Please speak slowly.|සමාවෙන්න, නැවත වරක් කියන්න. හෙමින් කතා කරන්න.
+D|Staff|はい、ちょっと待ってください。|Hai, chotto matte kudasai.|Yes, please wait a moment.|ඔව්, ටිකක් ඉන්න.
+N|On the phone say もしもし, then 〜さんはいますか. います becomes いません (is not here). て-form + ください: ゆっくり話してください, ちょっと待ってください. もう一度お願いします = once more, please. あとで = later.|දුරකථනයෙන් もしもし කියා 〜さんはいますか කියන්න. います → いません (නැහැ). て-form + ください: ゆっくり話してください, ちょっと待ってください. もう一度お願いします = නැවත වරක් කරුණාකර. あとで = පසුව.
+A|mcq|What do you say when you answer the phone?|もしもし|いただきます|はじめまして|ごちそうさま|もしもし is the phone greeting.
+A|mcq|What does もう一度お願いします mean?|Once more, please|Thank you very much|Nice to meet you|See you tomorrow|もう一度 means once more.
+A|fill|ゆっくり話し___ください。(Please speak slowly.)|て|ない|ます|たい|て-form + ください.
+A|fill|ちょっと待っ___ください。(Please wait a moment.)|て|ます|ない|た|待つ becomes 待って.
+A|order|Please speak slowly.|ゆっくり/話してください|Order: ゆっくり + 話してください.
+A|order|Once more, please.|もう一度/お願いします|Order: もう一度 + お願いします.
+A|match|電話=telephone;番号=number;ゆっくり=slowly;あとで=later|Phone words.
+A|listen|すみません、田中さんは今いません。|What does the speaker say?|Mr. Tanaka is not here now|Mr. Tanaka is here|Mr. Tanaka is late|Mr. Tanaka is eating|いません means is not here.
+A|speak|もう一度お願いします。
+L|c15|Lesson 15: Work|පාඩම 15: රැකියාව|Say where you work and your working hours.|ඔබ රැකියාව කරන්නේ කොහෙද සහ වැඩ කරන වේලාවන් කියන්න.
+V|仕事|しごと|shigoto|work / job|රැකියාව
+V|工場|こうじょう|kōjō|factory|කර්මාන්තශාලාව
+V|休み|やすみ|yasumi|day off / holiday|නිවාඩුව
+V|会議|かいぎ|kaigi|meeting|රැස්වීම
+V|上司|じょうし|jōshi|boss|ඉහළ නිලධාරියා
+V|遅れます|おくれます|okuremasu|be late|ප්‍රමාද වෙනවා
+V|午前|ごぜん|gozen|AM / morning|පෙරවරු
+V|午後|ごご|gogo|PM / afternoon|පස්වරු
+V|〜から〜まで|からまで|kara ~ made|from ... to ...|... සිට ... දක්වා
+D|Tanaka|ニマルさんはどんな仕事ですか。|Nimaru-san wa donna shigoto desu ka.|Nimal, what kind of work is yours?|නිමල්, ඔබේ රැකියාව කුමන වර්ගයේද?
+D|Nimal|工場で働いています。|Kōjō de hataraite imasu.|I work at a factory.|මම කර්මාන්තශාලාවක රැකියාව කරනවා.
+D|Tanaka|何時から何時までですか。|Nanji kara nanji made desu ka.|From what time to what time?|කීයේ සිට කීය දක්වාද?
+D|Nimal|午前八時から午後五時までです。|Gozen hachiji kara gogo goji made desu.|From 8 am to 5 pm.|පෙරවරු 8 සිට පස්වරු 5 දක්වා.
+D|Tanaka|休みは何曜日ですか。|Yasumi wa nanyōbi desu ka.|Which day is your day off?|නිවාඩුව කුමන දිනයද?
+D|Nimal|日曜日です。あした、会議があります。|Nichiyōbi desu. Ashita, kaigi ga arimasu.|Sunday. Tomorrow there is a meeting.|ඉරිදා. හෙට රැස්වීමක් තියෙනවා.
+N|〜から〜まで = from ... to ...: 八時から五時まで. 働いています = I work (at). To say you will be late: すみません、遅れます. 午前 = AM, 午後 = PM.|〜から〜まで = ... සිට ... දක්වා: 八時から五時まで. 働いています = මම රැකියාව කරනවා. ප්‍රමාද වන බව කීමට: すみません、遅れます. 午前 = පෙරවරු, 午後 = පස්වරු.
+A|mcq|What does 〜から〜まで mean?|from ... to ...|because|and|but|から is from and まで is until.
+A|mcq|What does 午後 mean?|PM / afternoon|AM / morning|midnight|noon only|午後 is the afternoon or PM.
+A|fill|午前八時___午後五時までです。(From 8 am to 5 pm.)|から|まで|に|を|から marks the start.
+A|fill|工場___働いています。(I work at a factory.)|で|に|を|が|で marks the place of an action.
+A|order|Which day is your day off?|休みは/何曜日/ですか|Order: 休みは 何曜日 ですか.
+A|order|I work at a factory.|工場で/働いています|Order: place で 働いています.
+A|match|仕事=work;会議=meeting;上司=boss;休み=day off|Work words.
+A|listen|午前八時から午後五時までです。|When does the speaker work?|8 am to 5 pm|8 pm to 5 am|9 am to 6 pm|5 am to 8 pm|午前八時から午後五時まで.
+A|speak|工場で働いています。
+L|c16|Lesson 16: Yesterday and the weekend|පාඩම 16: ඊයේ සහ සති අන්තය|Say what you did and how it was.|ඔබ කළ දේ සහ ඒවා කොහොමද වුණේ යැයි කියන්න.
+V|きのう|きのう|kinō|yesterday|ඊයේ
+V|週末|しゅうまつ|shūmatsu|weekend|සති අන්තය
+V|買い物|かいもの|kaimono|shopping|සාප්පු යාම
+V|買いました|かいました|kaimashita|bought|මිලදී ගත්තා
+V|見ました|みました|mimashita|saw / watched|බැලුවා
+V|食べました|たべました|tabemashita|ate|කෑවා
+V|行きませんでした|いきませんでした|ikimasen deshita|did not go|ගියේ නැහැ
+V|楽しかったです|たのしかったです|tanoshikatta desu|it was fun|විනෝදජනක වුණා
+V|どうでしたか|どうでしたか|dō deshita ka|how was it?|කොහොමද වුණේ?
+V|と|と|to|with / and|සමඟ / සහ
+D|Tanaka|週末は何をしましたか。|Shūmatsu wa nani o shimashita ka.|What did you do at the weekend?|සති අන්තයේ ඔබ මොකද කළේ?
+D|Nimal|土曜日に友達と買い物をしました。|Doyōbi ni tomodachi to kaimono o shimashita.|On Saturday I went shopping with a friend.|සෙනසුරාදා මම මිතුරෙකු සමඟ සාප්පු ගියා.
+D|Tanaka|何を買いましたか。|Nani o kaimashita ka.|What did you buy?|ඔබ මොනවාද මිලදී ගත්තේ?
+D|Nimal|かばんを買いました。日曜日はどこへも行きませんでした。|Kaban o kaimashita. Nichiyōbi wa doko e mo ikimasen deshita.|I bought a bag. On Sunday I did not go anywhere.|මම බෑගයක් මිලදී ගත්තා. ඉරිදා මම කොහෙවත් ගියේ නැහැ.
+D|Tanaka|買い物はどうでしたか。|Kaimono wa dō deshita ka.|How was the shopping?|සාප්පු යාම කොහොමද වුණේ?
+D|Nimal|とても楽しかったです。|Totemo tanoshikatta desu.|It was a lot of fun.|ඉතා විනෝදජනක වුණා.
+N|Polite past: ます becomes ました (買いました) and ません becomes ませんでした (行きませんでした). い-adjective past: 楽しい becomes 楽しかったです. どうでしたか = how was it? どこへも〜ません = not ... anywhere. と = with (友達と).|ආචාරශීලී අතීතය: ます → ました (買いました), ません → ませんでした (行きませんでした). い-adjective අතීතය: 楽しい → 楽しかったです. どうでしたか = කොහොමද වුණේ? どこへも〜ません = කොහෙවත් ... නැහැ. と = සමඟ (友達と).
+A|mcq|Which is the polite past of 食べます?|食べました|食べません|食べませんでした|食べたいです|ました is the polite past.
+A|mcq|How do you say "it was fun"?|楽しかったです|楽しいでした|楽しくないです|楽しいです|い-adjective past: 楽しかった + です.
+A|fill|きのう、友達___買い物をしました。(Yesterday I went shopping with a friend.)|と|を|が|で|と means with.
+A|fill|日曜日は学校へ行き___。(I did not go to school on Sunday.)|ませんでした|ました|ません|ます|Past negative is ませんでした.
+A|order|How was the shopping?|買い物は/どうでしたか|Order: topic は どうでしたか.
+A|order|I bought a bag.|かばんを/買いました|Order: item を 買いました.
+A|match|買いました=bought;見ました=watched;食べました=ate;週末=weekend|Past forms and weekend.
+A|listen|土曜日に友達と買い物をしました。|What did the speaker do on Saturday?|Went shopping with a friend|Watched a movie|Went to work|Stayed home|買い物をしました means went shopping.
+A|speak|週末は何をしましたか。
+L|c17|Lesson 17: Asking for help|පාඩම 17: උදව් ඉල්ලීම|Ask for help in an emergency or when you are lost.|හදිසි අවස්ථාවකදී හෝ අතරමං වූ විට උදව් ඉල්ලන්න.
+V|助けて|たすけて|tasukete|Help!|උදව් කරන්න!
+V|救急車|きゅうきゅうしゃ|kyūkyūsha|ambulance|ගිලන් රථය
+V|警察|けいさつ|keisatsu|police|පොලිසිය
+V|呼びます|よびます|yobimasu|call (a person or ambulance)|අමතනවා
+V|道|みち|michi|road / way|මාර්ගය
+V|迷います|まよいます|mayoimasu|get lost|අතරමං වෙනවා
+V|財布|さいふ|saifu|wallet|පසුම්බිය
+V|なくしました|なくしました|nakushimashita|lost (something)|නැති කරගත්තා
+V|大丈夫ですか|だいじょうぶですか|daijōbu desu ka|Are you all right?|ඔබට කමක් නැද්ද?
+V|それから|それから|sorekara|and then / also|ඉන්පසු / ඒ වගේම
+D|Police|大丈夫ですか。|Daijōbu desu ka.|Are you all right?|ඔබට කමක් නැද්ද?
+D|Nimal|はい、大丈夫です。でも、道に迷いました。|Hai, daijōbu desu. Demo, michi ni mayoimashita.|Yes, I am all right. But I am lost.|ඔව්, කමක් නැහැ. ඒත් මම අතරමං වුණා.
+D|Police|どこへ行きますか。|Doko e ikimasu ka.|Where are you going?|ඔබ යන්නේ කොහෙටද?
+D|Nimal|駅へ行きます。それから、財布をなくしました。|Eki e ikimasu. Sorekara, saifu o nakushimashita.|I am going to the station. Also, I lost my wallet.|මම දුම්රිය ස්ථානයට යනවා. ඒ වගේම මගේ පසුම්බිය නැති වුණා.
+D|Police|わかりました。ここで待ってください。|Wakarimashita. Koko de matte kudasai.|I see. Please wait here.|තේරුණා. මෙතන ඉන්න.
+D|Nimal|ありがとうございます。|Arigatō gozaimasu.|Thank you.|ස්තූතියි.
+N|Emergency numbers in Japan: 110 = police, 119 = fire and ambulance. Shout 助けて! for help. 道に迷いました = I am lost. 財布をなくしました = I lost my wallet. 救急車を呼んでください = please call an ambulance.|ජපානයේ හදිසි අංක: 110 = පොලිසිය, 119 = ගින්න සහ ගිලන් රථය. උදව් සඳහා 助けて! කියන්න. 道に迷いました = මම අතරමං වුණා. 財布をなくしました = මගේ පසුම්බිය නැති වුණා. 救急車を呼んでください = කරුණාකර ගිලන් රථයක් කැඳවන්න.
+A|mcq|Which number calls the police in Japan?|110|119|911|112|110 is the police and 119 is fire and ambulance.
+A|mcq|What does 道に迷いました mean?|I am lost|I am hungry|I am late|I am tired|迷う means to get lost.
+A|fill|救急車を___ください。(Please call an ambulance.)|呼んで|呼ぶ|呼びます|呼ばない|て-form + ください.
+A|fill|財布を___。(I lost my wallet.)|なくしました|なくします|なくしません|なくして|Past: なくしました.
+A|order|Please call an ambulance.|救急車を/呼んでください|Order: item を 呼んでください.
+A|order|I am lost.|道に/迷いました|Order: 道に 迷いました.
+A|match|助けて=Help!;警察=police;救急車=ambulance;財布=wallet|Emergency words.
+A|listen|財布をなくしました。|What happened?|The speaker lost a wallet|The speaker found a wallet|The speaker bought a wallet|The speaker needs a doctor|なくしました means lost.
+A|speak|救急車を呼んでください。
+L|c18|Lesson 18: My self-introduction|පාඩම 18: මගේ ස්වයං හඳුන්වා දීම|Give a short self-introduction using what you have learned.|ඔබ ඉගෙන ගත් දේ භාවිතා කර කෙටි ස්වයං හඳුන්වා දීමක් කරන්න.
+V|自己紹介|じこしょうかい|jiko shōkai|self-introduction|ස්වයං හඳුන්වා දීම
+V|〜から来ました|からきました|kara kimashita|came from ...|... සිට පැමිණියා
+V|趣味|しゅみ|shumi|hobby|විනෝදාංශය
+V|日本語|にほんご|nihongo|Japanese language|ජපන් භාෂාව
+V|勉強します|べんきょうします|benkyō shimasu|study|ඉගෙන ගන්නවා
+V|毎日|まいにち|mainichi|every day|සෑම දිනකම
+V|がんばります|がんばります|ganbarimasu|I will do my best|මම උපරිම උත්සාහ කරනවා
+V|どうぞよろしく|どうぞよろしく|dōzo yoroshiku|pleased to meet you (closing)|ඔබව මුණගැසීම සතුටක් (අවසාන වාක්‍යය)
+V|国|くに|kuni|country|රට
+V|家族|かぞく|kazoku|family|පවුල
+D|Nimal|はじめまして。ニマルです。スリランカから来ました。|Hajimemashite. Nimaru desu. Suriranka kara kimashita.|Nice to meet you. I am Nimal. I came from Sri Lanka.|ප්‍රථම හමුවට සතුටුයි. මම නිමල්. මම ශ්‍රී ලංකාවෙන් ආවා.
+D|Nimal|工場で働いています。|Kōjō de hataraite imasu.|I work at a factory.|මම කර්මාන්තශාලාවක රැකියාව කරනවා.
+D|Nimal|家族は五人です。|Kazoku wa gonin desu.|There are five people in my family.|මගේ පවුලේ පස් දෙනෙක්.
+D|Nimal|趣味は映画です。|Shumi wa eiga desu.|My hobby is movies.|මගේ විනෝදාංශය චිත්‍රපටයි.
+D|Nimal|毎日、日本語を勉強します。がんばります。|Mainichi, nihongo o benkyō shimasu. Ganbarimasu.|I study Japanese every day. I will do my best.|මම සෑම දිනකම ජපන් භාෂාව ඉගෙන ගන්නවා. උපරිම උත්සාහ කරනවා.
+D|Nimal|どうぞよろしくお願いします。|Dōzo yoroshiku onegaishimasu.|Pleased to meet you.|ඔබව මුණගැසීම සතුටක්.
+N|A simple introduction: はじめまして, name です, place から来ました, job (〜で働いています), family (家族は〜人です), hobby (趣味は〜です), then どうぞよろしくお願いします. Practise saying it aloud with the speaking button.|සරල හඳුන්වා දීමක්: はじめまして, නම です, ස්ථානය から来ました, රැකියාව (〜で働いています), පවුල (家族は〜人です), විනෝදාංශය (趣味は〜です), ඉන්පසු どうぞよろしくお願いします. කථන බොත්තම භාවිතා කර ශබ්ද නගා පුහුණු වන්න.
+A|mcq|Which phrase says where you came from?|スリランカから来ました|スリランカへ行きます|スリランカにいます|スリランカで働きます|〜から来ました means came from.
+A|mcq|What does 趣味 mean?|hobby|work|family|name|趣味 means hobby.
+A|fill|趣味は映画___。(My hobby is movies.)|です|ます|ました|ません|A noun sentence ends with です.
+A|fill|毎日、日本語を勉強___。(I study Japanese every day.)|します|しません|しました|したい|勉強します means study.
+A|order|I came from Sri Lanka.|スリランカから/来ました|Order: place から 来ました.
+A|order|My hobby is movies.|趣味は/映画です|Order: 趣味は + noun です.
+A|match|自己紹介=self-introduction;趣味=hobby;日本語=Japanese language;国=country|Introduction words.
+A|listen|趣味は映画です。毎日、日本語を勉強します。|What does the speaker do every day?|Studies Japanese|Watches movies|Goes shopping|Plays sports|毎日、日本語を勉強します.
+A|speak|趣味は映画です。
+L|c19|Lesson 19: Asking for directions|පාඩම 19: මාර්ග විමසීම|Ask for directions and understand simple directions.|මාර්ග විමසා සරල මාර්ග උපදෙස් තේරුම් ගන්න.
+V|まっすぐ|まっすぐ|massugu|straight|කෙලින්
+V|右|みぎ|migi|right|දකුණු පස
+V|左|ひだり|hidari|left|වම් පස
+V|曲がります|まがります|magarimasu|turn|හැරෙනවා
+V|交差点|こうさてん|kōsaten|intersection|හන්දිය
+V|信号|しんごう|shingō|traffic light|ට්‍රැෆික් ලයිට්
+V|近く|ちかく|chikaku|nearby|ළඟ
+V|地図|ちず|chizu|map|සිතියම
+V|どのぐらい|どのぐらい|dono gurai|about how long|කොච්චර
+V|かかります|かかります|kakarimasu|take (time)|ගතවෙනවා
+V|ぐらい|ぐらい|gurai|about|පමණ
+D|Nimal|すみません、駅はどこですか。|Sumimasen, eki wa doko desu ka.|Excuse me, where is the station?|සමාවෙන්න, දුම්රිය ස්ථානය කොහෙද?
+D|Passerby|あの信号をまっすぐ行ってください。|Ano shingō o massugu itte kudasai.|Please go straight at that traffic light.|අර ට්‍රැෆික් ලයිට් එකේ කෙලින් යන්න.
+D|Passerby|交差点を右に曲がってください。|Kōsaten o migi ni magatte kudasai.|Please turn right at the intersection.|හන්දියෙන් දකුණට හැරෙන්න.
+D|Nimal|ここから歩いて、どのぐらいかかりますか。|Koko kara aruite, dono gurai kakarimasu ka.|About how long does it take on foot from here?|මෙතනින් පයින් යන්න කොච්චර ගතවෙනවාද?
+D|Passerby|十分ぐらいです。駅は銀行の近くです。|Jippun gurai desu. Eki wa ginkō no chikaku desu.|About ten minutes. The station is near the bank.|විනාඩි 10ක් පමණ. දුම්රිය ස්ථානය බැංකුව අසල.
+D|Nimal|ありがとうございました。|Arigatō gozaimashita.|Thank you very much.|ඉතා ස්තූතියි.
+N|Directions: まっすぐ行ってください (go straight), 右 / 左に曲がってください (turn right / left). Time on foot: 歩いて十分です. How long: どのぐらいかかりますか. 近く = nearby. ぐらい = about.|මාර්ග උපදෙස්: まっすぐ行ってください (කෙලින් යන්න), 右 / 左に曲がってください (දකුණට / වමට හැරෙන්න). පයින් ගතවන කාලය: 歩いて十分です. කොච්චර ගතවෙනවාද: どのぐらいかかりますか. 近く = ළඟ. ぐらい = පමණ.
+A|mcq|What does 右に曲がってください mean?|Please turn right|Please go straight|Please turn left|Please stop|右 means right.
+A|mcq|What does まっすぐ mean?|straight|left|right|back|まっすぐ means straight ahead.
+A|fill|交差点を左___曲がってください。(Please turn left at the intersection.)|に|を|で|が|に marks the direction.
+A|fill|歩いて十分___です。(It is about ten minutes on foot.)|ぐらい|から|まで|と|ぐらい means about.
+A|order|Where is the station?|駅は/どこですか|Order: topic は どこですか.
+A|order|Please go straight.|まっすぐ/行ってください|Order: まっすぐ + 行ってください.
+A|match|右=right;左=left;信号=traffic light;交差点=intersection|Direction words.
+A|listen|信号を右に曲がってください。|What should you do at the traffic light?|Turn right|Turn left|Go straight|Stop|右に曲がって means turn right.
+A|speak|まっすぐ行ってください。
+L|c20|Lesson 20: Rules and permission|පාඩම 20: නීති සහ අවසර|Ask permission and understand what is not allowed.|අවසර ඉල්ලා තහනම් දේ තේරුම් ගන්න.
+V|いいです|いいです|ii desu|it is OK / good|හරි / හොඳයි
+V|だめです|だめです|dame desu|not allowed / no good|බැහැ
+V|写真|しゃしん|shashin|photograph|ඡායාරූපය
+V|とります|とります|torimasu|take (a photo)|ගන්නවා (ඡායාරූප)
+V|たばこ|たばこ|tabako|cigarette|දුම්වැටිය
+V|吸います|すいます|suimasu|smoke|දුම් පානය කරනවා
+V|座ります|すわります|suwarimasu|sit|වාඩි වෙනවා
+V|入ります|はいります|hairimasu|enter|ඇතුල් වෙනවා
+V|禁止|きんし|kinshi|prohibited|තහනම්
+V|外|そと|soto|outside|පිටත
+V|静かに|しずかに|shizuka ni|quietly|නිශ්ශබ්දව
+D|Nimal|すみません、ここで写真をとってもいいですか。|Sumimasen, koko de shashin o totte mo ii desu ka.|Excuse me, may I take photos here?|සමාවෙන්න, මෙතන ඡායාරූප ගන්න පුළුවන්ද?
+D|Staff|はい、いいですよ。|Hai, ii desu yo.|Yes, that is fine.|ඔව්, කමක් නැහැ.
+D|Nimal|ここに座ってもいいですか。|Koko ni suwatte mo ii desu ka.|May I sit here?|මෙහි වාඩි වෙන්න පුළුවන්ද?
+D|Staff|すみません、そこは座ってはいけません。|Sumimasen, soko wa suwatte wa ikemasen.|Sorry, you must not sit there.|සමාවෙන්න, එතන වාඩි වෙන්න බැහැ.
+D|Nimal|ここでたばこを吸ってもいいですか。|Koko de tabako o sutte mo ii desu ka.|May I smoke here?|මෙතන දුම් පානය කරන්න පුළුවන්ද?
+D|Staff|いいえ、だめです。たばこは外で吸ってください。|Iie, dame desu. Tabako wa soto de sutte kudasai.|No, it is not allowed. Please smoke outside.|නැහැ, බැහැ. දුම් පානය පිටත කරන්න.
+N|て-form + もいいですか = May I ...? Answers: はい、いいです / いいえ、だめです. 〜てはいけません = you must not .... 禁止 on a sign means prohibited. 静かに = quietly (静かにしてください).|て-form + もいいですか = ... කරන්න පුළුවන්ද? පිළිතුරු: はい、いいです / いいえ、だめです. 〜てはいけません = ... කරන්න බැහැ. පුවරුවක 禁止 = තහනම්. 静かに = නිශ්ශබ්දව (静かにしてください).
+A|mcq|What does 〜てはいけません mean?|You must not ...|You may ...|You should ...|You want to ...|〜てはいけません is a prohibition.
+A|mcq|Which is a polite way to say "No, it is not allowed"?|いいえ、だめです|はい、いいです|どうぞ|大丈夫です|だめです means not allowed.
+A|fill|写真をとっ___いいですか。(May I take a photo?)|ても|ては|ない|たい|て-form + もいいですか asks permission.
+A|fill|ここで食べ___いけません。(You must not eat here.)|ては|ても|たい|ない|て-form + はいけません.
+A|order|May I sit here?|ここに/座っても/いいですか|Order: ここに + 座っても + いいですか.
+A|order|Please smoke outside.|たばこは/外で/吸ってください|Order: たばこは + 外で + 吸ってください.
+A|match|写真=photograph;禁止=prohibited;たばこ=cigarette;外=outside|Rule words.
+A|listen|ここで写真をとってはいけません。|What is the rule?|No photos here|Photos are fine|No eating here|No sitting here|写真をとってはいけません.
+A|speak|ここに座ってもいいですか。
+L|c21|Lesson 21: Bank and post office|පාඩම 21: බැංකුව සහ තැපැල් කාර්යාලය|Do simple things at a bank or a post office.|බැංකුවක හෝ තැපැල් කාර්යාලයක සරල කටයුතු කරන්න.
+V|口座|こうざ|kōza|bank account|බැංකු ගිණුම
+V|開きます|ひらきます|hirakimasu|open (an account)|විවෘත කරනවා
+V|お金|おかね|okane|money|මුදල්
+V|送ります|おくります|okurimasu|send|යවනවා
+V|在留カード|ざいりゅうカード|zairyū kādo|residence card|පදිංචි කාඩ්පත
+V|通帳|つうちょう|tsūchō|bankbook|බැංකු පොත
+V|暗証番号|あんしょうばんごう|anshō bangō|PIN number|PIN අංකය
+V|手紙|てがみ|tegami|letter|ලිපිය
+V|切手|きって|kitte|postage stamp|තැපැල් මුද්දරය
+V|荷物|にもつ|nimotsu|package / luggage|පාර්සලය
+V|窓口|まどぐち|madoguchi|counter|කවුන්ටරය
+D|Nimal|すみません、口座を開きたいです。|Sumimasen, kōza o hirakitai desu.|Excuse me, I want to open an account.|සමාවෙන්න, මට ගිණුමක් විවෘත කරන්න ඕනේ.
+D|Staff|在留カードを見せてください。|Zairyū kādo o misete kudasai.|Please show me your residence card.|කරුණාකර ඔබේ පදිංචි කාඩ්පත පෙන්වන්න.
+D|Nimal|はい、どうぞ。|Hai, dōzo.|Yes, here you are.|ඔව්, මෙන්න.
+D|Staff|ここに名前を書いてください。|Koko ni namae o kaite kudasai.|Please write your name here.|මෙහි නම ලියන්න.
+D|Nimal|お金を送りたいです。窓口はどこですか。|Okane o okuritai desu. Madoguchi wa doko desu ka.|I want to send money. Where is the counter?|මට මුදල් යවන්න ඕනේ. කවුන්ටරය කොහෙද?
+D|Staff|あそこの三番です。|Asoko no sanban desu.|It is counter number 3 over there.|අරතන තුන්වෙනි (අංක 3) කවුන්ටරය.
+N|In Japan you usually need your 在留カード (residence card) to open an account. 〜たいです = I want to: 口座を開きたいです, お金を送りたいです. て-form + ください: 見せてください (please show), 書いてください (please write). 三番 = number 3.|ජපානයේ ගිණුමක් විවෘත කිරීමට සාමාන්‍යයෙන් 在留カード (පදිංචි කාඩ්පත) අවශ්‍යයි. 〜たいです = මට ... කරන්න ඕනේ: 口座を開きたいです, お金を送りたいです. て-form + ください: 見せてください (කරුණාකර පෙන්වන්න), 書いてください (කරුණාකර ලියන්න). 三番 = අංක 3.
+A|mcq|What does 口座を開きたいです mean?|I want to open an account|I want to close an account|I lost my card|I want to send a letter|口座 is an account and 開く is to open.
+A|mcq|Which card do you show to open an account in Japan?|在留カード|切手|荷物|手紙|The residence card is your ID.
+A|fill|お金を送り___です。(I want to send money.)|たい|ます|ました|ません|ます-stem + たい means want to.
+A|fill|ここに名前を書い___ください。(Please write your name here.)|て|ない|ます|た|書く becomes 書いて.
+A|order|I want to open an account.|口座を/開きたいです|Order: 口座を + 開きたいです.
+A|order|Please write your name here.|ここに/名前を/書いてください|Order: ここに + 名前を + 書いてください.
+A|match|口座=bank account;切手=postage stamp;荷物=package;手紙=letter|Bank and post office words.
+A|listen|在留カードを見せてください。|What does the staff ask for?|The residence card|The bankbook|The PIN number|The letter|在留カード is the residence card.
+A|speak|口座を開きたいです。
+L|c22|Lesson 22: Clothes and colours|පාඩම 22: ඇඳුම් සහ වර්ණ|Say what you want to buy and ask about colour and size.|මිලදී ගැනීමට අවශ්‍ය දේ කියා වර්ණය සහ ප්‍රමාණය ගැන අහන්න.
+V|服|ふく|fuku|clothes|ඇඳුම්
+V|シャツ|シャツ|shatsu|shirt|කමිසය
+V|くつ|くつ|kutsu|shoes|සපත්තු
+V|赤い|あかい|akai|red|රතු
+V|青い|あおい|aoi|blue|නිල්
+V|白い|しろい|shiroi|white|සුදු
+V|黒い|くろい|kuroi|black|කළු
+V|サイズ|サイズ|saizu|size|ප්‍රමාණය
+V|試着|しちゃく|shichaku|trying on|ඇඳ බැලීම
+V|色|いろ|iro|colour|වර්ණය
+V|何色|なにいろ|nani iro|what colour|කුමන වර්ණයද
+V|もっと|もっと|motto|more|තවත්
+D|Clerk|いらっしゃいませ。|Irasshaimase.|Welcome.|සාදරයෙන් පිළිගන්නවා.
+D|Nimal|このシャツは何色がありますか。|Kono shatsu wa nani iro ga arimasu ka.|What colours does this shirt come in?|මේ කමිසය තියෙන්නේ මොන වර්ණවලින්ද?
+D|Clerk|赤と青と白があります。|Aka to ao to shiro ga arimasu.|There are red, blue and white.|රතු, නිල් සහ සුදු තියෙනවා.
+D|Nimal|青いシャツをください。試着してもいいですか。|Aoi shatsu o kudasai. Shichaku shite mo ii desu ka.|I will take the blue shirt. May I try it on?|නිල් කමිසය දෙන්න. ඇඳ බලන්න පුළුවන්ද?
+D|Clerk|はい、どうぞ。|Hai, dōzo.|Yes, go ahead.|ඔව්, මෙන්න.
+D|Nimal|もっと小さいサイズはありますか。|Motto chiisai saizu wa arimasu ka.|Do you have a smaller size?|ඊට කුඩා ප්‍රමාණයක් තියෙනවාද?
+N|赤い, 青い, 白い and 黒い are い-adjectives: 青いシャツ (a blue shirt). 色 = colour, 何色 = what colour. もっと + adjective = more ...: もっと小さい. 〜はありますか = do you have ...?|赤い, 青い, 白い, 黒い යනු い-adjective: 青いシャツ (නිල් කමිසයක්). 色 = වර්ණය, 何色 = කුමන වර්ණයද. もっと + adjective = තවත් ...: もっと小さい. 〜はありますか = ... තියෙනවාද?
+A|mcq|What does 何色 ask about?|Colour|Price|Size|Time|何色 means what colour.
+A|mcq|Which is correct before a noun?|青いシャツ|青なシャツ|青のいシャツ|青くシャツ|Colour adjectives ending in い stay as they are.
+A|fill|もっと___サイズはありますか。(Do you have a smaller size?)|小さい|小さいな|小さく|小さ|An い-adjective is used as it is before a noun.
+A|fill|試着し___いいですか。(May I try it on?)|ても|ては|ない|たい|て-form + もいいですか.
+A|order|Do you have a smaller size?|もっと/小さいサイズは/ありますか|Order: もっと + 小さいサイズは + ありますか.
+A|order|Please give me the blue shirt.|青いシャツを/ください|Order: item を ください.
+A|match|赤い=red;青い=blue;白い=white;黒い=black|Colours.
+A|listen|赤と青と白があります。|What colours are there?|Red, blue and white|Red, black and white|Blue, black and white|Red, blue and black|The speaker says 赤と青と白.
+A|speak|青いシャツをください。
+L|c23|Lesson 23: Renting a room|පාඩම 23: කාමරයක් කුලියට ගැනීම|Ask about rent and conditions when you look for a room.|කාමරයක් සොයන විට කුලිය සහ කොන්දේසි ගැන අහන්න.
+V|不動産屋|ふどうさんや|fudōsan'ya|real estate agency|දේපළ නියෝජිතායතනය
+V|家賃|やちん|yachin|rent (monthly)|මාසික කුලිය
+V|敷金|しききん|shikikin|security deposit|ආරක්ෂක තැන්පතුව
+V|礼金|れいきん|reikin|key money (non-refundable)|යතුරු මුදල (ආපසු නොලැබෙන)
+V|契約|けいやく|keiyaku|contract|ගිවිසුම
+V|階|かい|kai|floor / storey|මහල
+V|探します|さがします|sagashimasu|look for|සොයනවා
+V|近い|ちかい|chikai|near|ළඟ
+V|一か月|いっかげつ|ikkagetsu|one month|එක් මාසයක්
+V|五万円|ごまんえん|goman en|50,000 yen|යෙන් 50,000
+V|二階|にかい|nikai|second floor|දෙවන මහල
+D|Nimal|すみません、部屋を探しています。|Sumimasen, heya o sagashite imasu.|Excuse me, I am looking for a room.|සමාවෙන්න, මම කාමරයක් සොයනවා.
+D|Agent|駅から近い部屋はどうですか。|Eki kara chikai heya wa dō desu ka.|How about a room close to the station?|දුම්රිය ස්ථානයට ළඟ කාමරයක් කොහොමද?
+D|Nimal|家賃はいくらですか。|Yachin wa ikura desu ka.|How much is the rent?|කුලිය කීයද?
+D|Agent|一か月五万円です。二階です。|Ikkagetsu goman en desu. Nikai desu.|It is 50,000 yen a month. It is on the second floor.|මාසයකට යෙන් 50,000යි. දෙවන මහලේ.
+D|Nimal|敷金と礼金はありますか。|Shikikin to reikin wa arimasu ka.|Are there a deposit and key money?|තැන්පතුවක් සහ යතුරු මුදලක් තිබෙනවාද?
+D|Agent|敷金は一か月分です。礼金はありません。|Shikikin wa ikkagetsu bun desu. Reikin wa arimasen.|The deposit is one month's rent. There is no key money.|තැන්පතුව එක් මාසයක කුලියයි. යතුරු මුදලක් නැහැ.
+N|Ask about a room: 家賃はいくらですか, 敷金と礼金はありますか. 〜階 = floor (二階 = second floor). 一か月 = one month and 五万円 = 50,000 yen (万 = 10,000). 〜分 = worth of. Before you sign a 契約 (contract), ask the agent to explain anything you do not understand.|කාමරයක් ගැන අහන්න: 家賃はいくらですか, 敷金と礼金はありますか. 〜階 = මහල (二階 = දෙවන මහල). 一か月 = එක් මාසයක් සහ 五万円 = යෙන් 50,000 (万 = 10,000). 〜分 = ... ක ප්‍රමාණය. 契約 (ගිවිසුම) අත්සන් කිරීමට පෙර නොතේරෙන දේ ගැන නියෝජිතයාගෙන් පැහැදිලි කරගන්න.
+A|mcq|What does 家賃 mean?|rent|deposit|contract|floor|家賃 is the monthly rent.
+A|mcq|What does 二階 mean?|the second floor|two rooms|two people|two months|階 counts floors.
+A|fill|敷金___礼金はありますか。(Are there a deposit and key money?)|と|を|が|に|と joins nouns.
+A|fill|駅から近い___はどうですか。(How about a room close to the station?)|部屋|家賃|契約|階|部屋 means room.
+A|order|How much is the rent?|家賃は/いくらですか|Order: 家賃は + いくらですか.
+A|order|I am looking for a room.|部屋を/探しています|Order: 部屋を + 探しています.
+A|match|家賃=rent;敷金=security deposit;礼金=key money;契約=contract|Rental words.
+A|listen|家賃は一か月五万円です。|How much is the rent per month?|50,000 yen|5,000 yen|15,000 yen|500,000 yen|五万円 is 50,000 yen.
+A|speak|家賃はいくらですか。
+L|c24|Lesson 24: A job interview|පාඩම 24: රැකියා සම්මුඛ පරීක්ෂණයක්|Answer simple questions in a job interview.|රැකියා සම්මුඛ පරීක්ෂණයක සරල ප්‍රශ්නවලට පිළිතුරු දෙන්න.
+V|面接|めんせつ|mensetsu|interview|සම්මුඛ පරීක්ෂණය
+V|履歴書|りれきしょ|rirekisho|CV / resume|ජීව දත්ත පත්‍රිකාව
+V|経験|けいけん|keiken|experience|අත්දැකීම
+V|時給|じきゅう|jikyū|hourly wage|පැයකට ගෙවීම
+V|できます|できます|dekimasu|can do|කළ හැකියි
+V|少し|すこし|sukoshi|a little|ටිකක්
+V|二年|にねん|ninen|two years|අවුරුදු දෙකක්
+V|見せます|みせます|misemasu|show|පෙන්වනවා
+V|働きます|はたらきます|hatarakimasu|work|රැකියාව කරනවා
+D|Interviewer|履歴書を見せてください。|Rirekisho o misete kudasai.|Please show me your CV.|ඔබේ ජීව දත්ත පත්‍රිකාව පෙන්වන්න.
+D|Nimal|はい、どうぞ。|Hai, dōzo.|Yes, here you are.|ඔව්, මෙන්න.
+D|Interviewer|日本で働いたことがありますか。|Nihon de hataraita koto ga arimasu ka.|Have you ever worked in Japan?|ඔබ කවදා හෝ ජපානයේ රැකියාව කර තිබෙනවාද?
+D|Nimal|はい、工場で二年働きました。|Hai, kōjō de ninen hatarakimashita.|Yes, I worked at a factory for two years.|ඔව්, මම කර්මාන්තශාලාවක අවුරුදු දෙකක් රැකියාව කළා.
+D|Interviewer|日本語で話すことができますか。|Nihongo de hanasu koto ga dekimasu ka.|Can you speak in Japanese?|ඔබට ජපන් භාෂාවෙන් කතා කරන්න පුළුවන්ද?
+D|Nimal|はい、少しできます。毎日勉強しています。|Hai, sukoshi dekimasu. Mainichi benkyō shite imasu.|Yes, a little. I study every day.|ඔව්, ටිකක් පුළුවන්. මම සෑම දිනකම ඉගෙන ගන්නවා.
+N|Have you ever ...? = 〜たことがありますか. Can you ...? = 〜ことができますか. 二年 = two years (年 counts years). 少し = a little. In an interview, answer clearly with はい or いいえ and then add one detail. 経験 = experience.|කවදා හෝ ... කර තිබෙනවාද? = 〜たことがありますか. ... කරන්න පුළුවන්ද? = 〜ことができますか. 二年 = අවුරුදු දෙකක් (年 වසර ගණන් කරයි). 少し = ටිකක්. සම්මුඛ පරීක්ෂණයේදී はい හෝ いいえ කියා පැහැදිලිව පිළිතුරු දී එක් විස්තරයක් එකතු කරන්න. 経験 = අත්දැකීම.
+A|mcq|What does 履歴書 mean?|CV (resume)|contract|visa|insurance|履歴書 is a CV.
+A|mcq|What does 〜たことがあります express?|Past experience|A future plan|A wish|A rule|た-form + ことがあります means have done before.
+A|fill|日本で働い___ことがありますか。(Have you ever worked in Japan?)|た|て|ない|ます|た-form + ことがあります.
+A|fill|日本語で話す___ができますか。(Can you speak in Japanese?)|こと|もの|ため|ところ|Dictionary form + ことができます.
+A|order|Please show me your CV.|履歴書を/見せてください|Order: 履歴書を + 見せてください.
+A|order|I worked for two years.|二年/働きました|Order: 二年 + 働きました.
+A|match|面接=interview;経験=experience;時給=hourly wage;少し=a little|Interview words.
+A|listen|工場で二年働きました。|How long did the speaker work at the factory?|Two years|Two months|Twelve years|Two weeks|二年 is two years.
+A|speak|毎日勉強しています。
+L|c25|Lesson 25: At the ward office|පාඩම 25: ප්‍රාදේශීය කාර්යාලයේදී|Complete simple procedures at a ward office.|ප්‍රාදේශීය කාර්යාලයේ සරල ක්‍රමවිධි සම්පූර්ණ කරන්න.
+V|区役所|くやくしょ|kuyakusho|ward office|ප්‍රාදේශීය කාර්යාලය
+V|書類|しょるい|shorui|documents / form|ලේඛන
+V|住所|じゅうしょ|jūsho|address|ලිපිනය
+V|生年月日|せいねんがっぴ|seinengappi|date of birth|උපන් දිනය
+V|署名|しょめい|shomei|signature|අත්සන
+V|番号札|ばんごうふだ|bangōfuda|number ticket|අංක කාඩ්පත
+V|書きます|かきます|kakimasu|write|ලියනවා
+V|出します|だします|dashimasu|submit / hand in|ඉදිරිපත් කරනවා
+V|変えます|かえます|kaemasu|change|වෙනස් කරනවා
+V|お待ちください|おまちください|omachi kudasai|please wait (polite)|කරුණාකර රැඳී සිටින්න (ආචාරශීලී)
+D|Nimal|すみません、住所を変えたいです。|Sumimasen, jūsho o kaetai desu.|Excuse me, I want to change my address.|සමාවෙන්න, මට ලිපිනය වෙනස් කරන්න ඕනේ.
+D|Staff|はい。この書類に書いてください。|Hai. Kono shorui ni kaite kudasai.|Yes. Please write on this form.|ඔව්. මේ ලේඛනයේ ලියන්න.
+D|Nimal|名前と住所と生年月日ですか。|Namae to jūsho to seinengappi desu ka.|Name, address and date of birth?|නම, ලිපිනය සහ උපන් දිනයද?
+D|Staff|はい。それから、ここに署名をお願いします。|Hai. Sorekara, koko ni shomei o onegaishimasu.|Yes. Also, please sign here.|ඔව්. ඒ වගේම මෙහි අත්සන් කරන්න.
+D|Nimal|在留カードも出しますか。|Zairyū kādo mo dashimasu ka.|Do I hand in my residence card as well?|පදිංචි කාඩ්පතත් ඉදිරිපත් කරන්න ඕනෙද?
+D|Staff|はい、お願いします。番号札を取ってお待ちください。|Hai, onegaishimasu. Bangōfuda o totte omachi kudasai.|Yes, please. Take a number ticket and wait.|ඔව්, කරුණාකර. අංක කාඩ්පතක් ගෙන රැඳී සිටින්න.
+N|住所を変えたいです uses 〜たい. 書類に書きます = write on a form. 署名 = signature. も = also (在留カードも). お待ちください is a polite way to say please wait.|住所を変えたいです හි 〜たい භාවිතා වේ. 書類に書きます = ලේඛනයේ ලියනවා. 署名 = අත්සන. も = ද (在留カードも). お待ちください යනු රැඳී සිටින්න යන්නට ආචාරශීලී ආකාරයයි.
+A|mcq|What does 署名 mean?|signature|address|date of birth|insurance|署名 means signature.
+A|mcq|What does お待ちください mean?|Please wait (polite)|Please come in|Please sit down|Please write|お待ちください is a polite request to wait.
+A|fill|住所を変え___です。(I want to change my address.)|たい|ます|ました|ません|ます-stem + たい.
+A|fill|この書類___書いてください。(Please write on this form.)|に|で|が|と|に marks where you write.
+A|order|I want to change my address.|住所を/変えたいです|Order: 住所を + 変えたいです.
+A|order|Please sign here.|ここに/署名を/お願いします|Order: ここに + 署名を + お願いします.
+A|match|書類=documents;住所=address;生年月日=date of birth;番号札=number ticket|Ward office words.
+A|listen|番号札を取ってお待ちください。|What should you do?|Take a number ticket and wait|Fill in a form|Show your passport|Pay the fee|The staff says 番号札を取ってお待ちください.
+A|speak|住所を変えたいです。
+L|c26|Lesson 26: Registering at a hospital|පාඩම 26: රෝහලේ ලියාපදිංචි වීම|Register at a hospital and explain your symptoms.|රෝහලක ලියාපදිංචි වී රෝග ලක්ෂණ පැහැදිලි කරන්න.
+V|受付|うけつけ|uketsuke|reception|පිළිගැනීම් කවුන්ටරය
+V|保険証|ほけんしょう|hokenshō|health insurance card|සෞඛ්‍ය රක්ෂණ කාඩ්පත
+V|予約|よやく|yoyaku|appointment / reservation|වේලාවක් වෙන් කිරීම
+V|風邪|かぜ|kaze|a cold|සෙම්ප්‍රතිශ්‍යාව
+V|ひきます|ひきます|hikimasu|catch (a cold)|ගන්නවා (සෙම්ප්‍රතිශ්‍යාව)
+V|咳|せき|seki|cough|කැස්ස
+V|熱|ねつ|netsu|fever|උණ
+V|内科|ないか|naika|internal medicine|අභ්‍යන්තර වෛද්‍ය අංශය
+V|診察|しんさつ|shinsatsu|medical examination|වෛද්‍ය පරීක්ෂාව
+V|薬|くすり|kusuri|medicine|බෙහෙත්
+V|あちら|あちら|achira|over there (polite)|අතන (ආචාරශීලී)
+D|Nimal|すみません、診察をお願いします。|Sumimasen, shinsatsu o onegaishimasu.|Excuse me, I would like to see a doctor.|සමාවෙන්න, මට වෛද්‍යවරයා හමුවීමට අවශ්‍යයි.
+D|Reception|予約がありますか。|Yoyaku ga arimasu ka.|Do you have an appointment?|ඔබට වේලාවක් වෙන් කර තිබෙනවාද?
+D|Nimal|いいえ、ありません。|Iie, arimasen.|No, I do not.|නැහැ, නැහැ.
+D|Reception|保険証を見せてください。内科はあちらです。|Hokenshō o misete kudasai. Naika wa achira desu.|Please show your insurance card. Internal medicine is over there.|සෞඛ්‍ය රක්ෂණ කාඩ්පත පෙන්වන්න. අභ්‍යන්තර වෛද්‍ය අංශය අතන.
+D|Nimal|風邪をひきました。咳が出ます。熱もあります。|Kaze o hikimashita. Seki ga demasu. Netsu mo arimasu.|I caught a cold. I have a cough. I also have a fever.|මට සෙම්ප්‍රතිශ්‍යාවක්. කැස්සක් තියෙනවා. උණත් තියෙනවා.
+D|Doctor|薬を出しますから、飲んでください。|Kusuri o dashimasu kara, nonde kudasai.|I will give you medicine, so please take it.|බෙහෙත් දෙන නිසා, ඒවා බොන්න.
+N|At reception: 予約がありますか (Do you have an appointment?), 保険証を見せてください. Symptoms: 咳が出ます (I have a cough), 熱があります (I have a fever), 風邪をひきました (I caught a cold). あちら = over there (polite). A から、B = because A, B.|පිළිගැනීමේදී: 予約がありますか (වේලාවක් වෙන් කර තිබෙනවාද?), 保険証を見せてください. රෝග ලක්ෂණ: 咳が出ます (කැස්සක් තියෙනවා), 熱があります (උණක් තියෙනවා), 風邪をひきました (සෙම්ප්‍රතිශ්‍යාවක් හැදුණා). あちら = අතන (ආචාරශීලී). A から、B = A නිසා B.
+A|mcq|What does 保険証 mean?|health insurance card|prescription|receipt|passport|保険証 is the insurance card.
+A|mcq|How do you say "I caught a cold"?|風邪をひきました|風邪をきました|風邪をしました|風邪をとりました|風邪をひく is the set phrase.
+A|fill|咳___出ます。(I have a cough.)|が|を|に|で|が marks what comes out.
+A|fill|薬を出します___、飲んでください。(I will give you medicine, so please take it.)|から|まで|でも|が|から gives the reason.
+A|order|Do you have an appointment?|予約が/ありますか|Order: 予約が + ありますか.
+A|order|Please show your insurance card.|保険証を/見せてください|Order: 保険証を + 見せてください.
+A|match|受付=reception;咳=cough;内科=internal medicine;診察=medical examination|Hospital words.
+A|listen|保険証を見せてください。|What does the receptionist ask for?|The insurance card|The passport|The appointment|The prescription|保険証 is the insurance card.
+A|speak|風邪をひきました。
+L|c27|Lesson 27: Paying at the store|පාඩම 27: සාප්පුවේදී ගෙවීම|Pay at the register and ask for a receipt.|රෙජිස්ටරයේ ගෙවා රිසිට්පතක් ඉල්ලන්න.
+V|全部で|ぜんぶで|zenbu de|in total|සම්පූර්ණයෙන්
+V|レジ|レジ|reji|cash register|මුදල් රෙජිස්ටරය
+V|現金|げんきん|genkin|cash|මුදල් (නගදව)
+V|クレジットカード|クレジットカード|kurejitto kādo|credit card|ක්‍රෙඩිට් කාඩ්පත
+V|領収書|りょうしゅうしょ|ryōshūsho|receipt (official)|රිසිට්පත (නිල)
+V|払います|はらいます|haraimasu|pay|ගෙවනවා
+V|使えます|つかえます|tsukaemasu|can use|භාවිතා කළ හැකියි
+V|お釣り|おつり|otsuri|change (money)|ඉතිරි මුදල
+V|割引|わりびき|waribiki|discount|වට්ටම
+V|ポイントカード|ポイントカード|pointo kādo|point card|ලකුණු කාඩ්පත
+D|Clerk|全部で千二百円です。|Zenbu de sen nihyaku en desu.|It is 1,200 yen in total.|සම්පූර්ණයෙන් යෙන් 1,200යි.
+D|Nimal|カードは使えますか。|Kādo wa tsukaemasu ka.|Can I use a card?|කාඩ්පත භාවිතා කළ හැකිද?
+D|Clerk|はい、クレジットカードも使えます。|Hai, kurejitto kādo mo tsukaemasu.|Yes, you can use credit cards too.|ඔව්, ක්‍රෙඩිට් කාඩ්පතුත් භාවිතා කළ හැකියි.
+D|Nimal|現金で払います。|Genkin de haraimasu.|I will pay in cash.|මම මුදල් වලින් ගෙවනවා.
+D|Clerk|二千円お預かりします。お釣りは八百円です。|Nisen en oazukari shimasu. Otsuri wa happyaku en desu.|I have received 2,000 yen. Your change is 800 yen.|යෙන් 2,000ක් ලැබුණා. ඉතිරි මුදල යෙන් 800යි.
+D|Nimal|領収書をお願いします。|Ryōshūsho o onegaishimasu.|A receipt, please.|රිසිට්පතක් දෙන්න.
+N|全部で = in total. 〜で払います = pay by ...: 現金で (in cash), カードで (by card). 使えますか = can I use ...? お釣り = change. 領収書をお願いします = a receipt, please. 800 = 八百 happyaku and 1,200 = 千二百 sen nihyaku.|全部で = සම්පූර්ණයෙන්. 〜で払います = ... වලින් ගෙවනවා: 現金で (මුදල්වලින්), カードで (කාඩ්පතෙන්). 使えますか = ... භාවිතා කළ හැකිද? お釣り = ඉතිරි මුදල. 領収書をお願いします = රිසිට්පතක් දෙන්න. 800 = 八百 happyaku සහ 1,200 = 千二百 sen nihyaku.
+A|mcq|What does 全部で mean?|in total|per person|every day|from here|全部で means in total.
+A|mcq|How do you say "I will pay in cash"?|現金で払います|現金に払います|現金が払います|現金と払います|で marks the means of payment.
+A|fill|カード___使えますか。(Can I use a card?)|は|を|に|で|は marks the topic.
+A|fill|領収書___お願いします。(A receipt, please.)|を|が|に|で|を marks the object.
+A|order|Can I use a card?|カードは/使えますか|Order: カードは + 使えますか.
+A|order|A receipt, please.|領収書を/お願いします|Order: 領収書を + お願いします.
+A|match|現金=cash;お釣り=change;領収書=receipt;割引=discount|Payment words.
+A|listen|全部で千二百円です。|How much is it in total?|1,200 yen|120 yen|12,000 yen|2,100 yen|千二百円 is 1,200 yen.
+A|speak|カードは使えますか。
+L|c28|Lesson 28: Train trouble|පාඩම 28: දුම්රිය ගැටලු|Handle a wrong train, platforms and delays.|වැරදි දුම්රිය, වේදිකා සහ ප්‍රමාද වීම් සමඟ කටයුතු කරන්න.
+V|行き|ゆき|yuki|bound for|... බලා යන
+V|何番線|なんばんせん|nanbansen|which platform|කීවෙනි වේදිකාවද
+V|三番線|さんばんせん|sanbansen|platform 3|තුන්වෙනි වේදිකාව
+V|次|つぎ|tsugi|next|ඊළඟ
+V|間違えました|まちがえました|machigaemashita|made a mistake / took the wrong one|වැරදියට ගත්තා
+V|違います|ちがいます|chigaimasu|it is different / no, it is not|වෙනස්, නැහැ
+V|遅れています|おくれています|okurete imasu|is delayed|ප්‍රමාද වී තිබේ
+V|乗り換え|のりかえ|norikae|transfer|මාරු වීම
+V|改札|かいさつ|kaisatsu|ticket gate|ටිකට් ද්වාරය
+V|切符|きっぷ|kippu|ticket|ටිකට් පත
+V|ホーム|ホーム|hōmu|platform|වේදිකාව
+V|十分後|じゅっぷんご|juppun go|ten minutes later|විනාඩි 10කට පසු
+D|Nimal|すみません、この電車は新宿行きですか。|Sumimasen, kono densha wa Shinjuku yuki desu ka.|Excuse me, is this train bound for Shinjuku?|සමාවෙන්න, මේ දුම්රිය ෂින්ජුකු බලා යනවාද?
+D|Staff|いいえ、違います。東京行きです。|Iie, chigaimasu. Tōkyō yuki desu.|No, it is not. It is bound for Tokyo.|නැහැ, නැහැ. ඒක ටෝකියෝ බලා යනවා.
+D|Nimal|電車を間違えました。新宿行きは何番線ですか。|Densha o machigaemashita. Shinjuku yuki wa nanbansen desu ka.|I took the wrong train. Which platform is the Shinjuku train?|මම වැරදි දුම්රියට නැග්ගා. ෂින්ජුකු යන දුම්රිය කීවෙනි වේදිකාවද?
+D|Staff|三番線です。次の電車は十分後に来ます。|Sanbansen desu. Tsugi no densha wa juppun go ni kimasu.|Platform 3. The next train comes in ten minutes.|තුන්වෙනි වේදිකාව. ඊළඟ දුම්රිය විනාඩි 10කින් එනවා.
+D|Nimal|電車が遅れていますか。|Densha ga okurete imasu ka.|Is the train delayed?|දුම්රිය ප්‍රමාද වී තිබෙනවාද?
+D|Staff|いいえ、遅れていません。|Iie, okurete imasen.|No, it is not delayed.|නැහැ, ප්‍රමාද වී නැහැ.
+N|〜行き = bound for: 新宿行き. 何番線 = which platform; 三番線 = platform 3. 間違えました = I made a mistake (took the wrong one). 遅れています = is delayed (て-form + います shows a state). 十分後 = ten minutes later.|〜行き = ... බලා යන: 新宿行き. 何番線 = කීවෙනි වේදිකාවද; 三番線 = තුන්වෙනි වේදිකාව. 間違えました = මම වැරදියට ගත්තා. 遅れています = ප්‍රමාද වී තිබේ (て-form + います තත්ත්වයක් දක්වයි). 十分後 = විනාඩි 10කට පසු.
+A|mcq|What does 新宿行き mean?|bound for Shinjuku|from Shinjuku|near Shinjuku|inside Shinjuku|行き means bound for.
+A|mcq|What does 電車を間違えました mean?|I took the wrong train|I missed the train|I lost my ticket|The train is late|間違える means to make a mistake.
+A|fill|次の電車は十分___に来ます。(The next train comes in ten minutes.)|後|前|中|上|後 means after or later.
+A|fill|電車が遅れて___。(The train is delayed.)|います|あります|です|いません|て-form + います shows a state.
+A|order|Which platform?|何番線/ですか|Order: 何番線 + ですか.
+A|order|I took the wrong train.|電車を/間違えました|Order: 電車を + 間違えました.
+A|match|切符=ticket;改札=ticket gate;ホーム=platform;乗り換え=transfer|Station words.
+A|listen|次の電車は十分後に来ます。|When does the next train come?|In ten minutes|In one minute|In two hours|It does not come|十分後 means ten minutes later.
+A|speak|何番線ですか。

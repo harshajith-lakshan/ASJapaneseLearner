@@ -1,0 +1,160 @@
+# section(conv|listen|read)|prompt (\n = new line)|correct|wrong1|wrong2|wrong3|explanation|audio text (listening only)
+conv|朝、会社で先輩に会いました。何と言いますか。|おはようございます。|おやすみなさい。|いただきます。|ごちそうさまでした。|Morning greeting to a senior at work.|
+conv|友だちの家に入るとき、何と言いますか。|おじゃまします。|いってきます。|ただいま。|さようなら。|Said when entering someone else's home.|
+conv|食べる前に何と言いますか。|いただきます。|ごちそうさまでした。|おかえりなさい。|はじめまして。|Said before eating.|
+conv|店で値段を知りたいです。何と言いますか。|これはいくらですか。|これはだれですか。|これはどこですか。|これはいつですか。|いくら means how much.|
+conv|道がわかりません。何と言いますか。|すみません、駅はどこですか。|おだいじに。|いってらっしゃい。|おめでとうございます。|Excuse me, where is the station?|
+conv|会社で、ほかの人より先に帰ります。何と言いますか。|お先に失礼します。|おかえりなさい。|いってきます。|ただいま。|Said when leaving before others at work.|
+conv|かぜをひいた友だちに何と言いますか。|おだいじに。|おめでとうございます。|いってきます。|おじゃまします。|Get well soon.|
+conv|先生の話がわかりませんでした。何と言いますか。|もう一度お願いします。|いただきます。|はじめまして。|ごちそうさまでした。|Asking someone to say it once more.|
+conv|日本の電車の中で、いいことはどれですか。|小さい声で話す。|大きい声で電話する。|ごみを床に捨てる。|大きい荷物で席を使う。|Keep your voice low on trains.|
+conv|家に帰ったとき、何と言いますか。|ただいま。|いってきます。|おじゃまします。|ごめんください。|Said when you arrive back home.|
+listen|明日、何を持って行きますか。|かさ|ぼうし|くつ|かばん|Tomorrow is rain, so take an umbrella.|明日は雨です。かさを持って行ってください。
+listen|このシャツはいくらですか。|3,000円|300円|13,000円|30,000円|三千円 is 3,000 yen.|このシャツは三千円です。
+listen|会議は何時からですか。|午後2時|午前2時|午後12時|午後3時|午後二時 is 2 pm.|会議は午後二時からです。
+listen|毎朝、何時に起きますか。|7時|6時|8時|9時|七時 is 7 o'clock.|毎朝、七時に起きます。
+listen|学校は何曜日ですか。|月曜日と木曜日|月曜日と火曜日|水曜日と金曜日|土曜日と日曜日|Monday and Thursday.|私は月曜日と木曜日に日本語の学校へ行きます。
+listen|この人はこれから何をしますか。|薬を飲んで寝る|病院へ行く|友だちに会う|さんぽする|Headache: take medicine and sleep.|頭が痛いです。薬を飲んで、寝ます。
+listen|この人は何を聞いていますか。|この電車が新宿に行くかどうか|新宿のお店|電車の時間|新宿の天気|Asking whether the train goes to Shinjuku.|すみません、この電車は新宿に行きますか。
+listen|大人は何人ですか。|1人|2人|3人|0人|One adult and one child.|切符を二枚ください。大人が一人と、子どもが一人です。
+read|田中さんは毎日バスで会社へ行きます。会社は駅の近くにあります。\n\n田中さんはどうやって会社へ行きますか。|バス|電車|自転車|車|He goes by bus every day.|
+read|【お知らせ】\nごみは月曜日と木曜日の朝8時までに出してください。\n\nごみはいつ出しますか。|月曜日と木曜日の朝|毎日の夜|日曜日の昼|水曜日の朝|Monday and Thursday morning, by 8.|
+read|このスーパーは午前9時から午後9時までです。日曜日は午後8時までです。\n\n日曜日は何時に閉まりますか。|午後8時|午後9時|午前9時|午後6時|On Sunday it closes at 8 pm.|
+read|きのう、友だちと映画を見ました。映画のあとで、レストランでカレーを食べました。とてもおいしかったです。\n\n映画のあとで何をしましたか。|カレーを食べました。|買い物をしました。|家に帰りました。|勉強しました。|After the movie they ate curry.|
+read|ここでは写真をとらないでください。\n\nここでしてはいけないことは何ですか。|写真をとること|食べること|すわること|話すこと|〜ないでください means please do not.|
+read|私は先月日本に来ました。日本語はまだ上手じゃありませんが、毎日勉強しています。\n\nこの人は日本に来てどのくらいですか。|約1か月|約1年|約1週間|約3年|先月 means last month.|
+conv|レストランで言います。「水___ください。」|を|が|に|で|を marks the object: 水をください.|
+conv|あしたは仕事が___。(I do not have work tomorrow.)|ありません|いません|ません|じゃありません|Things: ありません (not います).|
+conv|写真をとっ___いいですか。(May I take a photo?)|ても|では|ない|たい|て-form + もいいですか asks permission.|
+conv|友だち___日本語を勉強します。(with a friend)|と|を|が|は|と means with.|
+conv|私は毎朝、六時___起きます。|に|で|を|が|に marks a specific time.|
+conv|病院は駅の___にあります。(next to the station)|となり|うえ|した|なか|となり means next to.|
+conv|この電車は新宿___行きますか。|に|を|が|で|に marks the destination.|
+conv|きのうは雨___ありませんでした。(It was not rainy yesterday.)|じゃ|が|を|に|Noun negative past: じゃありませんでした.|
+conv|暑いですね。窓を___ください。(Please open the window.)|開けて|開けます|開けた|開けない|て-form + ください.|
+conv|日本語は難しい___、おもしろいです。(It is difficult but interesting.)|ですが|ですから|ですか|でした|が here means but.|
+vocab|「学校」の読み方はどれですか。|がっこう|がくこう|がっこ|かっこう|学校 is read がっこう.|
+vocab|「電車」の読み方はどれですか。|でんしゃ|でんしゅ|てんしゃ|でんじゃ|電車 (train) is read でんしゃ.|
+vocab|「今日」の読み方はどれですか。|きょう|きんか|いまび|こんじ|今日 (today) is read きょう.|
+vocab|「毎日」の読み方はどれですか。|まいにち|まいひ|ごとにち|めいにち|毎日 (every day) is read まいにち.|
+vocab|「友達」の読み方はどれですか。|ともだち|ゆうたつ|ともたち|ともだし|友達 (friend) is read ともだち.|
+vocab|「病院」の読み方はどれですか。|びょういん|びよういん|びょおいん|ひょういん|病院 (hospital) is read びょういん.|
+vocab|「会社」の読み方はどれですか。|かいしゃ|かいじゃ|あいしゃ|かいしゅ|会社 (company) is read かいしゃ.|
+vocab|「水曜日」の読み方はどれですか。|すいようび|みずようび|すいよび|すいようひ|水曜日 (Wednesday) is read すいようび.|
+vocab|「えき」を漢字で書いてください。|駅|訳|沢|釈|駅 means station.|
+vocab|「くすり」を漢字で書いてください。|薬|楽|染|葉|薬 means medicine.|
+vocab|「やすみ」を漢字で書いてください。|休み|体み|林み|木み|休み means day off.|
+vocab|「かいしゃ」を漢字で書いてください。|会社|合社|令社|今社|会社 means company.|
+vocab|「安い」の意味はどれですか。|cheap|expensive|heavy|far|安い means cheap.|
+vocab|「重い」の意味はどれですか。|heavy|light|new|old|重い means heavy.|
+vocab|「遠い」の意味はどれですか。|far|near|big|small|遠い means far.|
+vocab|朝ごはんに___を飲みます。|コーヒー|ベッド|かばん|ドア|Coffee is something you drink.|
+vocab|___で電車に乗ります。|駅|窓|机|いす|You get on a train at a station.|
+vocab|かぜをひいたので、___へ行きます。|病院|銀行|郵便局|空港|You go to a hospital when you have a cold.|
+vocab|お金を___に入れます。|財布|傘|薬|窓|You put money in a wallet.|
+vocab|「パン」の意味はどれですか。|bread|bag|pen|bus|パン means bread.|
+conv|電車の中で、ほかの人の足をふみました。何と言いますか。|すみません。|おめでとう。|いただきます。|いってきます。|Apologise when you bump into someone.|
+conv|友だちに誕生日のプレゼントをもらいました。何と言いますか。|ありがとう。|ごめんなさい。|いただきます。|おやすみなさい。|Thank someone for a gift.|
+conv|夜、寝る前に家族に何と言いますか。|おやすみなさい。|おはようございます。|こんにちは。|いってきます。|Said before going to bed.|
+conv|朝、家を出るとき、何と言いますか。|いってきます。|ただいま。|おかえりなさい。|おじゃまします。|Said when leaving home.|
+conv|家族が家に帰ってきました。何と言いますか。|おかえりなさい。|いってきます。|いただきます。|はじめまして。|Said to someone who has come home.|
+conv|店に入ったとき、店の人が言うことばはどれですか。|いらっしゃいませ。|いってらっしゃい。|おつかれさまです。|ごちそうさまでした。|Shop staff greet customers with いらっしゃいませ.|
+conv|駅で、切符売り場がわかりません。何と言いますか。|切符売り場はどこですか。|切符売り場はだれですか。|切符売り場はいつですか。|切符売り場は何ですか。|どこ asks about a place.|
+conv|友だちが「週末、いっしょに映画を見ませんか。」と言いました。行きたいです。何と言いますか。|はい、見ましょう。|いいえ、見ました。|はい、見ません。|いいえ、見ましょう。|Accept an invitation with はい、〜ましょう.|
+conv|「ここで写真をとってもいいですか。」と聞きました。だめなとき、どう答えますか。|すみません、ちょっと…。|はい、いいです。|どうぞ。|大丈夫です。|A polite refusal.|
+conv|会社に電話します。田中さんと話したいです。何と言いますか。|田中さんをお願いします。|田中さんをください。|田中さんを食べます。|田中さんはいくらですか。|Ask for someone on the phone with をお願いします.|
+conv|「熱がありますから、きょうは休みます。」の意味はどれですか。|I have a fever, so I will rest today.|I will rest because it is hot.|I have medicine and will rest.|I will go to work with a fever.|熱 means fever and から means because.|
+conv|私は毎日、バス___学校へ行きます。|で|を|が|と|で marks the means of transport.|
+conv|トイレ___行ってもいいですか。|に|で|を|が|に marks the destination.|
+conv|先生、この漢字の読み方___教えてください。|を|が|に|で|を marks the object of 教えて.|
+listen|休みはいつですか。|来週の月曜日|今週の月曜日|来週の日曜日|きのう|来週の月曜日は休みです means next Monday.|来週の月曜日は休みです。
+listen|銀行はどこにありますか。|駅の前|駅の中|駅のうしろ|駅の上|The speaker says 駅の前.|駅の前に銀行があります。
+listen|このかばんはいくらですか。|5,000円|500円|50,000円|15,000円|五千円 is 5,000 yen.|このかばんは五千円です。
+listen|何時に寝ますか。|11時|10時|1時|12時|十一時 is 11 o'clock.|私は毎晩、十一時に寝ます。
+listen|きのうはどうでしたか。|雨で、家にいた|晴れで、出かけた|雪で、家にいた|雨で、買い物に行った|Rain, and the speaker did not go anywhere.|きのうは雨でしたから、どこへも行きませんでした。
+listen|田中さんはどうやって会社へ行きますか。|電車|バス|歩いて|車|電車で means by train.|田中さんは電車で会社へ行きます。
+listen|この人は何を知りたいですか。|トイレの場所|トイレの値段|トイレの時間|トイレの名前|どこ asks for a place.|すみません、トイレはどこですか。
+listen|この人はきょう何をしますか。|会社を休む|会社へ行く|友だちに会う|買い物に行く|休みます means will rest or be absent.|熱があります。きょうは会社を休みます。
+listen|パンはいくつですか。|1つ|2つ|3つ|4つ|パンを一つ means one bread.|コーヒーを二つと、パンを一つお願いします。
+listen|会議はいつですか。|水曜日の午前10時|水曜日の午後10時|木曜日の午前10時|水曜日の午前1時|The speaker says 水曜日の午前十時.|会議は水曜日の午前十時からです。
+listen|家族は何人ですか。|4人|3人|5人|2人|Father, mother, younger sister and the speaker: four people.|私の家族は四人です。父と母と妹とわたしです。
+listen|日曜日に何をしますか。|友だちと映画を見る|一人で買い物をする|会社で働く|家で寝る|友だちと映画を見ます.|日曜日は友だちと映画を見ます。
+listen|ラーメンはどうですか。|おいしいが、高い|おいしくて、安い|おいしくない|安いが、おいしくない|おいしい but 高い.|このラーメンはとてもおいしいですが、ちょっと高いです。
+listen|この人は何と言っていますか。|写真をとってはいけない|写真をとってください|ここで待ってください|ここに座ってください|〜ないでください means please do not.|ここで写真をとらないでください。
+listen|次の電車は何時に来ますか。|5時10分|5時50分|10時5分|4時10分|五時十分 is 5:10.|次の電車は五時十分に来ます。
+listen|きょうの天気はどうですか。|午後から雨|一日中晴れ|午前から雪|午後から暑い|午後から雨 means rain from the afternoon.|かさを持っていますか。きょうは午後から雨ですよ。
+listen|朝ごはんは何を食べますか。|パン|ごはん|ラーメン|魚|The speaker eats パン.|毎朝、六時に起きて、パンを食べて、会社へ行きます。
+listen|この人は何をしていますか。|駅への道を聞いている|電車に乗っている|切符を買っている|食事をしている|The speaker is lost and asks about the station.|道に迷いました。駅はどこですか。
+listen|水曜日に何をしますか。|買い物に行く|会議がある|工場で働く|学校へ行く|水曜日は休みで、買い物に行きます.|水曜日は休みですから、友だちと買い物に行きます。
+listen|薬をいくつ飲みましたか。|2つ|1つ|3つ|飲まなかった|二つ is two.|頭が痛いです。薬を二つ飲みました。
+read|【お知らせ】\nあしたは会社が休みです。\n\nあしたの会社について、正しいのはどれですか。|休みです|午後から休みです|会議があります|いつもと同じです|The notice says the company is closed tomorrow.|
+read|【営業時間】午前10時から午後6時\n【定休日】水曜日\n\nこの店は水曜日にどうしますか。|休みです|午前だけ開きます|午後6時まで開きます|夜も開きます|定休日 means regular day off.|
+read|ニマルさん\n来週の月曜日、会議があります。午前十時に会議室に来てください。\n田中\n\nニマルさんは月曜日の何時に会議室へ行きますか。|午前10時|午後10時|午前1時|午後1時|The e-mail says 午前十時.|
+read|私の趣味は料理です。きのうはカレーを作りました。友だちが三人来て、いっしょに食べました。\n\nきのう、だれが来ましたか。|友だち三人|家族五人|先生|会社の人|The text says 友だちが三人来て.|
+read|【電車のアナウンス】\nこの電車は新宿行きです。次は渋谷に止まります。\n\n次の駅はどこですか。|渋谷|新宿|東京|空港|次は渋谷に止まります means the next stop is Shibuya.|
+read|【ごみの日】\n燃えるごみ：月曜日・木曜日\nびん・かん：金曜日\n\n金曜日に出すものはどれですか。|びんとかん|燃えるごみ|紙|プラスチック|Friday is びん・かん (bottles and cans).|
+read|薬の説明：この薬は一日に三回、食事のあとで飲んでください。\n\nこの薬をいつ飲みますか。|食事のあとで|食事の前に|寝る前だけ|朝だけ|食事のあとで means after meals.|
+read|私は先週、日本に来ました。日本語の学校は月曜日から金曜日までです。\n\n学校は何曜日までですか。|金曜日|土曜日|日曜日|木曜日|月曜日から金曜日まで means Monday to Friday.|
+read|このスーパーでは、水曜日に野菜が安くなります。\n\n野菜が安いのはいつですか。|水曜日|月曜日|金曜日|毎日|The text says 水曜日.|
+read|部屋を借りたいです。家賃は一か月六万円です。\n\n家賃は一か月いくらですか。|6万円|60万円|6千円|16万円|六万円 is 60,000 yen (6万円).|
+read|昨日は朝から雨でした。でも、午後は晴れました。\n\n午後の天気はどうでしたか。|晴れ|雨|雪|曇り|午後は晴れました means it was sunny in the afternoon.|
+read|【立ち入り禁止】\nこの中に入らないでください。\n\nこの看板はどういう意味ですか。|入ってはいけない|入ってもいい|ここで待つ|ここで食べる|立ち入り禁止 means no entry.|
+read|田中さんからのメッセージ：\n「すみません、電車が遅れています。十分ぐらいおくれます。」\n\n田中さんはどうして遅れますか。|電車が遅れているから|病気だから|道に迷ったから|寝たから|The message says the train is delayed.|
+read|私は毎日、バスで会社へ行きます。バスは駅の前から出ます。会社までは三十分です。\n\n会社までどのぐらいかかりますか。|30分|3分|3時間|13分|三十分 is 30 minutes.|
+vocab|「家賃」の意味はどれですか。|rent|deposit|contract|landlord|家賃 means monthly rent.|
+vocab|「履歴書」の意味はどれですか。|CV (resume)|contract|visa|insurance|履歴書 is a CV.|
+vocab|「契約」の意味はどれですか。|contract|rent|key|floor|契約 means contract.|
+vocab|「領収書」の意味はどれですか。|receipt|ticket|discount|cash|領収書 is an official receipt.|
+vocab|「避難」の意味はどれですか。|evacuation|accident|thief|danger|避難 means evacuating to safety.|
+vocab|「遅刻」の意味はどれですか。|being late|absence|training|uniform|遅刻 means being late.|
+vocab|「割引」の意味はどれですか。|discount|return of goods|receipt|cash|割引 means discount.|
+vocab|「時刻表」の意味はどれですか。|timetable|fare|platform|exit|時刻表 is a timetable.|
+vocab|「捨てる」の意味はどれですか。|to throw away|to pick up|to keep|to buy|捨てる means to throw away.|
+vocab|「困る」の意味はどれですか。|to be in trouble|to be happy|to be late|to be tired|困る means to be in trouble.|
+vocab|「頑張る」の意味はどれですか。|to do one's best|to give up|to rest|to sleep|頑張る means to do one's best.|
+vocab|「調べる」の意味はどれですか。|to look up|to forget|to teach|to decide|調べる means to look up or investigate.|
+vocab|バスが駅に___。(The bus arrives at the station.)|着きます|閉まります|落ちます|曲がります|着く means to arrive.|
+vocab|ドアが___。(The door opens by itself.)|開きます|開けます|閉めます|止めます|開く is intransitive (opens by itself); 開ける needs someone to open it.|
+vocab|部屋が暗いですから、電気を___。(It is dark, so turn on the light.)|つけます|消します|開けます|着ます|つける means to turn on.|
+vocab|約束の時間に___。(I will be in time for the appointment.)|間に合います|困ります|変わります|減ります|間に合う means to be in time.|
+vform|ちょっと___ください。(待つ)|待って|待ちて|待いて|待んで|つ becomes って.|
+vform|ここに名前を___ください。(書く)|書いて|書って|書んで|書きて|く becomes いて.|
+vform|ゆっくり___ください。(話す)|話して|話いて|話って|話んで|す becomes して.|
+vform|水を___ください。(飲む)|飲んで|飲って|飲いて|飲みて|む becomes んで.|
+vform|窓を___ください。(開ける)|開けて|開けいて|開けんで|開けりて|An ichidan verb drops る and adds て.|
+vform|本を___ください。(読む)|読んで|読って|読いて|読して|む becomes んで.|
+vform|ここに___ください。(座る)|座って|座いて|座んで|座して|る becomes って.|
+vform|切符を___ください。(買う)|買って|買いて|買んで|買して|う becomes って.|
+vform|電車に___ください。(乗る)|乗って|乗いて|乗んで|乗して|る becomes って.|
+vform|早く___ください。(急ぐ)|急いで|急ぎて|急って|急んで|ぐ becomes いで.|
+vform|毎日、日本語を___います。(勉強する)|勉強して|勉強する|勉強した|勉強し|て-form + います shows a habit or ongoing action.|
+vform|今、ごはんを___います。(食べる)|食べて|食べ|食べる|食べた|て-form + います shows an action in progress.|
+vform|東京に___います。(住む)|住んで|住って|住いて|住して|む becomes んで.|
+vform|会社で___います。(働く)|働いて|働って|働んで|働きて|く becomes いて.|
+vform|昨日、映画を___。(見る・watched)|見ました|見ます|見ません|見たいです|ました is the polite past.|
+vform|昨日は学校へ___。(行く・did not go)|行きませんでした|行きません|行きました|行きましたません|ませんでした is the polite past negative.|
+vform|日本へ___ことがあります。(行く)|行った|行って|行き|行こう|た-form + ことがあります.|
+vform|寿司を___ことがありません。(食べる)|食べた|食べて|食べ|食べよう|た-form + ことがありません.|
+vform|水が___たいです。(飲む)|飲み|飲む|飲んで|飲ま|ます-stem + たいです.|
+vform|日本語を___たいです。(勉強する)|勉強し|勉強する|勉強して|勉強さ|The ます-stem of する is し.|
+vform|ここで写真を___ないでください。(とる)|とら|とり|とって|とる|ない-form stem + ないでください.|
+vform|ここで___ないでください。(走る)|走ら|走り|走って|走る|ない-form stem + ないでください.|
+vform|明日は仕事に___ません。(行く)|行き|行か|行って|行く|ます-stem + ません.|
+vform|いっしょに___ましょう。(食べる)|食べ|食べる|食べて|食べた|ます-stem + ましょう.|
+vform|いっしょに映画を___ませんか。(見る)|見|見る|見て|見た|ます-stem + ませんか.|
+vform|ここで写真を___いいですか。(とる)|とっても|とって|とっては|とるも|て-form + もいいですか.|
+vform|ここでたばこを___はいけません。(吸う)|吸っては|吸いては|吸んでは|吸うでは|て-form + はいけません.|
+vform|昨日、薬を___。(飲む・took)|飲みました|飲みます|飲みません|飲みたいです|ました is the polite past.|
+vform|昨日、友だちに___。(会う・met)|会いました|会います|会いません|会いたいです|ました is the polite past.|
+vform|駅で電車を___。(降りる・got off)|降りました|降ります|降りません|降りたいです|ました is the polite past.|
+vform|ちょっと___ください。(見る)|見て|見で|見って|見いて|An ichidan verb drops る and adds て.|
+vform|名前を___ください。(教える)|教えて|教えで|教えって|教えいて|An ichidan verb drops る and adds て.|
+vform|手を___ください。(洗う)|洗って|洗いて|洗んで|洗して|う becomes って.|
+vform|薬を___ください。(出す)|出して|出って|出いて|出んで|す becomes して.|
+vform|ドアを___ください。(閉める)|閉めて|閉めで|閉めって|閉めんで|An ichidan verb drops る and adds て.|
+vform|先週、友だちと___。(遊ぶ・played)|遊びました|遊びます|遊びません|遊びたいです|ました is the polite past.|
+vform|今、友だちを___います。(待つ)|待って|待ちて|待んで|待いて|つ becomes って.|
+vform|先生に___ください。(聞く)|聞いて|聞って|聞んで|聞きて|く becomes いて.|
+vform|昨日は仕事を___。(休む・took the day off)|休みました|休みます|休みません|休みたいです|ました is the polite past.|
+vform|ここに___ください。(来る)|来て|来りて|来んで|来いて|来る is irregular: 来て (きて).|
+vform|荷物を___ください。(持つ)|持って|持いて|持んで|持して|つ becomes って.|

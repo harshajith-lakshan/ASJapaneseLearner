@@ -1,0 +1,103 @@
+# G|id|title|rule (english)|rule (sinhala)   E|japanese|romaji|english|sinhala   Q|prompt|correct|wrong1|wrong2|wrong3|why
+G|1|X は Y です (A is B)|A is B (polite). Pattern: X は Y です. Negative: X は Y じゃありません.|X යනු Y වේ (ආචාරශීලී). සැකිල්ල: X は Y です. නිෂේධය: X は Y じゃありません.
+E|わたしはスリランカ人です。|Watashi wa Suriranka-jin desu.|I am Sri Lankan.|මම ශ්‍රී ලාංකිකයෙක්.
+E|田中さんは先生です。|Tanaka-san wa sensei desu.|Mr. Tanaka is a teacher.|ටනාකා මහතා ගුරුවරයෙක්.
+E|わたしは学生じゃありません。|Watashi wa gakusei ja arimasen.|I am not a student.|මම ශිෂ්‍යයෙක් නොවෙයි.
+Q|わたしは学生___。(I am a student.)|です|ありません|ました|ですか|Noun + です states that A is B.
+Q|これは本___。(This is not a book.)|じゃありません|です|ですか|ません|Negative of a noun sentence: じゃありません.
+G|2|Questions with か|Add か at the end to make a question. Question words: 何 (what), だれ (who), どこ (where), いつ (when), いくら (how much).|ප්‍රශ්නයක් කිරීමට වාක්‍යය අගට か එක් කරන්න. ප්‍රශ්නාර්ථ වචන: 何 (මොකක්), だれ (කවුද), どこ (කොහෙද), いつ (කවදාද), いくら (කීයද).
+E|あなたは学生ですか。|Anata wa gakusei desu ka.|Are you a student?|ඔබ ශිෂ්‍යයෙක්ද?
+E|トイレはどこですか。|Toire wa doko desu ka.|Where is the toilet?|වැසිකිළිය කොහෙද?
+E|これはいくらですか。|Kore wa ikura desu ka.|How much is this?|මෙය කීයද?
+Q|駅は___ですか。(Where is the station?)|どこ|いつ|だれ|いくら|どこ means where.
+Q|これは___ですか。(How much is this?)|いくら|どこ|だれ|いつ|いくら means how much.
+G|3|これ・それ・あれ (this / that)|これ = this (near me), それ = that (near you), あれ = that over there (far from both). Before a noun use この / その / あの. どれ = which one.|これ = මේක (මා ළඟ), それ = ඒක (ඔබ ළඟ), あれ = අර (දෙදෙනාගෙන්ම ඈත). නාමයක් ඉදිරියෙන් この / その / あの භාවිතා කරන්න. どれ = කුමක්ද.
+E|これは私のかばんです。|Kore wa watashi no kaban desu.|This is my bag.|මේක මගේ බෑගය.
+E|あの人は先生です。|Ano hito wa sensei desu.|That person over there is a teacher.|අර පුද්ගලයා ගුරුවරයෙක්.
+E|その本はいくらですか。|Sono hon wa ikura desu ka.|How much is that book (near you)?|ඒ පොත කීයද?
+Q|___人は先生です。(That person over there)|あの|あれ|あそこ|どれ|Before a noun use あの, not あれ.
+Q|(Holding a pen) ___は私のペンです。(This)|これ|それ|あれ|どれ|Near me is これ.
+G|4|ここ・そこ・あそこ (places)|ここ = here, そこ = there (near you), あそこ = over there, どこ = where.|ここ = මෙතන, そこ = එතන (ඔබ ළඟ), あそこ = අරතන (ඈත), どこ = කොහෙද.
+E|トイレはあそこです。|Toire wa asoko desu.|The toilet is over there.|වැසිකිළිය අරතන තියෙනවා.
+E|ここは駅です。|Koko wa eki desu.|This is a station.|මේක දුම්රිය ස්ථානයයි.
+E|銀行はどこですか。|Ginkō wa doko desu ka.|Where is the bank?|බැංකුව කොහෙද?
+Q|(far from both of us) 駅は___です。|あそこ|ここ|そこ|どこ|あそこ is far from both.
+Q|病院は___ですか。(Where is the hospital?)|どこ|あそこ|いつ|だれ|どこ asks for a place.
+G|5|ます-form (polite verbs)|ます = polite present or future. ません = negative. ました = past. ませんでした = past negative. Example: 食べます / 食べません / 食べました / 食べませんでした.|ます = ආචාරශීලී වර්තමාන හෝ අනාගත. ません = නිෂේධ. ました = අතීත. ませんでした = අතීත නිෂේධ. උදා: 食べます / 食べません / 食べました / 食べませんでした.
+E|毎日、ごはんを食べます。|Mainichi, gohan o tabemasu.|I eat rice every day.|මම සෑම දිනකම බත් කනවා.
+E|きのうは学校へ行きませんでした。|Kinō wa gakkō e ikimasen deshita.|I did not go to school yesterday.|ඊයේ මම පාසලට ගියේ නැහැ.
+E|今、水を飲みます。|Ima, mizu o nomimasu.|I will drink water now.|මම දැන් වතුර බොනවා.
+Q|きのう、映画を___。(I watched a movie yesterday.)|見ました|見ます|見ません|見ませんでした|Yesterday needs the past: ました.
+Q|あした、仕事に___。(I will not go to work tomorrow.)|行きません|行きました|行きます|行きませんでした|Future negative: ません.
+G|6|Particles を に へ で|を marks the object. に marks a point in time and a destination. へ marks direction. で marks the place of an action or the means (bus, pen).|を = කර්මය. に = නිශ්චිත වේලාව සහ ගමනාන්තය. へ = දිශාව. で = ක්‍රියාව සිදුවන ස්ථානය හෝ මාධ්‍යය (බස් රථයෙන්, පෑනෙන්).
+E|七時に起きます。|Shichiji ni okimasu.|I get up at 7 o'clock.|මම 7ට නැඟිටිනවා.
+E|レストランでごはんを食べます。|Resutoran de gohan o tabemasu.|I eat at a restaurant.|මම ආපනශාලාවේදී බත් කනවා.
+E|バスで会社へ行きます。|Basu de kaisha e ikimasu.|I go to the company by bus.|මම බස් රථයෙන් සමාගමට යනවා.
+Q|七時___起きます。(at seven)|に|で|を|へ|に marks a specific time.
+Q|電車___行きます。(by train)|で|に|を|が|で marks the means of transport.
+G|7|あります・います (to exist)|あります = things exist. います = people and animals exist. Place に + thing が あります. Question: どこにありますか。|あります = අජීවී දේ තිබේ. います = මිනිසුන් සහ සතුන් සිටී. ස්ථානය に + දේ が あります.
+E|机の上に本があります。|Tsukue no ue ni hon ga arimasu.|There is a book on the desk.|මේසය උඩ පොතක් තියෙනවා.
+E|部屋に猫がいます。|Heya ni neko ga imasu.|There is a cat in the room.|කාමරයේ බළලෙක් සිටිනවා.
+E|銀行はどこにありますか。|Ginkō wa doko ni arimasu ka.|Where is the bank?|බැංකුව කොහෙද තියෙන්නේ?
+Q|公園に子どもが___。(There are children in the park.)|います|あります|ですか|ません|Children are living things: います.
+Q|かばんの中に財布が___。(There is a wallet in the bag.)|あります|います|でした|いません|A wallet is a thing: あります.
+G|8|Adjectives (い and な)|い-adjectives end in い: negative くない, past かった, past negative くなかった (いい becomes よくない). な-adjectives take な before a noun (きれいな部屋) and use じゃありません for the negative. See the Adjectives chip.|い-adjective: නිෂේධය くない, අතීත かった, අතීත නිෂේධ くなかった (いい → よくない). な-adjective: නාමයට පෙර な (きれいな部屋), නිෂේධයට じゃありません. Adjectives chip එක බලන්න.
+E|この店は安いです。|Kono mise wa yasui desu.|This shop is cheap.|මේ කඩේ මිල අඩුයි.
+E|きのうは寒くなかったです。|Kinō wa samukunakatta desu.|Yesterday was not cold.|ඊයේ සීතල නොවුණා.
+E|きれいな部屋ですね。|Kirei na heya desu ne.|It is a clean room, isn't it?|පිරිසිදු කාමරයක්නේ.
+Q|この店は高___です。(This shop is not expensive.)|くない|じゃない|いくない|ではない|い-adjective: drop い and add くない.
+Q|___部屋(a clean room)|きれいな|きれいの|きれいい|きれくない|な-adjective + な + noun.
+G|9|〜たいです (want to)|ます-stem + たいです = I want to do. Negative: 〜たくないです. Example: 食べたいです / 食べたくないです.|ます-stem + たいです = මට ... කරන්න ඕනේ. නිෂේධය 〜たくないです. උදා: 食べたいです / 食べたくないです.
+E|日本へ行きたいです。|Nihon e ikitai desu.|I want to go to Japan.|මට ජපානයට යන්න ඕනේ.
+E|水が飲みたいです。|Mizu ga nomitai desu.|I want to drink water.|මට වතුර බොන්න ඕනේ.
+E|今日は何も食べたくないです。|Kyō wa nani mo tabetakunai desu.|I do not want to eat anything today.|අද මට කිසිවක් කන්න ඕනේ නැහැ.
+Q|寿司を食べ___です。(I want to eat sushi.)|たい|ます|ません|ました|ます-stem + たい = want to.
+Q|仕事を休み___です。(I do not want to take the day off.)|たくない|たい|ません|ました|Negative of want: たくない.
+G|10|〜てください (please do)|て-form + ください = please do. ない-form + でください = please do not. Example: 待ってください / 写真をとらないでください.|て-form + ください = කරුණාකර ... කරන්න. ない-form + でください = කරුණාකර ... නොකරන්න.
+E|ここに名前を書いてください。|Koko ni namae o kaite kudasai.|Please write your name here.|කරුණාකර මෙහි නම ලියන්න.
+E|ちょっと待ってください。|Chotto matte kudasai.|Please wait a moment.|ටිකක් ඉන්න.
+E|ここで写真をとらないでください。|Koko de shashin o toranaide kudasai.|Please do not take photos here.|මෙහි ඡායාරූප නොගන්න.
+Q|ゆっくり___ください。(Please speak slowly.)|話して|話す|話します|話した|Use the て-form before ください.
+Q|ここで走ら___ください。(Please do not run here.)|ないで|なくて|ません|ないでは|ない-form + で + ください.
+G|11|〜ています (ongoing / state)|て-form + います = an action in progress, a habit or a state. 食べています (eating), 住んでいます (live in), 働いています (work at).|て-form + います = සිදුවෙමින් පවතින ක්‍රියාවක්, පුරුද්දක් හෝ තත්ත්වයක්. 食べています (කමින් සිටිනවා), 住んでいます (පදිංචි වී සිටිනවා).
+E|今、勉強しています。|Ima, benkyō shite imasu.|I am studying now.|මම දැන් ඉගෙන ගනිමින් සිටිනවා.
+E|東京に住んでいます。|Tōkyō ni sunde imasu.|I live in Tokyo.|මම ටෝකියෝවල පදිංචි වී සිටිනවා.
+E|会社で働いています。|Kaisha de hataraite imasu.|I work at a company.|මම සමාගමක රැකියා කරනවා.
+Q|今、電話___。(I am on the phone now.)|しています|します|しました|しません|Action in progress: て-form + います.
+Q|大阪に住___。(I live in Osaka.)|んでいます|みます|んます|にいます|住む → 住んで + います.
+G|12|〜てもいいですか (may I?)|て-form + もいいですか = May I ...? 〜てはいけません = You must not ... Example: 写真をとってもいいですか.|て-form + もいいですか = ... කරන්න පුළුවන්ද? 〜てはいけません = ... කරන්න බැහැ.
+E|ここに座ってもいいですか。|Koko ni suwatte mo ii desu ka.|May I sit here?|මෙහි වාඩි වෙන්න පුළුවන්ද?
+E|写真をとってもいいですか。|Shashin o totte mo ii desu ka.|May I take a photo?|ඡායාරූපයක් ගන්න පුළුවන්ද?
+E|ここでたばこを吸ってはいけません。|Koko de tabako o sutte wa ikemasen.|You must not smoke here.|මෙහි දුම් පානය කරන්න බැහැ.
+Q|窓を開け___いいですか。(May I open the window?)|ても|ない|ます|たい|て-form + もいいですか.
+Q|ここで食べ___いけません。(You must not eat here.)|ては|ても|たい|ない|て-form + はいけません.
+G|13|〜たことがあります (experience)|た-form + ことがあります = I have done it before. Negative: ことがありません. Example: 日本へ行ったことがあります.|た-form + ことがあります = මම ... කර තිබෙනවා (අත්දැකීම). නිෂේධය ことがありません.
+E|寿司を食べたことがあります。|Sushi o tabeta koto ga arimasu.|I have eaten sushi.|මම සුෂි කාලා තියෙනවා.
+E|富士山に登ったことがありません。|Fujisan ni nobotta koto ga arimasen.|I have never climbed Mt. Fuji.|මම ෆූජි කන්දට නැග්ගේ නැහැ.
+E|日本へ行ったことがありますか。|Nihon e itta koto ga arimasu ka.|Have you ever been to Japan?|ඔබ ජපානයට ගිහින් තියෙනවාද?
+Q|日本の映画を見___ことがあります。(I have seen a Japanese movie.)|た|て|ない|ます|た-form + ことがあります.
+Q|納豆を食べた___がありません。(I have never eaten natto.)|こと|もの|とき|ため|〜たことがありません.
+G|14|〜から (because / from)|A から、B = Because A, B. After a time or place, から means from. Example: 熱がありますから、休みます.|A から、B = A නිසා B. වේලාවක් හෝ ස්ථානයක් පසුව から = සිට. උදා: 熱がありますから、休みます.
+E|頭が痛いですから、薬を飲みます。|Atama ga itai desu kara, kusuri o nomimasu.|My head hurts, so I will take medicine.|හිසරදයක් නිසා බෙහෙත් බොනවා.
+E|雨ですから、かさを持って行きます。|Ame desu kara, kasa o motte ikimasu.|It is raining, so I will take an umbrella.|වහිනවා නිසා කුඩයක් ගෙනයනවා.
+E|九時から仕事です。|Kuji kara shigoto desu.|Work starts at 9.|රැකියාව 9 සිට.
+Q|時間がありません___、タクシーで行きます。(Because I have no time, I will go by taxi.)|から|まで|でも|が|から gives the reason.
+Q|(from nine o'clock) 九時___です。|から|まで|でも|には|から = from.
+G|15|〜ことができます (can do)|Dictionary form + ことができます = can do. Noun + ができます also works (ピアノができます).|Dictionary form + ことができます = ... කරන්න පුළුවන්. නාමය + ができます (ピアノができます).
+E|日本語を話すことができます。|Nihongo o hanasu koto ga dekimasu.|I can speak Japanese.|මට ජපන් කතා කරන්න පුළුවන්.
+E|車を運転することができます。|Kuruma o unten suru koto ga dekimasu.|I can drive a car.|මට කාර් එකක් පදවන්න පුළුවන්.
+E|漢字を読むことができません。|Kanji o yomu koto ga dekimasen.|I cannot read kanji.|මට කන්ජි කියවන්න බැහැ.
+Q|泳ぐ___ができます。(I can swim.)|こと|もの|ため|ところ|Dictionary form + ことができます.
+Q|ピアノ___できます。(I can play the piano.)|が|を|に|で|Noun + が + できます.
+G|16|AよりBのほうが (comparison)|A より B のほうが ~ です = B is more ~ than A. Question: どちらのほうが ~ ですか。|A より B のほうが ~ です = A ට වඩා B ... වේ. ප්‍රශ්නය: どちらのほうが ~ ですか。
+E|電車よりバスのほうが安いです。|Densha yori basu no hō ga yasui desu.|The bus is cheaper than the train.|බස් රථය දුම්රියට වඩා මිල අඩුයි.
+E|夏より冬のほうが好きです。|Natsu yori fuyu no hō ga suki desu.|I like winter more than summer.|මම ගිම්හානයට වඩා ශීත සෘතුවට කැමතියි.
+E|どちらのほうが高いですか。|Dochira no hō ga takai desu ka.|Which is more expensive?|මොකක්ද මිල වැඩි?
+Q|バス___電車のほうが速いです。(The train is faster than the bus.)|より|から|まで|でも|AよりB: より follows the thing compared.
+Q|魚より肉の___が好きです。(I like meat more than fish.)|ほう|こと|もの|ため|〜のほうが.
+G|17|〜ませんか・〜ましょう (invite)|ます-stem + ませんか = Would you like to ...? (invitation). ます-stem + ましょう = Let us ... Reply: はい、〜ましょう.|ます-stem + ませんか = ... කරමුද? (ආරාධනාවක්). ます-stem + ましょう = ... කරමු. පිළිතුර: はい、〜ましょう.
+E|いっしょに食べませんか。|Issho ni tabemasen ka.|Would you like to eat together?|එකට කමුද?
+E|あした、行きましょう。|Ashita, ikimashō.|Let us go tomorrow.|හෙට යමු.
+E|お茶を飲みませんか。|Ocha o nomimasen ka.|Would you like to have tea?|තේ බොමුද?
+Q|(Let us go together!) いっしょに行き___。|ましょう|ません|ました|ます|ましょう = let us.
+Q|映画を見___か。(Would you like to watch a movie?)|ません|ました|ます|たい|ませんか is a polite invitation.

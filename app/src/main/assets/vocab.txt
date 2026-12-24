@@ -1,0 +1,222 @@
+# unit|japanese|kana|romaji|english|sinhala
+1 Self and family|私|わたし|watashi|I / me|මම
+1 Self and family|名前|なまえ|namae|name|නම
+1 Self and family|国|くに|kuni|country|රට
+1 Self and family|日本|にほん|Nihon|Japan|ජපානය
+1 Self and family|スリランカ|スリランカ|Suriranka|Sri Lanka|ශ්‍රී ලංකාව
+1 Self and family|学生|がくせい|gakusei|student|ශිෂ්‍යයා
+1 Self and family|先生|せんせい|sensei|teacher|ගුරුවරයා
+1 Self and family|友達|ともだち|tomodachi|friend|මිතුරා
+1 Self and family|家族|かぞく|kazoku|family|පවුල
+1 Self and family|母|はは|haha|mother (my own)|අම්මා
+1 Self and family|父|ちち|chichi|father (my own)|තාත්තා
+2 Food and drink|ご飯|ごはん|gohan|rice / meal|බත් / ආහාර
+2 Food and drink|パン|パン|pan|bread|පාන්
+2 Food and drink|肉|にく|niku|meat|මස්
+2 Food and drink|魚|さかな|sakana|fish|මාළු
+2 Food and drink|野菜|やさい|yasai|vegetables|එළවළු
+2 Food and drink|卵|たまご|tamago|egg|බිත්තර
+2 Food and drink|水|みず|mizu|water|වතුර
+2 Food and drink|お茶|おちゃ|ocha|tea|තේ
+2 Food and drink|牛乳|ぎゅうにゅう|gyūnyū|milk|කිරි
+2 Food and drink|果物|くだもの|kudamono|fruit|පලතුරු
+3 Shopping and money|店|みせ|mise|shop|කඩය
+3 Shopping and money|値段|ねだん|nedan|price|මිල
+3 Shopping and money|安い|やすい|yasui|cheap|මිල අඩුයි
+3 Shopping and money|高い|たかい|takai|expensive / tall|මිල වැඩියි / උසයි
+3 Shopping and money|円|えん|en|yen|යෙන්
+3 Shopping and money|お金|おかね|okane|money|මුදල්
+3 Shopping and money|袋|ふくろ|fukuro|bag|බෑගය
+3 Shopping and money|財布|さいふ|saifu|wallet|පසුම්බිය
+3 Shopping and money|カード|カード|kādo|card|කාඩ්පත
+3 Shopping and money|レシート|レシート|reshīto|receipt|රිසිට්පත
+4 Places and transport|駅|えき|eki|station|දුම්රිය ස්ථානය
+4 Places and transport|電車|でんしゃ|densha|train|දුම්රිය
+4 Places and transport|バス|バス|basu|bus|බස් රථය
+4 Places and transport|空港|くうこう|kūkō|airport|ගුවන් තොටුපළ
+4 Places and transport|道|みち|michi|road / way|මාර්ගය
+4 Places and transport|地図|ちず|chizu|map|සිතියම
+4 Places and transport|右|みぎ|migi|right|දකුණ
+4 Places and transport|左|ひだり|hidari|left|වම
+4 Places and transport|銀行|ぎんこう|ginkō|bank|බැංකුව
+4 Places and transport|病院|びょういん|byōin|hospital|රෝහල
+4 Places and transport|郵便局|ゆうびんきょく|yūbinkyoku|post office|තැපැල් කාර්යාලය
+5 Home and daily life|家|いえ|ie|house / home|ගෙදර
+5 Home and daily life|部屋|へや|heya|room|කාමරය
+5 Home and daily life|ドア|ドア|doa|door|දොර
+5 Home and daily life|窓|まど|mado|window|ජනේලය
+5 Home and daily life|机|つくえ|tsukue|desk|මේසය
+5 Home and daily life|冷蔵庫|れいぞうこ|reizōko|refrigerator|ශීතකරණය
+5 Home and daily life|洗濯機|せんたくき|sentakuki|washing machine|රෙදි සෝදන යන්ත්‍රය
+5 Home and daily life|お風呂|おふろ|ofuro|bath|ස්නානය
+5 Home and daily life|トイレ|トイレ|toire|toilet|වැසිකිළිය
+5 Home and daily life|鍵|かぎ|kagi|key|යතුර
+6 Time and dates|今日|きょう|kyō|today|අද
+6 Time and dates|明日|あした|ashita|tomorrow|හෙට
+6 Time and dates|昨日|きのう|kinō|yesterday|ඊයේ
+6 Time and dates|朝|あさ|asa|morning|උදෑසන
+6 Time and dates|昼|ひる|hiru|daytime / noon|දහවල්
+6 Time and dates|夜|よる|yoru|night|රාත්‍රිය
+6 Time and dates|毎日|まいにち|mainichi|every day|සෑම දිනකම
+6 Time and dates|今|いま|ima|now|දැන්
+6 Time and dates|午前|ごぜん|gozen|AM|පෙරවරු
+6 Time and dates|午後|ごご|gogo|PM|පස්වරු
+6 Time and dates|来週|らいしゅう|raishū|next week|ඊළඟ සතිය
+7 Health and body|頭|あたま|atama|head|හිස
+7 Health and body|目|め|me|eye|ඇස
+7 Health and body|口|くち|kuchi|mouth|කට
+7 Health and body|手|て|te|hand|අත
+7 Health and body|足|あし|ashi|foot / leg|පාදය
+7 Health and body|薬|くすり|kusuri|medicine|බෙහෙත්
+7 Health and body|病気|びょうき|byōki|illness|රෝගය
+7 Health and body|熱|ねつ|netsu|fever|උණ
+7 Health and body|痛い|いたい|itai|painful|රිදෙනවා
+7 Health and body|医者|いしゃ|isha|doctor|වෛද්‍යවරයා
+8 Work and school|仕事|しごと|shigoto|work / job|රැකියාව
+8 Work and school|会社|かいしゃ|kaisha|company|සමාගම
+8 Work and school|会議|かいぎ|kaigi|meeting|රැස්වීම
+8 Work and school|休み|やすみ|yasumi|day off / rest|නිවාඩුව
+8 Work and school|給料|きゅうりょう|kyūryō|salary|වැටුප
+8 Work and school|残業|ざんぎょう|zangyō|overtime|අතිකාල වැඩ
+8 Work and school|上司|じょうし|jōshi|boss / superior|ඉහළ නිලධාරියා
+8 Work and school|同僚|どうりょう|dōryō|coworker|සහෝදර සේවකයා
+8 Work and school|宿題|しゅくだい|shukudai|homework|ගෙදර වැඩ
+8 Work and school|試験|しけん|shiken|exam|විභාගය
+9 Weather and seasons|天気|てんき|tenki|weather|කාලගුණය
+9 Weather and seasons|雨|あめ|ame|rain|වැස්ස
+9 Weather and seasons|雪|ゆき|yuki|snow|හිම
+9 Weather and seasons|暑い|あつい|atsui|hot (weather)|උණුසුමයි
+9 Weather and seasons|寒い|さむい|samui|cold (weather)|සීතලයි
+9 Weather and seasons|春|はる|haru|spring|වසන්තය
+9 Weather and seasons|夏|なつ|natsu|summer|ගිම්හානය
+9 Weather and seasons|秋|あき|aki|autumn|සරත් සෘතුව
+9 Weather and seasons|冬|ふゆ|fuyu|winter|ශීත සෘතුව
+9 Weather and seasons|台風|たいふう|taifū|typhoon|සුළි කුණාටුව
+10 Rules and emergencies|地震|じしん|jishin|earthquake|භූමිකම්පාව
+10 Rules and emergencies|火事|かじ|kaji|fire (accident)|ගිනි ගැනීම
+10 Rules and emergencies|非常口|ひじょうぐち|hijōguchi|emergency exit|හදිසි පිටවීමේ දොර
+10 Rules and emergencies|禁止|きんし|kinshi|prohibited|තහනම්
+10 Rules and emergencies|危ない|あぶない|abunai|dangerous|අනතුරුදායකයි
+10 Rules and emergencies|警察|けいさつ|keisatsu|police|පොලිසිය
+10 Rules and emergencies|消防署|しょうぼうしょ|shōbōsho|fire station|ගිනි නිවන ස්ථානය
+10 Rules and emergencies|救急車|きゅうきゅうしゃ|kyūkyūsha|ambulance|ගිලන් රථය
+10 Rules and emergencies|ごみ|ごみ|gomi|garbage|කසළ
+10 Rules and emergencies|ルール|ルール|rūru|rule|නීතිය
+11 Housing and rent|家賃|やちん|yachin|rent (monthly)|මාසික කුලිය
+11 Housing and rent|敷金|しききん|shikikin|security deposit|ආරක්ෂක තැන්පතුව
+11 Housing and rent|礼金|れいきん|reikin|key money (non-refundable)|යතුරු මුදල (ආපසු නොලැබෙන)
+11 Housing and rent|契約|けいやく|keiyaku|contract|ගිවිසුම
+11 Housing and rent|不動産屋|ふどうさんや|fudōsan'ya|real estate agency|දේපළ නියෝජිතායතනය
+11 Housing and rent|大家|おおや|ōya|landlord|නිවසේ හිමිකරු
+11 Housing and rent|引っ越し|ひっこし|hikkoshi|moving house|ගෙදර මාරු වීම
+11 Housing and rent|階|かい|kai|floor / storey|මහල
+11 Housing and rent|電気|でんき|denki|electricity|විදුලිය
+11 Housing and rent|ガス|ガス|gasu|gas|ගෑස්
+11 Housing and rent|水道|すいどう|suidō|water supply|ජල සැපයුම
+11 Housing and rent|管理人|かんりにん|kanrinin|building manager|ගොඩනැගිලි කළමනාකරු
+12 Work and workplace|履歴書|りれきしょ|rirekisho|CV / resume|ජීව දත්ත පත්‍රිකාව
+12 Work and workplace|面接|めんせつ|mensetsu|interview|සම්මුඛ පරීක්ෂණය
+12 Work and workplace|時給|じきゅう|jikyū|hourly wage|පැයකට ගෙවීම
+12 Work and workplace|出勤|しゅっきん|shukkin|going to work|රැකියාවට පැමිණීම
+12 Work and workplace|遅刻|ちこく|chikoku|being late|ප්‍රමාද වීම
+12 Work and workplace|欠勤|けっきん|kekkin|absence from work|රැකියාවට නොපැමිණීම
+12 Work and workplace|研修|けんしゅう|kenshū|training|පුහුණුව
+12 Work and workplace|制服|せいふく|seifuku|uniform|නිල ඇඳුම
+12 Work and workplace|安全|あんぜん|anzen|safety|ආරක්ෂාව
+12 Work and workplace|報告|ほうこく|hōkoku|report|වාර්තාව
+12 Work and workplace|連絡|れんらく|renraku|contact / notification|සම්බන්ධතාව / දැනුම් දීම
+12 Work and workplace|先輩|せんぱい|senpai|senior colleague|ජ්‍යෙෂ්ඨ සගයා
+12 Work and workplace|作業|さぎょう|sagyō|work task|කාර්යය
+12 Work and workplace|工場|こうじょう|kōjō|factory|කර්මාන්තශාලාව
+13 Procedures and documents|区役所|くやくしょ|kuyakusho|ward office|ප්‍රාදේශීය කාර්යාලය
+13 Procedures and documents|パスポート|パスポート|pasupōto|passport|ගමන් බලපත්‍රය
+13 Procedures and documents|ビザ|ビザ|biza|visa|වීසා
+13 Procedures and documents|申請|しんせい|shinsei|application|අයදුම්පත
+13 Procedures and documents|書類|しょるい|shorui|documents|ලේඛන
+13 Procedures and documents|住所|じゅうしょ|jūsho|address|ලිපිනය
+13 Procedures and documents|生年月日|せいねんがっぴ|seinengappi|date of birth|උපන් දිනය
+13 Procedures and documents|国籍|こくせき|kokuseki|nationality|ජාතිකත්වය
+13 Procedures and documents|署名|しょめい|shomei|signature|අත්සන
+13 Procedures and documents|印鑑|いんかん|inkan|personal seal|පුද්ගලික මුද්‍රාව
+13 Procedures and documents|保険|ほけん|hoken|insurance|රක්ෂණය
+13 Procedures and documents|税金|ぜいきん|zeikin|tax|බදු
+13 Procedures and documents|年金|ねんきん|nenkin|pension|විශ්‍රාම වැටුප
+14 Health and hospital|予約|よやく|yoyaku|appointment / reservation|වේලාවක් වෙන් කිරීම
+14 Health and hospital|受付|うけつけ|uketsuke|reception|පිළිගැනීම් කවුන්ටරය
+14 Health and hospital|保険証|ほけんしょう|hokenshō|health insurance card|සෞඛ්‍ය රක්ෂණ කාඩ්පත
+14 Health and hospital|診察|しんさつ|shinsatsu|medical examination|වෛද්‍ය පරීක්ෂාව
+14 Health and hospital|注射|ちゅうしゃ|chūsha|injection|එන්නත් ඉඳිකටුව
+14 Health and hospital|風邪|かぜ|kaze|a cold|සෙම්ප්‍රතිශ්‍යාව
+14 Health and hospital|咳|せき|seki|cough|කැස්ස
+14 Health and hospital|アレルギー|アレルギー|arerugī|allergy|අසාත්මිකතාව
+14 Health and hospital|内科|ないか|naika|internal medicine|අභ්‍යන්තර වෛද්‍ය අංශය
+14 Health and hospital|歯医者|はいしゃ|haisha|dentist|දන්ත වෛද්‍යවරයා
+14 Health and hospital|看護師|かんごし|kangoshi|nurse|හෙදිය
+14 Health and hospital|処方箋|しょほうせん|shohōsen|prescription|බෙහෙත් වට්ටෝරුව
+14 Health and hospital|薬局|やっきょく|yakkyoku|pharmacy|ඖෂධ ශාලාව
+15 Shopping and eating|レジ|レジ|reji|cash register|මුදල් රෙජිස්ටරය
+15 Shopping and eating|割引|わりびき|waribiki|discount|වට්ටම
+15 Shopping and eating|現金|げんきん|genkin|cash|මුදල් (නගදව)
+15 Shopping and eating|クレジットカード|クレジットカード|kurejitto kādo|credit card|ක්‍රෙඩිට් කාඩ්පත
+15 Shopping and eating|領収書|りょうしゅうしょ|ryōshūsho|receipt (official)|රිසිට්පත (නිල)
+15 Shopping and eating|返品|へんぴん|henpin|return of goods|භාණ්ඩ ආපසු දීම
+15 Shopping and eating|賞味期限|しょうみきげん|shōmi kigen|best-before date|හොඳින් භාවිතා කළ හැකි දිනය
+15 Shopping and eating|弁当|べんとう|bentō|lunch box|දිවා ආහාර පෙට්ටිය
+15 Shopping and eating|朝ご飯|あさごはん|asagohan|breakfast|උදෑසන ආහාරය
+15 Shopping and eating|昼ご飯|ひるごはん|hirugohan|lunch|දහවල් ආහාරය
+15 Shopping and eating|晩ご飯|ばんごはん|bangohan|dinner|රාත්‍රී ආහාරය
+15 Shopping and eating|醤油|しょうゆ|shōyu|soy sauce|සෝයා සෝස්
+15 Shopping and eating|塩|しお|shio|salt|ලුණු
+15 Shopping and eating|砂糖|さとう|satō|sugar|සීනි
+16 Trains and travel|切符|きっぷ|kippu|ticket|ටිකට් පත
+16 Trains and travel|改札|かいさつ|kaisatsu|ticket gate|ටිකට් ද්වාරය
+16 Trains and travel|ホーム|ホーム|hōmu|platform|වේදිකාව
+16 Trains and travel|乗り換え|のりかえ|norikae|transfer|මාරු වීම
+16 Trains and travel|行き|ゆき|yuki|bound for|... බලා යන
+16 Trains and travel|時刻表|じこくひょう|jikokuhyō|timetable|කාලසටහන
+16 Trains and travel|運賃|うんちん|unchin|fare|ගමන් ගාස්තුව
+16 Trains and travel|定期券|ていきけん|teikiken|commuter pass|නිත්‍ය ගමන් බලපත්‍රය
+16 Trains and travel|出口|でぐち|deguchi|exit|පිටවීම
+16 Trains and travel|入口|いりぐち|iriguchi|entrance|ඇතුල්වීම
+16 Trains and travel|片道|かたみち|katamichi|one way|එක් පැත්තක ගමන
+16 Trains and travel|往復|おうふく|ōfuku|round trip|ගොස් ඒමේ ගමන
+16 Trains and travel|急行|きゅうこう|kyūkō|express train|ඉක්මන් දුම්රිය
+16 Trains and travel|遅れ|おくれ|okure|delay|ප්‍රමාදය
+17 Safety and accidents|避難|ひなん|hinan|evacuation|ආරක්ෂිත ස්ථානයකට ඉවත් වීම
+17 Safety and accidents|避難所|ひなんじょ|hinanjo|evacuation shelter|ආරක්ෂිත නවාතැන
+17 Safety and accidents|停電|ていでん|teiden|power outage|විදුලිය විසන්ධි වීම
+17 Safety and accidents|津波|つなみ|tsunami|tsunami|සුනාමිය
+17 Safety and accidents|注意|ちゅうい|chūi|caution / attention|ප්‍රවේශම
+17 Safety and accidents|危険|きけん|kiken|danger|අනතුර
+17 Safety and accidents|消火器|しょうかき|shōkaki|fire extinguisher|ගිනි නිවන උපකරණය
+17 Safety and accidents|事故|じこ|jiko|accident|අනතුර
+17 Safety and accidents|泥棒|どろぼう|dorobō|thief|හොරා
+17 Safety and accidents|落とし物|おとしもの|otoshimono|lost item|අහිමි වූ දෙය
+17 Safety and accidents|交番|こうばん|kōban|police box|පොලිස් කුටිය
+18 Community and daily life|近所|きんじょ|kinjo|neighbourhood|අසල්වැසි ප්‍රදේශය
+18 Community and daily life|迷惑|めいわく|meiwaku|nuisance / trouble|කරදරය
+18 Community and daily life|掃除|そうじ|sōji|cleaning|පිරිසිදු කිරීම
+18 Community and daily life|洗濯|せんたく|sentaku|laundry|රෙදි සෝදීම
+18 Community and daily life|資源ごみ|しげんごみ|shigen gomi|recyclable waste|ප්‍රතිචක්‍රීකරණ කසළ
+18 Community and daily life|燃えるごみ|もえるごみ|moeru gomi|burnable waste|පිලිස්සිය හැකි කසළ
+18 Community and daily life|粗大ごみ|そだいごみ|sodai gomi|bulky waste|විශාල කසළ
+18 Community and daily life|宅配便|たくはいびん|takuhaibin|parcel delivery|පාර්සල් බෙදාහැරීම
+18 Community and daily life|郵便|ゆうびん|yūbin|mail|තැපෑල
+18 Community and daily life|挨拶|あいさつ|aisatsu|greeting|ආචාර කිරීම
+18 Community and daily life|お礼|おれい|orei|thanks|ස්තූතිය
+18 Community and daily life|約束|やくそく|yakusoku|promise / appointment|පොරොන්දුව / හමුවීම
+18 Community and daily life|予定|よてい|yotei|plan / schedule|සැලසුම
+19 Frequency and time words|いつも|いつも|itsumo|always|නිතරම
+19 Frequency and time words|よく|よく|yoku|often / well|නිතර / හොඳින්
+19 Frequency and time words|ときどき|ときどき|tokidoki|sometimes|සමහර විට
+19 Frequency and time words|たまに|たまに|tamani|occasionally|කලාතුරකින්
+19 Frequency and time words|ぜんぜん|ぜんぜん|zenzen|not at all (with negative)|කිසිසේත් (නිෂේධ සමඟ)
+19 Frequency and time words|もう|もう|mō|already / anymore|දැනටමත්
+19 Frequency and time words|まだ|まだ|mada|not yet / still|තවම
+19 Frequency and time words|すぐ|すぐ|sugu|immediately|වහාම
+19 Frequency and time words|ちょうど|ちょうど|chōdo|exactly / just|හරියටම
+19 Frequency and time words|今度|こんど|kondo|next time|ඊළඟ වතාව
+19 Frequency and time words|毎週|まいしゅう|maishū|every week|සෑම සතියකම
+19 Frequency and time words|毎月|まいつき|maitsuki|every month|සෑම මාසයකම
+19 Frequency and time words|毎年|まいとし|maitoshi|every year|සෑම වසරකම
+19 Frequency and time words|〜ごろ|ごろ|goro|about (a time of day)|පමණ (වේලාවකට)
