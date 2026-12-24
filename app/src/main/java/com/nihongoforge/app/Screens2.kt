@@ -42,40 +42,141 @@ fun KanaScreen(vm: AppViewModel) {
     val tts = rememberTts()
     val learned by vm.learned.collectAsState(initial = emptyList())
     var kat by remember { mutableStateOf(false) }
-    val chars = if (kat) katakana else hiragana
-    var sel by remember(kat) { mutableStateOf(chars[0]) }
+    var gameMode by remember { mutableStateOf(false) }
+    var selectedIndex by remember(kat) { mutableIntStateOf(0) }
+    var question by remember(kat) { mutableStateOf((if (kat) katakana else hiragana).random()) }
+    var options by remember(kat) { mutableStateOf(emptyList<String>()) }
+    var picked by remember(kat) { mutableStateOf<String?>(null) }
+    var points by remember { mutableIntStateOf(0) }
+    var rounds by remember { mutableIntStateOf(0) }
     var trace by remember { mutableStateOf(false) }
-    if (trace) TraceDialog(sel.ch) { trace = false }
-    Column(Modifier.fillMaxSize().padding(16.dp)) {
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            FilterChip(!kat, { kat = false }, { Text("ひらがな") })
-            FilterChip(kat, { kat = true }, { Text("カタカナ") })
-        }
-        Spacer(Modifier.height(8.dp))
-        Card(Modifier.fillMaxWidth()) {
-            Column(Modifier.padding(16.dp).fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
-                Text(sel.ch, fontSize = 72.sp, color = MaterialTheme.colorScheme.primary)
-                Text(sel.romaji, fontSize = 20.sp)
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    OutlinedButton(onClick = { tts.say(sel.ch) }) { Text("Listen") }
-                    OutlinedButton(onClick = { trace = true }) { Text("Trace") }
-                }
-                Button(onClick = { vm.markLearned(sel.ch) }, enabled = sel.ch !in learned) {
-                    Text(if (sel.ch in learned) "Learned ✓" else "Mark learned +10 XP")
-                }
+
+    val chars = if (kat) katakana else hiragana
+    val selected = chars[selectedIndex.coerceIn(chars.indices)]
+    val learnedCount = chars.count { it.ch in learned }
+    val progress = learnedCount / chars.size.toFloat()
+
+    fun newQuestion() {
+        question = chars.random()
+        options = (listOf(question.romaji) + chars.map { it.romaji }.distinct()
+            .filter { it != question.romaji }.shuffled().take(3)).shuffled()
+        picked = null
+    }
+
+    LaunchedEffect(kat) { newQuestion() }
+    if (trace) TraceDialog(selected.ch) { trace = false }
+
+    Column(Modifier.fillMaxSize()) {
+        // Friendly title and simple progress
+        Column(Modifier.fillMaxWidth().background(Color(0xFFFFF1E8)).padding(horizontal = 18.dp, vertical = 14.dp)) {
+            Text(if (kat) "カタカナ දූපත" else "ひらがな දූපත", fontSize = 23.sp, color = Color(0xFF9E2340))
+            Text(if (kat) "ජපන් අකුරු හඳුනාගමු!" else "අකුරු එකින් එක ඉගෙන ගමු!", fontSize = 14.sp, color = Color(0xFF573B3B))
+            Spacer(Modifier.height(8.dp))
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text("⭐ $learnedCount / ${chars.size}", color = Color(0xFF7A4B00))
+                Spacer(Modifier.width(12.dp))
+                LinearProgressIndicator(progress = { progress }, modifier = Modifier.weight(1f), color = Color(0xFFE69B28), trackColor = Color(0xFFFFDDB0))
             }
         }
-        Spacer(Modifier.height(12.dp))
-        LazyVerticalGrid(GridCells.Adaptive(64.dp), horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            items(chars.size) { i ->
-                val k = chars[i]; val done = k.ch in learned
-                Box(Modifier.clip(RoundedCornerShape(12.dp))
-                    .background(if (done) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surfaceVariant)
-                    .clickable { sel = k; tts.say(k.ch) }.padding(10.dp), contentAlignment = Alignment.Center) {
-                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                        Text(k.ch, fontSize = 26.sp, textAlign = TextAlign.Center); Text(k.romaji, fontSize = 11.sp)
+        Row(Modifier.fillMaxWidth().padding(horizontal = 14.dp, vertical = 10.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            FilterChip(!kat, { kat = false; selectedIndex = 0 }, { Text("ひらがな  හිරගනා") })
+            FilterChip(kat, { kat = true; selectedIndex = 0 }, { Text("カタカナ  කටකනා") })
+        }
+        Row(Modifier.fillMaxWidth().padding(horizontal = 14.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            FilterChip(!gameMode, { gameMode = false }, { Text("📖 ඉගෙන ගන්න") })
+            FilterChip(gameMode, { gameMode = true; newQuestion() }, { Text("🎮 සෙල්ලම් කරමු") })
+        }
+
+        if (!gameMode) {
+            Column(Modifier.fillMaxSize().padding(horizontal = 14.dp)) {
+                Card(Modifier.fillMaxWidth(), colors = CardDefaults.cardColors(containerColor = Color(0xFFFFF8E8)), shape = RoundedCornerShape(24.dp)) {
+                    Column(Modifier.fillMaxWidth().padding(16.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                        Text("මේ අකුර බලන්න", color = Color(0xFF75521B), fontSize = 14.sp)
+                        Text(selected.ch, fontSize = 94.sp, color = Color(0xFFB3264B))
+                        Text(selected.romaji.uppercase(), fontSize = 27.sp, color = Color(0xFF253B63))
+                        Text("සිංහලෙන් ශබ්දය: ${kanaSinhalaSound(selected)}", fontSize = 19.sp, color = Color(0xFF23845B))
+                        Text("Romaji: ${selected.romaji}", fontSize = 14.sp, color = Color(0xFF526174))
+                        Spacer(Modifier.height(8.dp))
+                        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                            Button(onClick = { tts.say(selected.ch) }, colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF315A8A))) { Text("🔊 අහන්න") }
+                            OutlinedButton(onClick = { trace = true }) { Text("✍️ ලියලා බලන්න") }
+                        }
+                        Spacer(Modifier.height(8.dp))
+                        Button(
+                            onClick = { if (selected.ch !in learned) vm.markLearned(selected.ch); if (selectedIndex < chars.lastIndex) selectedIndex++ },
+                            colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF23845B))
+                        ) { Text(if (selected.ch in learned) "✓ ඉගෙනගෙන ඉවරයි · ඊළඟට" else "මේ අකුර ඉගෙන ගත්තා +10 XP") }
                     }
                 }
+                Text("අකුරක් තෝරන්න", fontSize = 17.sp, color = MaterialTheme.colorScheme.onSurface, modifier = Modifier.padding(top = 12.dp, bottom = 6.dp))
+                LazyVerticalGrid(
+                    columns = GridCells.Adaptive(62.dp),
+                    modifier = Modifier.weight(1f),
+                    horizontalArrangement = Arrangement.spacedBy(7.dp),
+                    verticalArrangement = Arrangement.spacedBy(7.dp),
+                    contentPadding = PaddingValues(bottom = 12.dp)
+                ) {
+                    items(chars.size) { i ->
+                        val k = chars[i]
+                        val done = k.ch in learned
+                        Card(
+                            Modifier.fillMaxWidth().clickable { selectedIndex = i; tts.say(k.ch) },
+                            shape = RoundedCornerShape(14.dp),
+                            colors = CardDefaults.cardColors(
+                                containerColor = when { i == selectedIndex -> Color(0xFFFFE0A8); done -> Color(0xFFDDF4E5); else -> MaterialTheme.colorScheme.surfaceVariant }
+                            )
+                        ) {
+                            Column(Modifier.padding(vertical = 8.dp).fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
+                                Text(k.ch, fontSize = 27.sp, color = Color(0xFF263B5A))
+                                Text(k.romaji, fontSize = 11.sp, color = Color(0xFF526174))
+                                if (done) Text("✓", color = Color(0xFF23845B), fontSize = 11.sp)
+                            }
+                        }
+                    }
+                }
+            }
+        } else {
+            Column(Modifier.fillMaxSize().padding(18.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                Card(Modifier.fillMaxWidth(), shape = RoundedCornerShape(24.dp), colors = CardDefaults.cardColors(containerColor = Color(0xFFEAF2FF))) {
+                    Column(Modifier.fillMaxWidth().padding(18.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                        Text("⭐ ලකුණු: $points     🎯 වාර: $rounds", color = Color(0xFF244A78), fontSize = 15.sp)
+                        Spacer(Modifier.height(14.dp))
+                        Text("මේ අකුර කියවන්නේ කොහොමද?", fontSize = 18.sp, color = Color(0xFF263B5A), textAlign = TextAlign.Center)
+                        Text(question.ch, fontSize = 112.sp, color = Color(0xFFB3264B))
+                        Text("මේ අකුරට ගැළපෙන ශබ්දය තෝරන්න 👇", fontSize = 16.sp, color = Color(0xFF263B5A))
+                        Spacer(Modifier.height(14.dp))
+                        options.forEach { answer ->
+                            val bg = when {
+                                picked == null -> Color(0xFF315A8A)
+                                answer == question.romaji -> Color(0xFF23845B)
+                                answer == picked -> Color(0xFFC64B4B)
+                                else -> Color(0xFF8995A5)
+                            }
+                            Button(
+                                onClick = {
+                                    if (picked == null) {
+                                        picked = answer
+                                        rounds++
+                                        if (answer == question.romaji) {
+                                            points += 10
+                                            if (question.ch !in learned) vm.markLearned(question.ch)
+                                        }
+                                    }
+                                },
+                                modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp),
+                                colors = ButtonDefaults.buttonColors(containerColor = bg),
+                                shape = RoundedCornerShape(15.dp)
+                            ) { Text(answer, fontSize = 19.sp) }
+                        }
+                        if (picked != null) {
+                            Text(if (picked == question.romaji) "🎉 හරිම හරි! +10 ලකුණු" else "හොඳ උත්සාහයක්! නිවැරදි පිළිතුර ${question.romaji}", color = Color(0xFF244A78), fontSize = 15.sp, modifier = Modifier.padding(8.dp), textAlign = TextAlign.Center)
+                            Button(onClick = { newQuestion() }, modifier = Modifier.fillMaxWidth(), colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF23845B))) { Text("ඊළඟ අකුර ➜") }
+                        }
+                        TextButton(onClick = { tts.say(question.ch) }) { Text("🔊 ශබ්දය අහන්න") }
+                    }
+                }
+                Spacer(Modifier.height(12.dp))
+                Text("💡 ඉඟිය: මුලින් අකුර හොඳින් බලලා, පසුව පිළිතුර තෝරන්න.", textAlign = TextAlign.Center, color = MaterialTheme.colorScheme.onSurfaceVariant, fontSize = 13.sp)
             }
         }
     }
@@ -149,10 +250,11 @@ fun QuizScreen(vm: AppViewModel, p: Profile) {
     var speaking by remember { mutableStateOf(false) }
     var jft by remember { mutableStateOf(false) }
     var wmatch by remember { mutableStateOf(false) }
+    var memory by remember { mutableStateOf(false) }
     val results by vm.results.collectAsState(initial = emptyList())
     val si = p.nativeLang == "Sinhala"
     val r = run
-    if (speaking) SpeakingQuiz(vm, p) { speaking = false } else if (jft) JftMock(vm, p) { jft = false } else if (wmatch) WordMatchGame(vm, p) { wmatch = false } else if (r == null) {
+    if (memory) KanaMemoryGame(vm) { memory = false } else if (speaking) SpeakingQuiz(vm, p) { speaking = false } else if (jft) JftMock(vm, p) { jft = false } else if (wmatch) WordMatchGame(vm, p) { wmatch = false } else if (r == null) {
         Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(24.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             Text("Quiz", style = MaterialTheme.typography.headlineSmall)
             Text("15 seconds per question. 2 XP for every correct answer.")
@@ -163,6 +265,7 @@ fun QuizScreen(vm: AppViewModel, p: Profile) {
             Button({ run = "Numbers (listening)" to numberQuestions() }, Modifier.fillMaxWidth()) { Text("Numbers listening quiz") }
             Button({ speaking = true }, Modifier.fillMaxWidth()) { Text("Speaking quiz 🎤") }
             Button({ run = "Vocabulary" to wordQuestions(si) }, Modifier.fillMaxWidth()) { Text("Vocabulary quiz") }
+            Button({ memory = true }, Modifier.fillMaxWidth()) { Text("🃏 Kana memory game") }
             Button({ wmatch = true }, Modifier.fillMaxWidth()) { Text("Word match game") }
             Button({ run = "Verb forms" to verbQuestions() }, Modifier.fillMaxWidth()) { Text("Verb forms quiz") }
             Button({ run = "Grammar" to grammarQuestions() }, Modifier.fillMaxWidth()) { Text("Grammar quiz") }

@@ -15,3 +15,18 @@ private const val KRAW = "ア a,イ i,ウ u,エ e,オ o,カ ka,キ ki,ク ku,ケ
 val katakana: List<Kana> = KRAW.split(",").map { val (c, r) = it.split(" "); Kana(c, r) }
 
 val kanaSet: Set<String> = (hiragana + katakana).map { it.ch }.toSet()
+
+/** Simple Sinhala sound guide for absolute beginners (approximate pronunciation). */
+fun kanaSinhalaSound(kana: Kana): String = when (kana.romaji) {
+    "a" -> "අ"; "i" -> "ඉ"; "u" -> "උ"; "e" -> "එ"; "o" -> "ඔ"
+    "ka" -> "ක"; "ki" -> "කි"; "ku" -> "කු"; "ke" -> "කෙ"; "ko" -> "කො"
+    "sa" -> "ස"; "shi" -> "ෂි"; "su" -> "සු"; "se" -> "සෙ"; "so" -> "සො"
+    "ta" -> "ත"; "chi" -> "චි"; "tsu" -> "ත්සු"; "te" -> "තෙ"; "to" -> "තො"
+    "na" -> "න"; "ni" -> "නි"; "nu" -> "නු"; "ne" -> "නෙ"; "no" -> "නො"
+    "ha" -> "හ"; "hi" -> "හි"; "fu" -> "ෆු"; "he" -> "හෙ"; "ho" -> "හො"
+    "ma" -> "ම"; "mi" -> "මි"; "mu" -> "මු"; "me" -> "මෙ"; "mo" -> "මො"
+    "ya" -> "ය"; "yu" -> "යු"; "yo" -> "යො"
+    "ra" -> "ර"; "ri" -> "රි"; "ru" -> "රු"; "re" -> "රෙ"; "ro" -> "රො"
+    "wa" -> "ව"; "wo" -> "ඔ"; "n" -> "න්"
+    else -> kana.romaji
+}
