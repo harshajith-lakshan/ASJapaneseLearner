@@ -1,20 +1,23 @@
-# Build fix notes
+# Build fix notes (සිංහල)
 
-## Fixed issue
-The GitHub Actions build log showed:
+## හඳුනාගත් build error එක
+GitHub Actions log එකේ build එක `build.gradle.kts` පළමු පේළියේදී නතර වී තිබුණා:
 
-`Content.kt:68:1 Unclosed comment`
+`Plugin [id: 'com.google.devtools.ksp', version: '1.9.24-1.0.20'] was not found`
 
-The KDoc comment in `Content.kt` contained the text `assets/*.txt`. The `/*` sequence inside that path was interpreted by Kotlin as the start of a nested block comment, leaving the source file with an unclosed comment. The wording has been changed to “text asset files”.
+මෙය Kotlin/KSP plugin marker එක resolve නොවීම නිසා ඇති වූ Gradle plugin resolution ගැටලුවකි. App source code එක compile කිරීමට පෙරම build එක නතර වී තිබෙන නිසා මෙම log එකෙන් app එකේ සියලුම features නිවැරදි බව තහවුරු කළ නොහැක.
 
-## Build
-Open this project in Android Studio and run **Build > Build Bundle(s) / APK(s) > Build APK(s)**, or run:
+## කළ වෙනස්කම්
+- `settings.gradle.kts` තුළ KSP plugin එක එහි implementation artifact එකට සෘජුව map කළා.
+- Plugin repositories ලෙස Google, Maven Central සහ Gradle Plugin Portal තබා ඇත.
+- GitHub Actions build එක තාවකාලික repository/network ගැටලුවකදී උපරිම වාර 3ක් retry වන ලෙස සකස් කළා.
 
-```bash
-gradle assembleDebug
-```
+## APK build කිරීම
+Android Studio තුළ project එක open කර **Build > Build Bundle(s) / APK(s) > Build APK(s)** තෝරන්න.
+නැතහොත් terminal එකෙන් `gradle assembleDebug` ධාවනය කරන්න.
 
-The debug APK is generated at `app/build/outputs/apk/debug/app-debug.apk`.
+Debug APK path:
+`app/build/outputs/apk/debug/app-debug.apk`
 
-## Firebase
-The project includes its Firebase Android configuration. Firebase sign-in and cloud sync still depend on the Firebase project being active and correctly configured (including authorized sign-in providers and Firestore rules). A successful compile alone does not verify live Firebase authentication or cloud sync.
+## සටහන
+මෙම පරිසරයේ Android SDK/Gradle dependencies සහ online repository access නොමැති නිසා APK එක මෙහි compile කර තහවුරු කළ නොහැක. GitHub Actions නැවත run කර build එක verify කරන්න.
