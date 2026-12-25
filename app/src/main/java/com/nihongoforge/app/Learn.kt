@@ -60,9 +60,11 @@ fun kanjiQuestions(si: Boolean): List<Q> {
 
 @Composable
 fun LearnScreen(vm: AppViewModel, p: Profile) {
-    var sec by remember { mutableIntStateOf(9) }
+    var sec by remember { mutableIntStateOf(-1) }
     Column(Modifier.fillMaxSize()) {
         Row(Modifier.horizontalScroll(rememberScrollState()).padding(start = 16.dp, end = 16.dp, top = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            FilterChip(sec == -1, { sec = -1 }, { Text("All") })
+            FilterChip(sec == 11, { sec = 11 }, { Text("හෝඩිය") })
             FilterChip(sec == 9, { sec = 9 }, { Text("Course") })
             FilterChip(sec == 0, { sec = 0 }, { Text("かな") })
             FilterChip(sec == 1, { sec = 1 }, { Text("漢字") })
@@ -76,7 +78,7 @@ fun LearnScreen(vm: AppViewModel, p: Profile) {
             FilterChip(sec == 8, { sec = 8 }, { Text("Manners") })
         }
         Box(Modifier.weight(1f)) {
-            when (sec) { 0 -> KanaScreen(vm); 1 -> KanjiScreen(vm, p); 2 -> NumbersScreen(vm); 3 -> LessonsScreen(vm, p); 4 -> WordsScreen(vm, p); 5 -> VerbsScreen(vm, p); 6 -> AdjectivesScreen(vm, p); 7 -> GrammarScreen(vm, p); 9 -> CourseScreen(vm, p); 10 -> GrammarScreen(vm, p, Content.particles, "pt", "Particles"); else -> MannersScreen(vm, p) }
+            when (sec) { -1 -> CategoryGrid(vm) { sec = it }; 11 -> HodiyaScreen(vm); 0 -> KanaScreen(vm); 1 -> KanjiScreen(vm, p); 2 -> NumbersScreen(vm); 3 -> LessonsScreen(vm, p); 4 -> WordsScreen(vm, p); 5 -> VerbsScreen(vm, p); 6 -> AdjectivesScreen(vm, p); 7 -> GrammarScreen(vm, p); 9 -> CourseScreen(vm, p); 10 -> GrammarScreen(vm, p, Content.particles, "pt", "Particles"); else -> MannersScreen(vm, p) }
         }
     }
 }

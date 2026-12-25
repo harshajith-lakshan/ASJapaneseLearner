@@ -58,4 +58,27 @@ val moreLessons = listOf(
         Phrase("仕事で来ました", "shigoto de kimashita", "I came for work", "මම පැමිණියේ රැකියාවට")))
 )
 
-val lessons = coreLessons + moreLessons
+val dailyLessons = listOf(
+    Lesson("time", "Time and Days", "වේලාව සහ දවස්", listOf(
+        Phrase("今何時ですか", "ima nanji desu ka", "What time is it?", "දැන් වේලාව කීයද?"),
+        Phrase("今日", "kyō", "Today", "අද"),
+        Phrase("明日", "ashita", "Tomorrow", "හෙට"),
+        Phrase("昨日", "kinō", "Yesterday", "ඊයේ"))),
+    Lesson("family", "Family", "පවුල", listOf(
+        Phrase("母", "haha", "My mother", "මගේ අම්මා"),
+        Phrase("父", "chichi", "My father", "මගේ තාත්තා"),
+        Phrase("兄", "ani", "My older brother", "මගේ අයියා"),
+        Phrase("姉", "ane", "My older sister", "මගේ අක්කා"))),
+    Lesson("weather", "Weather", "කාලගුණය", listOf(
+        Phrase("暑いですね", "atsui desu ne", "It is hot, isn't it?", "රස්නෙයි නේද?"),
+        Phrase("寒いです", "samui desu", "It is cold", "සීතලයි"),
+        Phrase("雨です", "ame desu", "It is raining", "වැස්සයි"),
+        Phrase("いい天気ですね", "ii tenki desu ne", "Nice weather", "හොඳ කාලගුණයක් නේද"))),
+    Lesson("daily", "Daily Life", "එදිනෙදා ජීවිතය", listOf(
+        Phrase("いってきます", "ittekimasu", "I'm leaving", "මම ගිහින් එන්නම්"),
+        Phrase("ただいま", "tadaima", "I'm home", "මම ආවා"),
+        Phrase("いただきます", "itadakimasu", "Said before eating", "කෑමට පෙර කියන වචනය"),
+        Phrase("おやすみなさい", "oyasuminasai", "Good night", "සුබ රාත්‍රියක්")))
+)
+
+val lessons = coreLessons + moreLessons + dailyLessons

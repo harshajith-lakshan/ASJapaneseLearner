@@ -1,5 +1,6 @@
 package com.nihongoforge.app
 
+import androidx.compose.ui.draw.scale
 import android.speech.tts.TextToSpeech
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -311,7 +312,9 @@ fun QuizRun(vm: AppViewModel, name: String, qs: List<Q>, onExit: () -> Unit) {
         q.options.forEach { o ->
             val c = when { picked == null -> MaterialTheme.colorScheme.primary; o == q.answer -> Color(0xFF2E7D32); o == picked -> Color(0xFFC62828); else -> Color.Gray }
             Button({ if (picked == null) { picked = o; if (o == q.answer) score++ } },
-                Modifier.fillMaxWidth().padding(vertical = 4.dp), colors = ButtonDefaults.buttonColors(containerColor = c)) { Text(o) }
+                Modifier.fillMaxWidth().padding(vertical = 4.dp).scale(androidx.compose.animation.core.animateFloatAsState(
+                    when { picked == null -> 1f; o == q.answer -> 1.04f; o == picked -> 0.94f; else -> 1f },
+                    androidx.compose.animation.core.spring(dampingRatio = 0.3f), label = "answer").value), colors = ButtonDefaults.buttonColors(containerColor = c)) { Text(o) }
         }
         if (picked != null) Button({ i++; picked = null }, Modifier.fillMaxWidth().padding(top = 12.dp)) { Text(if (i == qs.size - 1) "Finish" else "Next") }
     }

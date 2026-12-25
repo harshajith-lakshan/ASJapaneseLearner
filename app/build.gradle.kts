@@ -10,7 +10,7 @@ android {
     defaultConfig {
         applicationId = "com.asjapaneselearner"
         minSdk = 26; targetSdk = 34
-        versionCode = 21; versionName = "0.20.0"
+        versionCode = 23; versionName = "0.20.0"
     }
     val ksPath: String? = System.getenv("KEYSTORE_PATH")
     signingConfigs {

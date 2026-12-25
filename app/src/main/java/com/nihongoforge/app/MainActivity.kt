@@ -35,12 +35,12 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-private val Red = Color(0xFFE84B5B)
-private val Navy = Color(0xFF20243A)
+private val Red = Color(0xFFE85D75)
+private val Navy = Color(0xFF252525)
 private val Pink = Color(0xFFFFF0F2)
-private val Light = lightColorScheme(primary = Red, onPrimary = Color.White, secondary = Navy,
-    secondaryContainer = Color(0xFFFFD9DF), background = Color(0xFFFAFAFC), onBackground = Navy,
-    surface = Color(0xFFFAFAFC), onSurface = Navy, surfaceVariant = Pink, surfaceContainerHighest = Color.White)
+private val Light = lightColorScheme(primary = Red, onPrimary = Color.White, secondary = Color(0xFFFFB84D),
+    secondaryContainer = Color(0xFFFFD9DF), background = Color(0xFFF8F7F2), onBackground = Navy,
+    surface = Color(0xFFF8F7F2), onSurface = Navy, surfaceVariant = Pink, surfaceContainerHighest = Color.White)
 private val Dark = darkColorScheme(primary = Color(0xFFFF7A88), secondary = Color(0xFFFFC857),
     background = Color(0xFF151725), surface = Color(0xFF151725), surfaceVariant = Color(0xFF2A2D42),
     surfaceContainerHighest = Color(0xFF23263A))
@@ -99,71 +99,29 @@ fun Onboarding(vm: AppViewModel) {
 @Composable
 fun Main(vm: AppViewModel, p: Profile, onSignIn: () -> Unit) {
     var tab by remember { mutableIntStateOf(0) }
+    var review by remember { mutableStateOf(false) }
     Scaffold(bottomBar = {
-        NavigationBar(containerColor = Red) {
-            val nc = NavigationBarItemDefaults.colors(selectedIconColor = Red, indicatorColor = Color.White,
-                selectedTextColor = Color.White, unselectedIconColor = Color.White, unselectedTextColor = Color.White)
-            NavigationBarItem(tab == 0, { tab = 0 }, { Icon(Icons.Filled.Home, null) }, label = { Text("Home") }, colors = nc)
-            NavigationBarItem(tab == 1, { tab = 1 }, { Icon(Icons.Filled.Edit, null) }, label = { Text("Learn") }, colors = nc)
-            NavigationBarItem(tab == 2, { tab = 2 }, { Icon(Icons.Filled.Refresh, null) }, label = { Text("Review") }, colors = nc)
-            NavigationBarItem(tab == 3, { tab = 3 }, { Icon(Icons.Filled.Star, null) }, label = { Text("Quiz") }, colors = nc)
-            NavigationBarItem(tab == 4, { tab = 4 }, { Icon(Icons.Filled.Settings, null) }, label = { Text("Settings") }, colors = nc)
+        NavigationBar(containerColor = MaterialTheme.colorScheme.surfaceContainerHighest) {
+            listOf("Home" to Icons.Filled.Home, "Learn" to Icons.Filled.Edit, "Practice" to Icons.Filled.PlayArrow,
+                "Progress" to Icons.Filled.Star, "Profile" to Icons.Filled.Person).forEachIndexed { n, (name, icon) ->
+                NavigationBarItem(tab == n, { tab = n }, { Icon(icon, null) }, label = { Text(name) })
+            }
         }
     }) { pad ->
-        Box(Modifier.padding(pad)) {
-            when (tab) {
+        androidx.compose.animation.Crossfade(tab, Modifier.padding(pad), label = "tab") { t ->
+            when (t) {
                 0 -> Home(vm, p) { tab = it }
                 1 -> LearnScreen(vm, p)
-                2 -> ReviewScreen(vm, p)
-                3 -> QuizScreen(vm, p)
-                else -> SettingsScreen(vm, p, onSignIn)
-            }
-        }
-    }
-}
-
-@Composable
-fun Home(vm: AppViewModel, p: Profile, open: (Int) -> Unit) {
-    val learned by vm.learned.collectAsState(initial = emptyList())
-    val todayXp = if (p.lastDay == today()) p.todayXp else 0
-    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState())) {
-        Column(Modifier.fillMaxWidth().background(Brush.verticalGradient(listOf(Color(0xFFFFC2CF), Color(0xFFFFE6EB)))).padding(24.dp)) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                androidx.compose.foundation.Image(androidx.compose.ui.res.painterResource(R.drawable.logo), null, Modifier.size(56.dp).clip(RoundedCornerShape(16.dp)))
-                Spacer(Modifier.weight(1f)); Text("🌸 ⛩️ 🗻", fontSize = 32.sp)
-            }
-            Text("こんにちは! 👋", fontSize = 30.sp, color = Navy)
-            Text("Level: ${p.level} · Goal: ${p.goal}", color = Navy)
-        }
-        Row(Modifier.padding(16.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            Stat("XP", "⭐ ${p.xp}", Modifier.weight(1f))
-            Stat("Day streak", "🔥 ${if (p.lastDay >= today() - 1) p.streak else 0}", Modifier.weight(1f))
-            Stat("Kana", "👑 ${learned.count { it in kanaSet }}/${hiragana.size + katakana.size}", Modifier.weight(1f))
-        }
-        Column(Modifier.padding(horizontal = 16.dp)) {
-            Card(Modifier.fillMaxWidth()) { Column(Modifier.padding(16.dp)) {
-                Text("🎯 Daily goal: $todayXp / $DAILY_GOAL_XP XP", style = MaterialTheme.typography.titleMedium)
-                LinearProgressIndicator(progress = { (todayXp / DAILY_GOAL_XP.toFloat()).coerceIn(0f, 1f) }, modifier = Modifier.fillMaxWidth().padding(top = 10.dp).height(10.dp).clip(RoundedCornerShape(8.dp)))
-            } }
-            Card(onClick = { open(1) }, modifier = Modifier.fillMaxWidth().padding(vertical = 12.dp)) {
-                Text("Continue learning  ›", fontSize = 22.sp, color = Color.White,
-                    modifier = Modifier.fillMaxWidth().background(Brush.horizontalGradient(listOf(Navy, Red))).padding(horizontal = 20.dp, vertical = 32.dp))
-            }
-            Text("⚡ Quick access", style = MaterialTheme.typography.titleMedium)
-            Row(Modifier.padding(vertical = 10.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                listOf("あ\nLessons" to 1, "🔁\nReview" to 2, "🎮\nGames" to 3).forEachIndexed { n, (label, t) ->
-                    Card(onClick = { open(t) }, modifier = Modifier.weight(1f),
-                        colors = CardDefaults.cardColors(containerColor = listOf(Color(0xFFFFC2CF), Color(0xFFBBDDFB), Color(0xFFFFE0A3))[n], contentColor = Navy)) {
-                        Text(label, fontSize = 18.sp, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth().padding(vertical = 14.dp))
+                2 -> Column {
+                    Row(Modifier.padding(horizontal = 16.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        FilterChip(!review, { review = false }, { Text("🎮 Games & quiz") })
+                        FilterChip(review, { review = true }, { Text("🔁 Review") })
                     }
+                    if (review) ReviewScreen(vm, p) else QuizScreen(vm, p)
                 }
+                3 -> ProgressScreen(vm, p)
+                else -> ProfileScreen(vm, p, onSignIn) { tab = 3 }
             }
-            Text("Lessons completed: ${learned.count { it.startsWith("lesson:") }} / ${lessons.size}", modifier = Modifier.padding(bottom = 8.dp))
-            Text("Kanji: ${learned.count { it.startsWith("k:") }} / ${kanjiList.size} · Numbers: ${learned.count { it.startsWith("n:") }} / $numTotal", modifier = Modifier.padding(bottom = 8.dp))
-            Text("Words: ${learned.count { it.startsWith("w:") }} / ${Content.words.size} · Verbs: ${learned.count { it.startsWith("v:") }} / ${Content.verbs.size} · Manners: ${learned.count { it.startsWith("m:") }} / ${Content.manners.size}", modifier = Modifier.padding(bottom = 8.dp))
-            Text("Grammar: ${learned.count { it.startsWith("g:") }} / ${Content.grammar.size} · Adjectives: ${learned.count { it.startsWith("a:") }} / ${Content.adjectives.size} · Particles: ${learned.count { it.startsWith("pt:") }} / ${Content.particles.size}", modifier = Modifier.padding(bottom = 8.dp))
-            Text("Course lessons: ${learned.count { it.startsWith("course:") }} / ${Content.course.size}", modifier = Modifier.padding(bottom = 8.dp))
-            Gamification(vm, p)
         }
     }
 }
